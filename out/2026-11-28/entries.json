@@ -1,0 +1,82 @@
+[
+  {
+    "body": "If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful res",
+    "cluster_id": "c97f5a03a6a06271",
+    "dek": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+    "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "source_ids": [
+      "c97f5a03a6a06271-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the des",
+    "cluster_id": "2f0bf4d094846092",
+    "dek": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet.",
+    "headline": "datasette-charts 0.4a0",
+    "source_ids": [
+      "2f0bf4d094846092-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "The city\u2019s decision to postpone the parade because of a storm disrupted many plans.",
+    "cluster_id": "216c43f130a47f2a",
+    "dek": "Spectators crammed the sidewalks along the parade route as balloons, floats and bands went by.",
+    "headline": "After Delay, Macy\u2019s 100th Parade Finally Floats Down Sixth Avenue",
+    "source_ids": [
+      "216c43f130a47f2a-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "Stewart-Cousins, 76, served in the State Senate for 20 years. Her sudden death leaves a leadership void among top state Democrats.",
+    "cluster_id": "0d0e3c737d42c394",
+    "dek": "Ms.",
+    "headline": "Andrea Stewart-Cousins, New York\u2019s First Female Senate Majority Leader, Dies",
+    "source_ids": [
+      "0d0e3c737d42c394-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "Geological Survey.",
+    "cluster_id": "2d0ce7351cfe27e3",
+    "dek": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S.",
+    "headline": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
+    "source_ids": [
+      "2d0ce7351cfe27e3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "But two million children have lost benefits.",
+    "cluster_id": "1c5880fecfe12669",
+    "dek": "Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work.",
+    "headline": "Trump\u2019s SNAP Cuts Are Costing Millions of Children Food Stamps",
+    "source_ids": [
+      "1c5880fecfe12669-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "Now, they\u2019re reuniting for \u201cFocker In-Law.\u201d",
+    "cluster_id": "96168605bee3c5a3",
+    "dek": "Skyler Gisondo, Beanie Feldstein and Eduardo Franco had breakout roles in the 2019 high-school comedy.",
+    "headline": "\u2018Focker In-Law\u2019 Reunites Skyler Gisondo, Beanie Feldstein and Eduardo Franco",
+    "source_ids": [
+      "96168605bee3c5a3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in arts, context, culture."
+  },
+  {
+    "body": "",
+    "cluster_id": "9b6b0eb364720cba",
+    "dek": "",
+    "headline": "Rambling: A Warm Documentary On Lifelong Friendships Built On Resilience & Rebellion",
+    "source_ids": [
+      "9b6b0eb364720cba-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
