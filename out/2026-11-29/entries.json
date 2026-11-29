@@ -1,0 +1,82 @@
+[
+  {
+    "body": "If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful res",
+    "cluster_id": "c97f5a03a6a06271",
+    "dek": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+    "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "source_ids": [
+      "c97f5a03a6a06271-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose .",
+    "cluster_id": "a3e2ea704555f98a",
+    "dek": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types...",
+    "headline": "datasette-charts-pie 0.1a0",
+    "source_ids": [
+      "a3e2ea704555f98a-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "14.",
+    "cluster_id": "56b0ea6c4b8bc28f",
+    "dek": "Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov.",
+    "headline": "Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack",
+    "source_ids": [
+      "56b0ea6c4b8bc28f-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "1e4a81e46d1ca589",
+    "dek": "A fight is escalating over the direction of the political movement that President Trump started.",
+    "headline": "Republicans Split Over Trump\u2019s MAGA Movement After Midterm Wipeout",
+    "source_ids": [
+      "1e4a81e46d1ca589-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "99f49b50f0f15979",
+    "dek": "The Dallas-based billionaire\u2019s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+    "headline": "\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics",
+    "source_ids": [
+      "99f49b50f0f15979-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "",
+    "cluster_id": "c53d697fe65b5acc",
+    "dek": "The term, coined by a group of British activists, was a finalist for Collins Dictionary\u2019s Word of the Year.",
+    "headline": "Cars Keep Getting Bigger. The \u2018Carspreading\u2019 Campaign Wants to Change That.",
+    "source_ids": [
+      "c53d697fe65b5acc-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "Several lawmakers are jousting to replace her.",
+    "cluster_id": "644b868d2185c36d",
+    "dek": "Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday.",
+    "headline": "Who Might Be the Next Leader of the New York State Senate?",
+    "source_ids": [
+      "644b868d2185c36d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "10451b7918c7ece1",
+    "dek": "",
+    "headline": "Banks in Arkansas, elsewhere using human interaction as fail-safe for AI interfaces",
+    "source_ids": [
+      "10451b7918c7ece1-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
