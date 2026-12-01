@@ -1,0 +1,83 @@
+[
+  {
+    "body": "",
+    "cluster_id": "0fe3b7e24b23624e",
+    "dek": "",
+    "headline": "NVIDIA and Partners Power Israel\u2019s AI Infrastructure Buildout",
+    "source_ids": [
+      "0fe3b7e24b23624e-s1",
+      "0fe3b7e24b23624e-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in ai, industry-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "d86ee64d5d5f7267",
+    "dek": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
+    "headline": "A White House Ally Could Soon Assume Watchdog Role",
+    "source_ids": [
+      "d86ee64d5d5f7267-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "",
+    "cluster_id": "a637b2ab51f78db6",
+    "dek": "A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.",
+    "headline": "Claiming to Be GTA VI\u2019s Jason Duval, Man Is Accused in D.C. Crime Spree",
+    "source_ids": [
+      "a637b2ab51f78db6-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "",
+    "cluster_id": "38b69049ff254ca7",
+    "dek": "A three-story building on Flatbush Avenue has become more unstable since the structure next to it crumbled earlier this month, killing eight people.",
+    "headline": "Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece",
+    "source_ids": [
+      "38b69049ff254ca7-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "b3b40eb096f3137b",
+    "dek": "The city\u2019s Fair Fares program now offers half-price rides on the subway, bus and paratransit systems to 1.3 million lower-income New Yorkers.",
+    "headline": "N.Y.C. Transit Discount Expands to Include 340,000 More Riders",
+    "source_ids": [
+      "b3b40eb096f3137b-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "77859e5c95eabf2d",
+    "dek": "The Trump administration has killed at least 250 since its boat strike campaign began last year.",
+    "headline": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
+    "source_ids": [
+      "77859e5c95eabf2d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "0bfe798ef9990fa3",
+    "dek": "The authorities arrested a 40-year-old Florida man and charged him with a felony after he sold three packs of cards to a local dealer whose friend was missing a shipment.",
+    "headline": "Pok\u00e9mon Cards Worth $46,000 Stolen From Florida UPS Site, Officials Say",
+    "source_ids": [
+      "0bfe798ef9990fa3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "57daccace6cedcc9",
+    "dek": "",
+    "headline": "Mayor Mamdani Breaks Ground on Major New Recreation Center, Bringing 40,000 Square Feet of Public Space to the Bronx",
+    "source_ids": [
+      "57daccace6cedcc9-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
