@@ -1,0 +1,87 @@
+[
+  {
+    "body": "",
+    "cluster_id": "330ef18a5f76f8ca",
+    "dek": "The Eater New York Heatmap has existed for two decades to answer the age-old question: \u201cWhat\u2019s hot and new in Manhattan?\u201d Eater editors do thorough reporting on the most exciting restaurant openings to hit NYC, as wel...",
+    "headline": "The Best New Restaurants in Manhattan, According to Eater Editors",
+    "source_ids": [
+      "330ef18a5f76f8ca-s1",
+      "330ef18a5f76f8ca-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "Compiled, designed, and distributed by The Independent Publishers Caucus. * 1. The Calamity",
+    "cluster_id": "995eae4f449fcff3",
+    "dek": "Here are this week\u2019s Independent Press Top 40 Bestsellers for fiction, based on sales in hundreds of independent bookstores nationwide, generously provided by the American Booksellers Association.",
+    "headline": "The Independent Press Top 40 Bestsellers: Fiction",
+    "source_ids": [
+      "995eae4f449fcff3-s1",
+      "995eae4f449fcff3-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "",
+    "cluster_id": "d0f59b4f15a4d47f",
+    "dek": "At Tavern Next Door \u2014 the sibling to Red Hook Tavern that shares its kitchen and menu \u2014 it\u2019s best to stick to the marquee dish.",
+    "headline": "Restaurant Review: Tavern Next Door in New York",
+    "source_ids": [
+      "d0f59b4f15a4d47f-s1",
+      "d0f59b4f15a4d47f-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in cooking, dining, food."
+  },
+  {
+    "body": "",
+    "cluster_id": "35940dc96d891729",
+    "dek": "The New York City Council, which has introduced nearly two dozen bills targeting electric bikes and scooters, will vote on six of them.",
+    "headline": "Regulation of High-Speed E-Bikes Is Expected to Pass in City Council",
+    "source_ids": [
+      "35940dc96d891729-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "345a7bb4c364e027",
+    "dek": "Two candidates to replace Andrea Stewart-Cousins, the Senate majority leader who died last week, are from the Bronx, raising concerns about concentrating too much legislative power in the borough.",
+    "headline": "Old-Fashioned Turf War May Decide New York Senate Leadership Battle",
+    "source_ids": [
+      "345a7bb4c364e027-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "He was 95.",
+    "cluster_id": "bebe7695bc0640a4",
+    "dek": "His research on monkeys touched off a national debate and catalyzed a new animal rights group, People for the Ethical Treatment of Animals.",
+    "headline": "Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.",
+    "source_ids": [
+      "bebe7695bc0640a4-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+    "cluster_id": "2ac26762c9abdfff",
+    "dek": "Leading A.I.",
+    "headline": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+    "source_ids": [
+      "2ac26762c9abdfff-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "841e04a86c46e475",
+    "dek": "",
+    "headline": "You Can See Everything Tops New York Film Critics Circle",
+    "source_ids": [
+      "841e04a86c46e475-s1",
+      "841e04a86c46e475-s2",
+      "841e04a86c46e475-s3"
+    ],
+    "why_it_matters": "Flagged from 5 sources in criticism, movies, serendipity."
+  }
+]
