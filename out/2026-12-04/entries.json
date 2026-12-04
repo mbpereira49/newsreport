@@ -1,0 +1,85 @@
+[
+  {
+    "body": "",
+    "cluster_id": "14960b72e7deaa94",
+    "dek": "Our film critics rank their 10 favorites of the year.",
+    "headline": "Best Movies of 2026",
+    "source_ids": [
+      "14960b72e7deaa94-s1",
+      "14960b72e7deaa94-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in criticism, movies, reviews."
+  },
+  {
+    "body": "",
+    "cluster_id": "412f76fd199838ec",
+    "dek": "\u201cI don\u2019t know if I have ever been to a country where the relationship between the moral quality of public life and the mood of private life was as direct as in America.\u201d On identity, migration and the American South.",
+    "headline": "Lit Hub Daily: December 4, 2026",
+    "source_ids": [
+      "412f76fd199838ec-s1",
+      "412f76fd199838ec-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "Eater editors do thorough reporting on the most exciting restaurant openings to hit the city, as well as smaller openings worth having on the radar. In this monthly map, we narrow the field to cocktail bars that are",
+    "cluster_id": "3bd3cbf130d058b2",
+    "dek": "Welcome to the Eater Cocktail Heatmap, focusing on the hottest new bar openings in New York every month.",
+    "headline": "The Best New Cocktail Bars in New York City, According to Eater Editors",
+    "source_ids": [
+      "3bd3cbf130d058b2-s1",
+      "3bd3cbf130d058b2-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "",
+    "cluster_id": "b08c6109e4d37a21",
+    "dek": "Olof Olsson, who worked at the church\u2019s popular Manhattan cafe, had been accused of using the money to pay for food, utility bills and failed business ventures.",
+    "headline": "Ex-Baker Pleads Guilty to Stealing $3.8 Million From Church of Sweden",
+    "source_ids": [
+      "b08c6109e4d37a21-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "ebf129fb6d95a684",
+    "dek": "Lisa Bova-Hiatt, chief executive of the New York City Housing Authority, has overseen an effort to speed up repairs at dilapidated buildings.",
+    "headline": "N.Y.C. Public Housing Chief Is Stepping Down After 4 Turbulent Years",
+    "source_ids": [
+      "ebf129fb6d95a684-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "Trump granted clemency in recent months.",
+    "cluster_id": "13398c48cd1aa489",
+    "dek": "The singer, whose real name was Eleanora Fagan, was the latest of several deceased legends to whom Mr.",
+    "headline": "Jazz Singer Billie Holiday Receives Posthumous Pardon",
+    "source_ids": [
+      "13398c48cd1aa489-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "128c73836a5bef06",
+    "dek": "A beloved video game archive is caught in a feud between GameStop and eBay, the company it tried to buy for $55 billion.",
+    "headline": "GameStop\u2019s Game Informer Auction Hits eBay\u2019s $100 Million Limit",
+    "source_ids": [
+      "128c73836a5bef06-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "e211c74e4701d7f7",
+    "dek": "",
+    "headline": "Georgia Tech Researchers Show How to Design More Accessible AI",
+    "source_ids": [
+      "e211c74e4701d7f7-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
