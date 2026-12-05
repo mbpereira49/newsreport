@@ -1,0 +1,84 @@
+[
+  {
+    "body": "Eater editors do thorough reporting on the most exciting restaurant openings to hit the city, as well as smaller openings worth having on the radar. In this monthly map, we narrow the field to cocktail bars that are",
+    "cluster_id": "3bd3cbf130d058b2",
+    "dek": "Welcome to the Eater Cocktail Heatmap, focusing on the hottest new bar openings in New York every month.",
+    "headline": "The Best New Cocktail Bars in New York City, According to Eater Editors",
+    "source_ids": [
+      "3bd3cbf130d058b2-s1",
+      "3bd3cbf130d058b2-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "Throughout the month, we\u2019ll update the list weekly (see: October, September, August, July, June, May, April, March, February, January). When we\u2019ve been to [",
+    "cluster_id": "e2607d4417bf89ff",
+    "dek": "This is Eater NY\u2019s new guide to all of the new restaurants, bars, and cafes that have opened around New York City in December 2026, in a brand-new format as a map.",
+    "headline": "All the New Restaurant Openings to Know in New York City",
+    "source_ids": [
+      "e2607d4417bf89ff-s1",
+      "e2607d4417bf89ff-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "The mayor has promised a local investigation.",
+    "cluster_id": "124dcc154513d59e",
+    "dek": "An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday.",
+    "headline": "Protesters Call for Change After Latest ICE Shooting in Texas",
+    "source_ids": [
+      "124dcc154513d59e-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "2945342412f687c5",
+    "dek": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+    "headline": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+    "source_ids": [
+      "2945342412f687c5-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "He had been in a coma ever since, his family said.",
+    "cluster_id": "da2564c8a379b3cc",
+    "dek": "The man, Liang Jiecai, 42, had been attacked by three youths, including a 12-year-old, prosecutors said.",
+    "headline": "Man Dies A Week After Subway Attack, Family Says",
+    "source_ids": [
+      "da2564c8a379b3cc-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "0df4e8c54ce57cb7",
+    "dek": "Peter Passuntino, at 90, is still painting after more than half a century of ups and downs in Manhattan\u2019s art world.",
+    "headline": "A New York City Artist Who Has Outlived His Critics",
+    "source_ids": [
+      "0df4e8c54ce57cb7-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "2e024f9a833a4188",
+    "dek": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+    "headline": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+    "source_ids": [
+      "2e024f9a833a4188-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "",
+    "cluster_id": "7a088eec9e29e725",
+    "dek": "",
+    "headline": "Commentary: How feasible is Mayor Mamdani\u2019s plan to adapt street designs from other cities to New York?",
+    "source_ids": [
+      "7a088eec9e29e725-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
