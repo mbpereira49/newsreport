@@ -1,0 +1,82 @@
+[
+  {
+    "body": "This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I record",
+    "cluster_id": "b498948f755e2877",
+    "dek": "A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.",
+    "headline": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+    "source_ids": [
+      "b498948f755e2877-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm",
+    "cluster_id": "cacbace33ede9596",
+    "dek": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .",
+    "headline": "datasette-llm 0.2a0",
+    "source_ids": [
+      "cacbace33ede9596-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "0202b8531ac7a610",
+    "dek": "Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.",
+    "headline": "Schumer\u2019s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+    "source_ids": [
+      "0202b8531ac7a610-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "On Nov. 24, the body of another hiker was recovered.",
+    "cluster_id": "f48fb3d5a8dc4fb3",
+    "dek": "Custer County Search and Rescue said it recovered the hiker\u2019s body in the Sangre de Cristo mountain range on Friday.",
+    "headline": "Hiker\u2019s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks",
+    "source_ids": [
+      "f48fb3d5a8dc4fb3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "c09ee11ce082331d",
+    "dek": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
+    "headline": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+    "source_ids": [
+      "c09ee11ce082331d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "Paying for it is a challenge.",
+    "cluster_id": "f5ef172856177c3c",
+    "dek": "Medical advances have allowed people with some chronic illnesses, like cystic fibrosis, to extend their lives and consider retiring.",
+    "headline": "Planning for a Retirement They Didn\u2019t Think They\u2019d Live to See",
+    "source_ids": [
+      "f5ef172856177c3c-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "",
+    "cluster_id": "3d871cb231cff6ca",
+    "dek": "Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.",
+    "headline": "How Democrats Have Blocked Efforts to Strengthen New York\u2019s Rape Law",
+    "source_ids": [
+      "3d871cb231cff6ca-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "7068334f63adc14a",
+    "dek": "",
+    "headline": "\u2018We\u2019re short of scale\u2019: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+    "source_ids": [
+      "7068334f63adc14a-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
