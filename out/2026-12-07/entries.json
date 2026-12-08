@@ -1,0 +1,85 @@
+[
+  {
+    "body": "A record 82 men and 64 women hit the Olympic Trials qualifying standards. The post Marathon Debutants Acer Iverson and Kassie Parker Win 2026 Cal International Marathon appeared firs",
+    "cluster_id": "64b6a97b100e88eb",
+    "dek": "Acer Iverson (2:08:37) and Kassie Parker (2:22:28) won US marathon titles in their debuts at CIM, with Parker smashing the course record.",
+    "headline": "Marathon Debutants Acer Iverson and Kassie Parker Win 2026 Cal International Marathon",
+    "source_ids": [
+      "64b6a97b100e88eb-s1",
+      "64b6a97b100e88eb-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in elite-running, race-commentary, running."
+  },
+  {
+    "body": "1 spot in the 50 Best Bars in North America, is opening his first restaurant as a chef owner. His new place will be called Cherry Club, a steakhouse at 141 W. 10th Street, between Greenwich Avenue and Waverly [\u2026]",
+    "cluster_id": "d3cc0b662a39ed2f",
+    "dek": "Mike Bagale, the chef behind Sip & Guzzle, the two-in-one cocktail bar that landed the No.",
+    "headline": "Alinea\u2019s Former Chef Is Opening a West Village Steakhouse With Simon Kim",
+    "source_ids": [
+      "d3cc0b662a39ed2f-s1",
+      "d3cc0b662a39ed2f-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from model",
+    "cluster_id": "e31e94c0f7168884",
+    "dek": "I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM .",
+    "headline": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "source_ids": [
+      "e31e94c0f7168884-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on",
+    "cluster_id": "937e51c3801d3853",
+    "dek": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license.",
+    "headline": "A web app for running live transcription through Cohere Transcribe 2",
+    "source_ids": [
+      "937e51c3801d3853-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "8dc002a5bdc74993",
+    "dek": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+    "headline": "RSI's human factors",
+    "source_ids": [
+      "8dc002a5bdc74993-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in ai, model-analysis, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "a6bc193e1e88debe",
+    "dek": "The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.",
+    "headline": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
+    "source_ids": [
+      "a6bc193e1e88debe-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "026920c3c3626437",
+    "dek": "An auction in Abu Dhabi also included his famous sequined glove, as Jackson\u2019s supporters look past a legacy that includes allegations of sexually abusing children.",
+    "headline": "Michael Jackson\u2019s \u2018Thriller\u2019 Jacket Sells for More Than $13 Million",
+    "source_ids": [
+      "026920c3c3626437-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "Accordingly, at the end of 2025, the inaugural edition of 100 Notable Small Press Books was born. Although, I should be clear:",
+    "cluster_id": "f0eb2076ffb464d4",
+    "dek": "The end of the year goes hand-in-hand with a few things: holiday decorations, crisp weather, and reading lists.",
+    "headline": "100 Notable Small Press Books of 2026",
+    "source_ids": [
+      "f0eb2076ffb464d4-s1",
+      "f0eb2076ffb464d4-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  }
+]
