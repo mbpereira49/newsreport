@@ -1,0 +1,4792 @@
+[
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "6343a5492937a0ea",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T22:13:36+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+    "url": "https://nytimes.com/2026/12/08/business/401k-private-credit-crypto.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "119529c4722c1902",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T19:54:36+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "How to buy greener without breaking your budget.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "Sustainable Shopping Tips",
+    "url": "https://nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "6c6a439b4669dfce",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T17:06:06+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+    "url": "https://nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "722b899d627012d3",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T22:41:30+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "An executive was accused of working on Megaspeed\u2019s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia\u2019s chief executive\u2019s affair with a suspected Chinese intelligence asset.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "url": "https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "bc0c4968b5b8a32f",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T14:35:43+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "U.S. Trade Deficit Spikes in October, Defying Trump\u2019s Goals",
+    "url": "https://nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "20f086c80a32a0d3",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T13:12:14+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "Testimony by Tim Teter, Nvidia\u2019s general counsel, raises fresh questions about what the company\u2019s chief executive knew about chip smuggling into China.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "What Did Jensen Huang Know, and When?",
+    "url": "https://nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b2074327840056ee",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T14:18:22+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump\u2019s pet projects in the capital.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "The Secret Money Behind Trump\u2019s D.C. Makeover",
+    "url": "https://nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "3c654cc4ff3c62b8",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T17:42:15+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "\u201cHome Alone\u201d socks. \u201cPeanuts\u201d and \u201cFrosty\u201d beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with adults.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "A Grown-Up Gift for Yourself This Season: Kids Meals With a Side of Merch",
+    "url": "https://nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "875925f35993e3b2",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T10:01:46+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "Italy tells the story: Fiat is 127 years old, but Leapmotor\u2019s tiny T03, which arrived about 27 months ago, has quickly become the country\u2019s best-selling electric vehicle.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "Why China\u2019s Electric Cars Are So Popular in Europe",
+    "url": "https://nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "1f1fafa11a67cc02",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Business",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    "published_at": "2026-12-08T06:32:20+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Business",
+    "summary": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+    "tags": [
+      "business",
+      "economy",
+      "context"
+    ],
+    "title": "The New York Times Sues SpaceX\u2019s A.I. Unit for Copyright Infringement",
+    "url": "https://nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "5de9613d20fa0363",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-11-23T21:46:34+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "American vs. Chinese Mahjong: Why the Rivalry Is Stirring Controversy",
+    "url": "https://nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ac59a12e18d3c033",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T23:47:22+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "Democrats warned that the agreement would set a dangerous precedent and undermine decades of efforts to prevent the spread of nuclear weapons.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia",
+    "url": "https://nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "7b22c855b5d105c2",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T23:37:52+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "How AOC Decided to Run for Senate Instead of for President",
+    "url": "https://nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "4e6bc19d52f99577",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T23:19:36+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "The New York progressive wasted little time in announcing her big 2028 decision.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "AOC Announced a 2028 Senate Run. How Have NY Democrats Responded?",
+    "url": "https://nytimes.com/2026/12/08/us/politics/aoc-2028-senate-nyc-democrats.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "e6bd518cfac124b7",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T23:11:10+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "An award-winning reporter and photojournalist, he pursued answers about his cancer while planning a wedding with the woman he loved.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33",
+    "url": "https://nytimes.com/2026/12/08/us/samuel-braslow-dead.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0d38bcd1d619b830",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T22:58:20+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "The plaintiff said he would appeal the ruling to the Supreme Court.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "California Open-Carry Ban Upheld by Appeals Court",
+    "url": "https://nytimes.com/2026/12/08/us/politics/guns-open-carry-california.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "4e76813d17a181b5",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T21:51:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal",
+    "url": "https://nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "037f486dadbda920",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T21:35:55+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "The congresswoman sat at a wooden table at the Queensboro in her video posted on social media.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "Ocasio-Cortez returned to a familiar restaurant for her Senate announcement.",
+    "url": "https://nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "7c817102cce09198",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-08T20:21:03+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "A recent poll found Alexandria Ocasio-Cortez was viewed more favorably than either of New York\u2019s sitting senators.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?",
+    "url": "https://nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "59922cfb944e8a71",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT U.S.",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    "published_at": "2026-12-09T00:06:09+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT U.S.",
+    "summary": "The representative\u2019s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.",
+    "tags": [
+      "general",
+      "us",
+      "context"
+    ],
+    "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+    "url": "https://nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "359b75594b2d6b6f",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T21:21:43+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "Representative Alexandria Ocasio-Cortez says she will run for the U.S. Senate. She has become a prominent progressive leader since joining Congress in 2019.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "What to Know About Alexandria Ocasio-Cortez",
+    "url": "https://nytimes.com/2026/12/08/nyregion/aoc-senate-run-policies.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ae7f110940979381",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-09T00:20:33+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "Council members had questions for New York City schools about misconduct reports and student punishments in the wake of the Cornell University controversy.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "11 University Leaders Speak Before City Council on Campus Sexual Assault",
+    "url": "https://nytimes.com/2026/12/08/nyregion/campus-sexual-assault-universities-hearing.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "84cc836af6db62f2",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T21:29:54+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
+    "url": "https://nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "7d0c15f0d72e2bb3",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T22:16:31+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "New York Democrats Start Clearing the Field for Ocasio-Cortez",
+    "url": "https://nytimes.com/2026/12/08/us/politics/ny-democrats-race.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "57d485e03cdf25d4",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T20:40:23+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "One Family\u2019s Story, Reported 2,000 Miles Apart",
+    "url": "https://nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b924dabc46e710f4",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T15:13:48+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "The donation, which will go toward a new nursing school and other programs, is the largest in the university\u2019s history.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "Author James Patterson Donates $50 Million to Manhattan University",
+    "url": "https://nytimes.com/2026/12/08/nyregion/james-patterson-manhattan-university-donation.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "4a0e7060ae1a7b89",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T10:03:28+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "Raymond Codrington, who heads the Weeksville Heritage Center in Brooklyn, will be the new director of the New York Transit Museum.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "A Museum Chief Makes a Switch From Black History to Transit History",
+    "url": "https://nytimes.com/2026/12/08/nyregion/transit-museum-codrington-nyc.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0da544a8e38a0d98",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T22:18:12+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "One day after Gov. Kathy Hochul unveiled plans to raise taxes on companies and the wealthy, Mayor Zohran Mamdani is expected to push for income tax increases on the rich.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "Hochul Proposed Taxing the Rich. Mamdani Is Asking for More.",
+    "url": "https://nytimes.com/2026/12/08/nyregion/hochul-mamdani-tax-the-rich.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b4dd1611b05ef1b2",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-08T00:36:17+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "The New York Knicks declined to visit the White House, but on Monday James Dolan presented the president with a championship ring.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "Knicks Owner Gave Trump an NBA Championship Ring",
+    "url": "https://nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "96a24bdf292d36ea",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT New York Region",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+    },
+    "published_at": "2026-12-09T00:25:40+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT New York Region",
+    "summary": "The killing of Liang Jiecai has reignited safety concerns among Asians after a rise in hate crimes in New York City during and after the Covid pandemic.",
+    "tags": [
+      "nyc",
+      "new-york",
+      "context"
+    ],
+    "title": "After Subway Attack, Fear of Violence Renews Among Asian Americans",
+    "url": "https://nytimes.com/2026/12/08/nyregion/subway-attack-fear-asian-americans.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "7adf5c3879b106e1",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T10:00:51+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "A one-night-only Yo-Yo Ma performance, a \u201cThe Wealth of Nations\u201d oratorio and Mitsuko Uchida\u2019s final recording of Beethoven sonatas were among this year\u2019s highlights.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "Best Classical Music Performances and Albums of 2026",
+    "url": "https://nytimes.com/2026/12/08/arts/music/best-opera-classical-music-2026.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "33caf4b320b7b0c8",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T13:52:31+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "The president\u2019s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "Trump\u2019s Latest Kennedy Center Vision? So Many Columns.",
+    "url": "https://nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "dda89b5013dc0c46",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T21:49:37+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "The opera house stirred debate by abandoning a 139-year-old tradition for Verdi\u2019s \u201cOtello,\u201d even as workers walked out over conditions and regulars protested ticket price increases.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "No Blackface, but Plenty of Outcry at La Scala\u2019s Opening Night",
+    "url": "https://nytimes.com/2026/12/08/arts/music/la-scala-otello-blackface.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "69ee3741007288e0",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T14:57:07+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "The Tony Award winner stars opposite Julia Harriman, with whom he created this new soul-pop-R&B musical, an intimate two-hander directed by Kenny Leon.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "\u2018The Conversation\u2019 Review: Joshua Henry Pulls You In",
+    "url": "https://nytimes.com/2026/12/08/theater/the-conversation-review-joshua-henry.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "bfbb0a96fb150c14",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T17:48:17+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "Crosscutting between two restaurants (one in 1956 Vietnam, the other 1996 France), Caroline Guiela Nguyen\u2019s play sets in motion both tragedies and romances.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "\u2018Saigon\u2019 Review: Feasts of Sorrows, Served 40 Years Apart in France and Vietnam",
+    "url": "https://nytimes.com/2026/12/08/theater/saigon-review-caroline-guiela-nguyen.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b8a18998fff24b1a",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T10:02:40+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "William Forsythe is restaging \u201cIn the Middle, Somewhat Elevated\u201d for Ailey, the first time a modern company has taken it on, and its first time without pointe shoes.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "At Alvin Ailey, a Classic Ballet Has Found Its Modern Weight",
+    "url": "https://nytimes.com/2026/12/08/arts/dance/william-forsythe-alvin-ailey-in-the-middle-somewhat-elevated.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "eeedac881a06942a",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T19:20:28+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "Hear unearthed recordings from Bob Dylan, the Talking Heads, Ma Rainey and more.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "Songs From the Best Boxed Sets and Reissues of 2026",
+    "url": "https://nytimes.com/2026/12/08/arts/music/amplifier-newsletter-best-boxed-sets.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b6682270414b8e89",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T15:34:56+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "\u201cThe Heart,\u201d a new musical that wraps up a well-received Off Broadway run this week, will transfer to Broadway in March.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "New Musical \u2018The Heart\u2019 Will Transplant to Broadway",
+    "url": "https://nytimes.com/2026/12/08/theater/heart-musical-transplant-broadway.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "476d02dfa8194f0e",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-07T15:06:46+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "Christopher Nolan\u2019s adaptation of Homer\u2019s monumental poem received nine nods. \u201cLa Bola Negra\u201d and \u201cThe Invite\u201d received seven nominations each.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "\u2018The Odyssey\u2019 Leads Golden Globe Nominations",
+    "url": "https://nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "d01fb90c3497c5ff",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Arts",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+    },
+    "published_at": "2026-12-08T15:11:02+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Arts",
+    "summary": "Polly Parsons was 5 when her father, the country-rock legend, died. Finding a fabled album long thought lost has connected her to the man she barely knew.",
+    "tags": [
+      "arts",
+      "culture",
+      "context"
+    ],
+    "title": "After Five Decades, Gram Parsons\u2019s Lost Tapes Found Their Way Home",
+    "url": "https://nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "476d02dfa8194f0e",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-07T15:06:46+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "Christopher Nolan\u2019s adaptation of Homer\u2019s monumental poem received nine nods. \u201cLa Bola Negra\u201d and \u201cThe Invite\u201d received seven nominations each.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "\u2018The Odyssey\u2019 Leads Golden Globe Nominations",
+    "url": "https://nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "edab6dccd4b2c015",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-08T17:05:21+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "Timoth\u00e9e Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Golden Globes Snubs and Surprises: \u2018Dune: Part Three,\u2019 \u2018You Can See Everything\u2019 and More",
+    "url": "https://nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "8f49a02dd62e2d02",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-07T17:45:43+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Golden Globes 2027 Nominations: Full List of Nominees",
+    "url": "https://nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9670884bd129317d",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-07T10:02:54+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "Tony Gilroy\u2019s film depicts music realistically, thanks to a cello boot camp for Pascal, and accurately captures the unglamorous lives of artists.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "How Pedro Pascal and \u2018Behemoth!\u2019 Get the Music World Right",
+    "url": "https://nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello-music.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "93a1d953a173feec",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-07T17:00:58+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "Our film critics rank their 10 favorites of the year.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Best Movies of 2026",
+    "url": "https://nytimes.com/2026/12/02/movies/best-movies-2026.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ddbb56565d786004",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-08T04:53:56+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "In their commitment to a role, actors have tackled skills like figure skating and helicopter flying. The results can include banged-up bodies and Oscar nominations.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "When Acting Means Refusing to Fake It",
+    "url": "https://nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "eb3114490bdcf28d",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-05T10:02:24+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "Her timely new Netflix documentary delves into the background and ramifications of the amendment. Yet she never intended to be a Constitution nerd.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Ava DuVernay on Tackling 160 Years of History in \u201914th\u2019",
+    "url": "https://nytimes.com/2026/12/05/movies/ava-duvernay-14th-netflix.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "125cc6eab9ff044b",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-04T10:03:57+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "The film was considered a major flop, but Hollywood heavyweights have turned out to support it.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "The Real Reason Tom Cruise and \u2018Digger\u2019 Are Getting an Oscar Campaign",
+    "url": "https://nytimes.com/2026/12/04/movies/tom-cruise-digger-oscar.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "a93519b0d3264c0d",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-04T13:46:45+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "Whether you\u2019re a casual moviegoer or an avid buff, our reviewers think these films are worth knowing about.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "8 New Movies Our Critics Are Talking About This Week",
+    "url": "https://nytimes.com/2026/12/04/movies/new-movies-this-week-critics.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "89ac5ae456c07ef0",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Movies",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+    },
+    "published_at": "2026-12-06T21:46:13+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Movies",
+    "summary": "The book and films exposed racial disparities but also drew on stereotypes. John Legend and Lynn Nottage say their stage adaptation deals with \u201cunfinished business.\u201d",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "John Legend and Lynn Nottage\u2019s \u2018Rescue Mission\u2019: \u2018Imitation of Life\u2019",
+    "url": "https://nytimes.com/2026/12/06/theater/imitation-of-life-legend-nottage-shed.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9b9fd24288def7bc",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-12-07T22:01:39+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "RSI's human factors",
+    "url": "https://interconnects.ai/p/rsis-human-factors"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "6976e1dbbefa10a2",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-12-02T19:56:47+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+    "url": "https://interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "bf1c3fce6e5bfde3",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-11-30T14:15:28+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "Some things I\u2019ve spent a lot of time on in the last few months.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "My recent talks on the state of post-training & open models",
+    "url": "https://interconnects.ai/p/my-recent-talks-on-the-state-of-post"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "939f7abbddff31a7",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-11-14T12:23:15+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "A decapitation. It\u2019s time to rebuild.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Open-source AI without Jensen",
+    "url": "https://interconnects.ai/p/open-source-ai-without-jensen"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "4fdd30837a72f4ba",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-11-04T16:35:44+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "Our first open model economy research note for paid subscribers.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "How big is the open model economy today?",
+    "url": "https://interconnects.ai/p/how-well-can-we-measure-open-model"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "827d5d74f3ab90ba",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-10-30T17:36:56+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "Last week coined the term \u201cBlack October\u201c after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Was I wrong about open models & cyber risks?",
+    "url": "https://interconnects.ai/p/was-i-wrong-about-open-models-and"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "73608f702819d552",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-10-28T12:58:39+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "A sort of review of the benchmarking industry and what's missing.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Artificial Analysis v5 and the benchmarker's dilemma",
+    "url": "https://interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "2a4ece105c87b6b8",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-10-25T11:49:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "#20",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
+    "url": "https://interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "d45c77fa758373c8",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-10-20T17:04:21+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "Western open models strike back",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
+    "url": "https://interconnects.ai/p/latest-open-artifacts-25-deepseek"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "5a53d02a59ad0b2a",
+    "metadata": {
+      "domain": "interconnects.ai",
+      "publisher": "Interconnects",
+      "publisher_url": null,
+      "source_url": "https://www.interconnects.ai/feed"
+    },
+    "published_at": "2026-10-17T14:06:54+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Interconnects",
+    "summary": "US open weights are back!",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Meta shakes up the frontiers, open and closed",
+    "url": "https://interconnects.ai/p/meta-shakes-up-the-frontiers-open"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ca0ef65a1618095e",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-08T22:38:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "Earshot: speech to text that stays on your device",
+    "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "4f80238714eca696",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-08T19:17:25+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. \u2014 Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "Quoting Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b7626da5b025a84c",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-07T23:57:32+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , generative-ai , llms , llm , datasette-agent",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "a9e5bdf2b5d5d33b",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-07T21:46:56+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Update 8th December 2026 : Robert Wittams got a quantized version of Nano working in WebAssembly, so now you can run live transcription directly in your browser . Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "d89d95b501f10c51",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-07T07:03:41+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "datasette-llm 0.3a0",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "53ecb47536945bc8",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-07T05:33:18+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "LLM UI Smells & How to Avoid Them",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "f35b70e4f4857cc0",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-06T21:40:29+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "c10aa1a91919b96a",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-05T23:57:34+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "cc21dd080d0f6d8d",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-05T23:12:52+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "datasette-llm 0.2a0",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "71410c8771a30868",
+    "metadata": {
+      "domain": "simonwillison.net",
+      "publisher": "Simon Willison",
+      "publisher_url": null,
+      "source_url": "https://simonwillison.net/atom/everything/"
+    },
+    "published_at": "2026-12-05T18:13:53+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Simon Willison",
+    "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public. [...] We strongly support the government\u2019s call\u2060 to speed up the move to post-quantum cryptography\u2014the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic\u2019s recent papers on lattice cryptography\u2060 . \u2014 Joint statement from OpenAI and Anthropic , on recent advances in cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "practitioner-analysis"
+    ],
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "5f541d0b0b1572f6",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T19:23:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "Israel allowed displaced Gazans to begin crossing a military zone that bisects the enclave after a deadlock over hostage releases was broken.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Palestinians Stream Back to Northern Gaza on Foot",
+    "url": "https://wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0f8849bda93a7e8d",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T17:32:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "url": "https://wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "2afedbad89cd9c78",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T17:12:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "Some of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "url": "https://wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "068c85faf54552f6",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T16:22:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "The alliance mounted its first coordinated response to a suspected sabotage campaign against critical infrastructure after another cable was severed in the Baltic Sea.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Suspected Sabotage of Deep-Sea Cable Triggers First NATO-Led Response",
+    "url": "https://wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9fe499a9c49da619",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T15:07:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "Residents of Goma reported gunfire and shelling after rebels overran Congolese troops. U.N. officials estimated that more than one million displaced people were now inside the city.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Rwanda-Backed Rebels Enter Congo's Safe-Haven City",
+    "url": "https://wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "fb3d1014b8c34474",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T12:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "Attacks by powerful militias against civilians reflect the state\u2019s inaction eight years after a peace accord removed a powerful rebel group from the field.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Cocaine-Funded Gangs Shake Colombia Years After Peace Pact",
+    "url": "https://wsj.com/articles/cocaine-funded-gangs-shake-colombia-years-after-peace-pact-a45a28da"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "47b44f6151615d73",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T10:34:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "The U.K., Italy and Japan have already partnered on the Global Combat Air Programme, which aims to put a new stealth fighter with supersonic capability in the skies by 2035.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Italy Supports Saudi Arabia Joining Fighter-Jet Program, PM Meloni Says",
+    "url": "https://wsj.com/articles/italy-supports-saudi-arabia-joining-gcap-fighter-jet-program-pm-meloni-says-bbd9cec1"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "174b026b3a96ebf7",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T06:05:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "The world\u2019s top three container operators said they fear instability in Gaza and broader regional tensions mean continued danger.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Shippers Wary of Red Sea Routes Despite Houthi Pledge to End Targeting",
+    "url": "https://wsj.com/articles/shippers-wary-of-red-sea-routes-despite-houthi-pledge-to-end-targeting-4dde35c2"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0fb56d1023949d36",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T06:05:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "The dictator, eager to shut out the influence of Hollywood and K-pop, has been exalting a \u201cshock brigade\u201d of 300,000 teens and 20-somethings drafted into flood reconstruction.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Kim Jong Un Is Doing Everything He Can to Keep North Korea's Youth in Line",
+    "url": "https://wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "33c05d4fb63db726",
+    "metadata": {
+      "domain": "wsj.com",
+      "publisher": "WSJ World News",
+      "publisher_url": null,
+      "source_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    },
+    "published_at": "2025-01-27T03:59:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "WSJ World News",
+    "summary": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+    "url": "https://wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "aae9a83995dcb699",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2026-10-08T18:02:19+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "The busiest season of the publishing year is upon us, bringing a deluge of books to sift through as you curate your TBR list. We\u2019ve got you covered. Below, you\u2019ll find some 130 books out this fall that we\u2019re excited about here at The Millions. Some we\u2019ve already read in galley form; others we\u2019re simply \u2026 The post The Millions\u2019 Great Fall 2026 Book Preview appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Millions\u2019 Great Fall 2026 Book Preview",
+    "url": "https://themillions.com/2026/10/the-millions-great-fall-2026-book-preview.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "80d5668dce24e4b4",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2026-09-30T14:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "In 2017, Honey & Wax Booksellers established an annual prize for American women book collectors, aged 30 years and younger. Our goal, at the time, was to expand the popular perception of who book collectors are (and can be) by highlighting original collections built by young women, often without the knowledge or help of the \u2026 The post Meet the Winners of the 2026 Honey & Wax Book Collecting Prize appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Meet the Winners of the 2026 Honey & Wax Book Collecting Prize",
+    "url": "https://themillions.com/2026/09/meet-the-winners-of-the-2026-honey-wax-book-collecting-prize.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9b8a92d21443d09f",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2026-07-08T15:57:46+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "After a long and merciless winter, summer is upon us, and with it, the urgent need for beach reads, pool reads, park reads, fire escape reads, coffee shop patio reads\u2014you get the point. We\u2019ve got you covered. Below, you\u2019ll find some 130 books out this summer that we\u2019re excited about here at The Millions. Some \u2026 The post The Millions\u2019 Great Summer 2026 Book Preview appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Millions\u2019 Great Summer 2026 Book Preview",
+    "url": "https://themillions.com/2026/07/the-millions-great-summer-2026-book-preview.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "193eb4170ec8dadc",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2026-04-03T18:42:05+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "As we slowly recover from one belligerent winter, we can look to spring as a time of growth, renewal, abundance\u2014and nothing could be more abundant than the season\u2019s noteworthy books. Below, you\u2019ll find 140 titles out this spring that we\u2019re excited about here at The Millions. Some we\u2019ve already read in galley form; others we\u2019re \u2026 The post The Millions\u2019 Great Spring 2026 Book Preview appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Millions\u2019 Great Spring 2026 Book Preview",
+    "url": "https://themillions.com/2026/04/the-millions-great-spring-2026-book-preview.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "38fed1e681d8277e",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2026-01-14T16:12:58+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "Winter demands that we slow down, take stock, rest. And while we hibernate, books can keep us company. Luckily, this season, there are plenty of noteworthy new reads to fill these cold, short days. Below, you\u2019ll find 100 titles out this winter that we\u2019re excited about here at The Millions. Some we\u2019ve already read in \u2026 The post The Millions\u2019 Great Winter 2026 Preview appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Millions\u2019 Great Winter 2026 Preview",
+    "url": "https://themillions.com/2026/01/the-millions-great-winter-2026-preview.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0913a8d50854a3ef",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2025-12-22T17:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "The Millions has been on hiatus for the last year, so we\u2019ve had to scale back our editorial output to just our seasonal Most Anticipated lists. But we couldn\u2019t let 2025 go by without bringing out our annual Year in Reading series, where we check in with some of the most interesting writers and thinkers \u2026 The post A Year in Reading: 2025 appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "A Year in Reading: 2025",
+    "url": "https://themillions.com/2025/12/a-year-in-reading-2025.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "89b5e521ba85756b",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2025-10-15T17:35:26+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "The leaves are turning, and new books abound. Fall is famously publishing\u2019s busy season, and this year is no exception. My favorite book of the year came out this autumn\u2014Erin Somers\u2019s The Ten Year Affair\u2014and I wouldn\u2019t be surprised if your own favorite read of 2025 awaits you on this list as well. Here you\u2019ll \u2026 The post The Millions\u2019 Great Fall 2025 Book Preview appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Millions\u2019 Great Fall 2025 Book Preview",
+    "url": "https://themillions.com/2025/10/the-millions-great-fall-2025-book-preview.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "94b5291966ad2169",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2025-09-25T13:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "In 2017, Honey & Wax Booksellers established an annual prize for American women book collectors, aged 30 years and younger. Our goal, at the time, was to expand the popular perception of who book collectors are (and can be) by highlighting original collections built by young women, often without the knowledge or help of the \u2026 The post Meet the Winners of the 2025 Honey & Wax Book Collecting Prize appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Meet the Winners of the 2025 Honey & Wax Book Collecting Prize",
+    "url": "https://themillions.com/2025/09/meet-the-winners-of-the-2025-honey-wax-book-collecting-prize.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "56a3f3044ea57a9b",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2025-07-08T14:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "Any book can be a beach read with the right attitude. On offer this summer are a bevy of books to take seaside, or poolside, or to the park, patio, or outdoor setting of your choosing. Here you\u2019ll find just over 100 titles out this summer that we\u2019re excited about here at The Millions. Some \u2026 The post The Millions\u2019 Great Summer 2025 Book Preview appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Millions\u2019 Great Summer 2025 Book Preview",
+    "url": "https://themillions.com/2025/07/the-millions-great-summer-2025-book-preview.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "3f387c1e00005a4d",
+    "metadata": {
+      "domain": "themillions.com",
+      "publisher": "The Millions",
+      "publisher_url": null,
+      "source_url": "https://themillions.com/feed"
+    },
+    "published_at": "2025-04-11T16:40:19+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "The Millions",
+    "summary": "It\u2019s been a painfully long winter here in New York City, but the glinting promise of spring\u2014and spring books\u2014has bolstered me through these cold, hard months. Here you\u2019ll find just over 100 titles that we\u2019re looking forward to here at The Millions. Some we\u2019ve already read in galley form; others we\u2019re simply eager to dive \u2026 The post The Great Spring 2025 Book Preview appeared first on The Millions .",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Great Spring 2025 Book Preview",
+    "url": "https://themillions.com/2025/04/the-great-spring-2025-preview.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "f483aecbd5f5da65",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T11:30:13+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "Why in the age of AI, we must strive to be \u201cgracious readers with a honed sense of discernment who, having spent sufficient time with human-created language, approach the text without this precursory antipathy.\u201d | Lit Hub Technology Andrew Clark",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Lit Hub Daily: December 8, 2026",
+    "url": "https://lithub.com/lit-hub-daily-december-8-2026/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ee229fd4cbc76937",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T11:00:49+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "Today, the Whiting Foundation announced the recipients of the 2026 Whiting Nonfiction Grant for Works in Progress. Each of the ten grantees will receive $40,000 \u201cto support the completion of their book.\u201d Here are the 2026 recipients, along with a",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Here are the recipients of the 2026 Whiting Nonfiction Grant for Works in Progress.",
+    "url": "https://lithub.com/here-are-the-recipients-of-the-2026-whiting-nonfiction-grant-for-works-in-progress/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "bedbf74d8f7143b9",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T09:00:40+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "Many weeks after the Zimbabwean writer Simbarashe Steyn Kundizeza was awarded the 2026 Caine Prize, and thereafter the ghostly specter of literary prize-winners accused of AI-generated writing was roused, the Board of Trustees of the Caine Prize for African Writing\u2014a",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Whose Language? On Literary Prizes in the Age of AI",
+    "url": "https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "c52cd71b7d007773",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T08:55:14+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "Deconstruction doesn\u2019t care much for endings. Jacques Derrida\u2019s core insight was that difference precedes identity, but difference is not itself an identity. Identities must be established through a negative chain of signification, with each sign differing and deferring from every",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Last Ever Meeting of The Derrida Translation Workshop",
+    "url": "https://lithub.com/the-last-ever-meeting-of-the-derrida-translation-workshop/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "64c55c2793367bc4",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T08:50:41+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "Growing up, I often admired the copy of The Art of Eating that sat permanently on my mother\u2019s bedside table. I knew she\u2019d read her favorite chapters aloud to my father when they were first dating, a detail which spoke",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "In Praise of Odorous, M.F.K. Fisher\u2019s Word of Choice",
+    "url": "https://lithub.com/in-praise-of-odorous-m-f-k-fishers-word-of-choice/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "86f840cdcbb43da7",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T08:45:03+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "The Swedes arrived in the 1630s and bought the area from local Lenape natives to create the mercantile colony of New Sweden. The Dutch took it from the Swedes, and the English took it from the Dutch for the same",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "A Short History of Political Corruption in Chester, Pennsylvania",
+    "url": "https://lithub.com/a-short-history-of-political-corruption-in-chester-pennsylvania/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "294b98545ab9cc5e",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T08:20:51+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "Australian writer Ellena Savage\u2019s first book was the genre-blending essay collection Blueberries: Essays Concerning Understanding, which drew comparisons to the work of Rebecca Solnit and Jia Tolentino, was longlisted for the 2021 Stella Prize and shortlisted for nonfiction at the",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Ellena Savage on Writing a Polyphonic Narrative Inspired by Classic Literature",
+    "url": "https://lithub.com/ellena-savage-on-writing-a-polyphonic-narrative-inspired-by-classic-literature/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "1e11835e9a83102e",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T08:20:22+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "The Lit Hub Author Questionnaire is a monthly interview featuring seven questions for five authors with new books (and, in one case, a book we missed the first time around in 2026). This month we talk to: Mia Dalia (Beautiful,",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Lit Hub Asks: 5 Authors, 7 Questions, No Wrong Answers",
+    "url": "https://lithub.com/lit-hub-asks-5-authors-7-questions-no-wrong-answers-december-2026/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "8458abe0139556d8",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T08:01:48+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "This is it: the last new books roundup of the year! We\u2019ve reached a slower trickle of releases as the year steadily winds down, though a few great books still are sneaking in at the last moment. Add these to",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "Lauren Arrington, Rosie Danan, Aurora Venturini, and more: 10 new books out today!",
+    "url": "https://lithub.com/lauren-arrington-rosie-danan-aurora-venturini-and-more-10-new-books-out-today/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "a9fe550c0f5559ae",
+    "metadata": {
+      "domain": "lithub.com",
+      "publisher": "Literary Hub",
+      "publisher_url": null,
+      "source_url": "https://lithub.com/feed/"
+    },
+    "published_at": "2026-12-08T08:00:12+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Literary Hub",
+    "summary": "1935 We are not sorted by fate. We are strewn and scattered by it. Three young women squatted and played with small stones on a patio surrounded by a vine-choked wall. Snatching one pebble as fast as the rubber ball",
+    "tags": [
+      "literary-fiction",
+      "criticism",
+      "books"
+    ],
+    "title": "The Three Daughters of Annam",
+    "url": "https://lithub.com/the-three-daughters-of-annam/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0ee104c97b8ca0f2",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-08T21:01:18+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "Eugene Remm, a self-made Russian immigrant, and his partners have built a small empire and an A-list following by focusing on service and dazzle.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "The Quiet Man Who Runs Corner Store, One of NYC\u2019s Buzziest Restaurants",
+    "url": "https://nytimes.com/2026/12/08/dining/eugene-remm-corner-store-nyc.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "e6d140f3a069dfff",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-07T18:47:09+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Food Banks Need Protein, Too. Will a Herd of Bison Help?",
+    "url": "https://nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ad864e6f0a3bbd01",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-07T22:05:37+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "A federal grand jury indictment and an S.E.C. complaint accuse Fawn Weaver and her husband of defrauding creditors and investors in their Uncle Nearest brand.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Founder of a Troubled Whiskey Company Is Charged With Fraud",
+    "url": "https://nytimes.com/2026/12/07/dining/drinks/uncle-nearest-fawn-weaver-indictment.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "2dd0ac0878824617",
+    "metadata": {
+      "domain": "cooking.nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-08T15:24:48+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "This golden variety has captured the hearts of American parents while pulling New Zealand\u2019s kiwi industry back from the brink.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Have You Seen This Golden Kiwi?",
+    "url": "https://cooking.nytimes.com/article/new-zealand-golden-kiwis"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "8949c20e35787673",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-07T16:22:06+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "Fawn Weaver, who created the label to honor a formerly enslaved distiller for Jack Daniel, is being held in Texas at the F.B.I.\u2019s request.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested",
+    "url": "https://nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "a76daecac4765da2",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-03T12:06:43+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "A world history of wine, the history of a storied California winemaking family and reflections on making wine in Italy and France contribute to a superb year.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Best New Wine Books of 2026 to Read or Give This Holiday Season",
+    "url": "https://nytimes.com/2026/12/03/dining/drinks/best-wine-books-2026.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "95c66945eb9e188e",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-05T19:15:45+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "Smucker\u2019s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+    "url": "https://nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ec3758f8adcf15c6",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-02T16:28:19+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "At Tavern Next Door \u2014 the sibling to Red Hook Tavern that shares its kitchen and menu \u2014 it\u2019s best to stick to the marquee dish.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Restaurant Review: Tavern Next Door in New York",
+    "url": "https://nytimes.com/2026/12/02/dining/restaurant-review-tavern-next-door-nyc.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "7a129d4afb97dc90",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-12-01T17:59:32+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "On the live-streamed auction app Whatnot, a cross between eBay and Twitch, people stock up on Wagyu hot dogs and staples like ground beef. But that\u2019s not all.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "Live Auction App Let Users Bid on Live Seafood Alongside Trading Cards and Rare Coins",
+    "url": "https://nytimes.com/2026/11/23/dining/whatnot-food-auction-e-commerce.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "d69b198709af9a71",
+    "metadata": {
+      "domain": "nytimes.com",
+      "publisher": "NYT Dining & Wine",
+      "publisher_url": null,
+      "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+    },
+    "published_at": "2026-11-26T10:03:51+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "NYT Dining & Wine",
+    "summary": "Few sports arenas emphasize wine like Barclays, which offers grand cru Burgundy, Champagne and much more, sponsors events and has a wine club.",
+    "tags": [
+      "cooking",
+      "food",
+      "dining"
+    ],
+    "title": "At the Barclays Center, Fans Can Experience Some of the Finest Wines in the World",
+    "url": "https://nytimes.com/2026/11/26/dining/drinks/wine-basketball-barclays-center.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9333a228385d1aad",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-12-02T18:10:49+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "Let's talk about holiday baking that goes beyond cookies! These are the festive winter bakes to try. The list includes an ultra fragrant gingerbread cake, a bright citrus loaf, and the perfect flourless chocolate cake. Continue reading Holiday Baking Beyond Cookies on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Holiday Baking Beyond Cookies",
+    "url": "https://101cookbooks.com/holiday-baking-beyond-cookies/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "bf85a2289346a41f",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-12-01T18:03:15+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "A collection of much-loved winter salads. The ones I reach for when the weather cools and the produce turns bright and colorful. Fresh and vibrant salads that are a welcome contrast to the season\u2019s heavier meals. Continue reading 10 Winter Salads That Steal the Show on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "10 Winter Salads That Steal the Show",
+    "url": "https://101cookbooks.com/winter-salads/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ebf8f0fd8da64744",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-11-27T23:47:53+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "You don't need much to make a good sheet pan frittata. This one starts with a dusting of lemon zest across a sheet pan, and uses a simple egg, cream, salt and pepper base. Continue reading Sheet Pan Frittata on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Sheet Pan Frittata",
+    "url": "https://101cookbooks.com/sheet-pan-frittata/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "85b9b124755c074c",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-10-21T20:48:21+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "If you want to make beautifully creamy polenta on the stovetop, you're on the right page. The ingredient list is short, and the leftovers deliver meals for days. Continue reading Creamy Polenta on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Creamy Polenta",
+    "url": "https://101cookbooks.com/creamy-polenta/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "090af462c5eb36d0",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-10-13T02:57:53+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "A collection of roasted vegetables rooted in a favorite cooking technique. Roasting is one of the easiest ways to coax great flavor and tender textures from a wide range of ingredients. Nail the basics, then play around from there. Continue reading Roasted Vegetable Recipes on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Roasted Vegetable Recipes",
+    "url": "https://101cookbooks.com/roasted-vegetable-recipes/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "c4ad954928db1947",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-10-12T23:07:45+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "This hearty vegetable pot pie is made with a flaky, all-butter pie crust encasing a creamy, herbed potato, carrot, pea and onion filling. A homemade savory pie like this is such a treat! There are a couple tips you should know to help you take it from good to exceptional. Continue reading Vegetable Pot Pie on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Vegetable Pot Pie",
+    "url": "https://101cookbooks.com/vegetable-pot-pie/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "379a2bdcd3aef7ff",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-10-08T17:30:40+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "These lemon roasted potatoes are made extra-special with very little effort, thanks to crushed garlic, lemon juice, herbs, and olive oil. For when you want to level up your roasted potatoes, but aren\u2019t game for anything too wild. Continue reading Lemon Roasted Potatoes on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Lemon Roasted Potatoes",
+    "url": "https://101cookbooks.com/lemon-roasted-potatoes/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b319e2f3968d0bf3",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-10-01T22:44:25+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "Skipping the turkey? No problem! These vegetarian Thanksgiving recipes are all vibrant, seasonal, crowd pleasers. Continue reading 25 Vegetarian Thanksgiving Recipes on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "25 Vegetarian Thanksgiving Recipes",
+    "url": "https://101cookbooks.com/vegetarian-thanksgiving-recipes/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "16ad0993324f4d45",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-09-22T18:33:42+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "A beautiful butternut squash soup with enough substance to make a real meal of it. Finish each bowl with a colorful medley of toppings: a bright herb oil, toasted pepitas, goat cheese, or whatever else you have on hand. Peak meal in a bowl situation. Continue reading Butternut Squash Soup with Red Lentils on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Butternut Squash Soup with Red Lentils",
+    "url": "https://101cookbooks.com/butternut-squash-soup/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "6d63d2948ce1705b",
+    "metadata": {
+      "domain": "101cookbooks.com",
+      "publisher": "101 Cookbooks",
+      "publisher_url": null,
+      "source_url": "https://www.101cookbooks.com/feed"
+    },
+    "published_at": "2026-09-21T17:27:57+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "101 Cookbooks",
+    "summary": "A collection of my most loved pie recipes, the ones I can't stop baking. Sweet or savory, fruit-filled or hand-held, these pies come out of the oven beautiful and fragrant. Classic at heart, with just enough modern edge. Continue reading Pie Recipes: Favorite Sweet & Savory Pies on 101 Cookbooks",
+    "tags": [
+      "cooking",
+      "seasonal",
+      "produce-forward"
+    ],
+    "title": "Pie Recipes: Favorite Sweet & Savory Pies",
+    "url": "https://101cookbooks.com/pie-recipes/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "32f6913bada7ee2f",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-08T16:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+    "url": "https://latent.space/p/apify/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "eac8bd73ba66d4da",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-08T15:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "url": "https://latent.space/p/time-travel/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "8b11c44cc7be82ed",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-08T04:26:52+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "December 7, 2026 \u2014 Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+    "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "5ef29188b060c18c",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-07T22:44:03+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "\u201cFerraris should be rare. Cell therapy should not be rare.\u201d \u2014 Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "\ud83d\udd2c Robotics for Personal Cell Therapy with batch size = 1 \u2014 Fred Parietti, Multiply Labs",
+    "url": "https://latent.space/p/multiply/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "5ba31b7c09bae523",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-06T21:52:58+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "A systems thinking approach to AI Engineering",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "The Case for AI Systems Engineering",
+    "url": "https://latent.space/p/aisys/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "473e0d79353216ca",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-06T05:37:01+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "What we\u2019re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+    "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "2ab964afe905128c",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-05T02:53:58+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "December 4, 2026 \u2014 Is this loss?",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+    "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "383da0659301bd57",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-04T19:48:56+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+    "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "04c54e37faabd9ab",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-04T18:24:42+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+    "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "f9a28a3c933b9d05",
+    "metadata": {
+      "domain": "latent.space",
+      "publisher": "Latent Space",
+      "publisher_url": null,
+      "source_url": "https://www.latent.space/feed"
+    },
+    "published_at": "2026-12-04T04:47:10+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Latent Space",
+    "summary": "December 3, 2026 \u2014 More than $6B for the company behind Devin and one of its inference providers.",
+    "tags": [
+      "ai",
+      "agent-infrastructure",
+      "industry-analysis"
+    ],
+    "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B \u2014 Bots are Hot!",
+    "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "baaba48545ed0283",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "Christopher Nolan's epic leads the way for Chicago's critics.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "\u201cThe Odyssey\u201d Leads 2026 Chicago Film Critics Association Nominees",
+    "url": "https://rogerebert.com/features/the-odyssey-leads-2026-chicago-film-critics-association-nominees"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "3babf952fb28e586",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-08T14:22:19+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "An interview with the directors of the excellent \"Clarissa,\" one of the best films of 2026.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Three Different Movies in One Space: Twin Nigerian Directors Chuko and Arie Esiri on Adapting Virginia Woolf for \u201cClarissa\u201d",
+    "url": "https://rogerebert.com/interviews/three-different-movies-in-one-space-twin-nigerian-directors-chuko-and-arie-esiri-on-adapting-virginia-woolf-for-clarissa"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "f1b072c6bb83510a",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-07T17:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "It doesn\u2019t help that this year\u2019s mystery is the least interesting of the six to date, leaving even the undeniably talented leads a bit stranded, hundreds of miles from home.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "\u201cOnly Murders in the Building\u201d Loses Some of Its Charm by Leaving Home for Season 6",
+    "url": "https://rogerebert.com/streaming/only-murders-in-the-building-loses-some-of-its-charm-by-leaving-home-for-season-6"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "6363cc0c19ad6744",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-07T14:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "I am pleased to announce that nominations for the second annual FECK Awards have officially opened.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "The FECK Awards Will Return in 2027, Nominations Are Open",
+    "url": "https://rogerebert.com/chazs-blog/the-feck-awards-will-return-in-2027-nominations-are-open"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "8aa4de88fafd7f4b",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-07T14:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "An ode to the Chicago Med actress, who passed too soon at 48.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "The Catharsis of an Artist: Marlyne Nayokah Barrett (1978-2026)",
+    "url": "https://rogerebert.com/tributes/marlyne-nayokah-barrett-tribute"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "27ac17005d843118",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-07T14:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "An interview with the director and star of \"The Debut.\"",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Landing on Another Planet Where Everyone Was Nice: Jesse Eisenberg and Julianne Moore on \u201cThe Debut\u201d",
+    "url": "https://rogerebert.com/interviews/landing-on-another-planet-where-everyone-was-nice-jesse-eisenberg-and-julianne-moore-on-the-debut"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "aceea042eb6357b9",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-04T14:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "This year's festival celebrated the Asian diaspora and its many vivid ecosystems.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Reflections on the 2026 San Diego Asian Film Festival",
+    "url": "https://rogerebert.com/festivals/reflections-on-the-2026-san-diego-asian-film-festival"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "3e8ec75bc63588cf",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-03T17:17:19+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "A tribute to the star of \"Boston Public\" and \"Pushing Daisies,\" a Chicago native.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "A Familiar Face: Chi McBride (1961-2026)",
+    "url": "https://rogerebert.com/tributes/a-familiar-face-chi-mcbride-1961-2026"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ce690428de7adf95",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-03T14:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "The artistry and expense of this show are evident, creating a world in itself with its own fascinating rules and intrigues.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Thai Netflix Melodrama \u201cEmpress of Flames\u201d is Sumptuous, Seductive, and Frustrating",
+    "url": "https://rogerebert.com/streaming/empress-of-flames-thai-netflix-tv-review-2026"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "75afd2e80d0b4beb",
+    "metadata": {
+      "domain": "rogerebert.com",
+      "publisher": "RogerEbert.com",
+      "publisher_url": null,
+      "source_url": "https://www.rogerebert.com/feed"
+    },
+    "published_at": "2026-12-02T19:12:43+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "RogerEbert.com",
+    "summary": "Nell Minow picks some of her favorite Michael Caine performances.",
+    "tags": [
+      "movies",
+      "criticism",
+      "reviews"
+    ],
+    "title": "Michael Caine: Performances Worth a Second Look",
+    "url": "https://rogerebert.com/tributes/michael-caine-performances-worth-a-second-look"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b4c40ef5158374b5",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-08T22:47:16+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "There\u2019s nothing as festive as New York City during Christmastime: The streets are bedecked with twinkling lights, holiday markets are filled with the scent of mulled wine, and the giant tree at Rockefeller Center is the envy of every other city\u2019s efforts at presenting holiday cheer. Though most New York bars and restaurants will offer [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "The Best Holiday Bar Pop-Ups in NYC",
+    "url": "https://ny.eater.com/maps/best-holiday-christmas-decorations-restaurants-bars-nyc"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "25cc885c5416afa0",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-08T15:01:09+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "New York City\u2019s longtime Brooklyn Brewery is reopening in its new Williamsburg home later this month with a huge space at 1 Wythe Avenue, at Banker Street, on New Year\u2019s Eve, Thursday, December 31. The new Brooklyn Brewery is much larger than the original, which sat on North 11 Street for 30 years until it [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "Brooklyn Brewery\u2019s Huge Relocation Debuts on New Year\u2019s Eve",
+    "url": "https://ny.eater.com/news/415407/brooklyn-brewery-opens-new-location-reopens-larger-space-williamsburg-beer"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "34b314ca465f20a0",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-07T22:18:30+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "It\u2019s 7:45 p.m. on a Wednesday at French coastal restaurant Cafe Charmant in the West Village and Eugene Remm is at the host stand with his phone open to the SevenRooms app. The bar by the door is filled with diners waiting to be seated or having a nightcap; he seems to know them all. [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "The Man Who Makes New York Wait for a Table",
+    "url": "https://ny.eater.com/news/415337/eugene-remm-the-corner-store-oresh-cafe-charmant-the-eighty-six-nyc-2027"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "7576f1458b109e84",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-07T21:02:08+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "Welcome to the Eater Heatmap, focusing on the hottest new openings in Queens this month. Eater editors and writers do thorough reporting on the most exciting restaurant openings to hit their city, as well as smaller debuts on the radar. In this map, we narrow the field to those places in Queens that are drawing the most [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "The Best New Restaurants in Queens",
+    "url": "https://ny.eater.com/maps/best-new-queens-restaurants-heatmap"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ba60fd4eecf2c600",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-07T18:52:18+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "Mike Bagale, the chef behind Sip & Guzzle, the two-in-one cocktail bar that landed the No. 1 spot in the 50 Best Bars in North America, is opening his first restaurant as a chef owner. His new place will be called Cherry Club, a steakhouse at 141 W. 10th Street, between Greenwich Avenue and Waverly [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "Alinea\u2019s Former Chef Is Opening a West Village Steakhouse With Simon Kim",
+    "url": "https://ny.eater.com/news/415322/cherry-club-mike-bagale-kat-odell-simon-kim-west-village-steakhouse-nyc-2027"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "e0bd75040b00c270",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-04T19:53:13+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "We\u2019ve been covering various NYC restaurants, food, drinks, bars, etc. news intel over on our daily newsletter (please sign up if you haven\u2019t already!), but we\u2019re also making it easier for everyone to catch up by rounding \u2018em up here every week (check out November, October, September, August, July, and June). Greenpoint bar Me & [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "ICYMI: 15 Years Later, No More Paulie Gee\u2019s Pies at His Original Location",
+    "url": "https://ny.eater.com/news/415314/nyc-restaurant-news-december-2026"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "dff2ad2a11b86e8a",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-04T15:06:50+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "Welcome to the Eater Cocktail Heatmap, focusing on the hottest new bar openings in New York every month. Eater editors do thorough reporting on the most exciting restaurant openings to hit the city, as well as smaller openings worth having on the radar. In this monthly map, we narrow the field to cocktail bars that are drawing the most [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "The Best New Cocktail Bars in New York City, According to Eater Editors",
+    "url": "https://ny.eater.com/maps/nyc-best-new-cocktail-bars-heatmap"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "49bc8ee97b02df83",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-03T20:13:27+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "Welcome to the Eater Heatmap, focusing on the hottest new openings in Brooklyn this month. Eater editors do thorough reporting on the most exciting restaurant openings to hit their city, as well as smaller openings worth having on the radar. In this map, we narrow the field to those places in Brooklyn that are drawing [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "The Best New Restaurants in Brooklyn, According to Eater Editors",
+    "url": "https://ny.eater.com/maps/best-new-restaurants-brooklyn-heatmap"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "785de2cb6a90ae6b",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-03T18:28:21+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "Following the buzzy February debut of Ambassadors Clubhouse in the film studio A24\u2019s Nomad headquarters, JKS Restaurants is on track to open a follow-up restaurant in early 2027. Berenjak, the Persian restaurant from chef Kian Samyani, is coming to Noho in early 2027, at 324 Lafayette Street, at East Houston Street. This is the first [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "Another London Blockbuster Restaurant Headed to Noho",
+    "url": "https://ny.eater.com/news/415280/berenjak-persian-restaurant-jks-kian-samyani"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "5feb39fbc74dcdb4",
+    "metadata": {
+      "domain": "ny.eater.com",
+      "publisher": "Eater NY",
+      "publisher_url": null,
+      "source_url": "https://ny.eater.com/rss/index.xml"
+    },
+    "published_at": "2026-12-03T16:54:39+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Eater NY",
+    "summary": "This is Eater NY\u2019s new guide to all of the new restaurants, bars, and cafes that have opened around New York City in December 2026, in a brand-new format as a map. Throughout the month, we\u2019ll update the list weekly (see: October, September, August, July, June, May, April, March, February, January). When we\u2019ve been to [\u2026]",
+    "tags": [
+      "nyc-food",
+      "restaurants",
+      "openings"
+    ],
+    "title": "All the New Restaurant Openings to Know in New York City",
+    "url": "https://ny.eater.com/maps/nyc-new-restaurant-openings-2026"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "8a3e9026c795dbb7",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-12-01T22:20:04+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "The directors of Clarissa and Dao discuss the connections between their new films",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Esiri Brothers and Alain Gomis",
+    "url": "https://filmcomment.com/the-film-comment-podcast-esiri-brothers-and-alain-gomis/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "4c59de7b8e30b0fd",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-11-24T21:09:47+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "The director and cast join to discuss their darkly funny and moving portrait of a community theater troupe",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Jesse Eisenberg, Julianne Moore, Paul Giamatti, and Halle Bailey on The Debut",
+    "url": "https://filmcomment.com/the-film-comment-podcast-jesse-eisenberg-julianne-moore-paul-giamatti-and-halle-bailey-on-the-debut/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9696609410ce0224",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-11-10T17:48:04+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "Critics and scholars Erika Balsom and Genevieve Yue join to discuss their new books",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Fall 2026 Books",
+    "url": "https://filmcomment.com/the-film-comment-podcast-fall-2026-books/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "c4d44fce081649fe",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-10-28T15:59:02+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "The producer (and William Greaves\u2019s granddaughter) speaks with the filmmaker about the newly resurrected portrait of the Harlem Renaissance",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Liani Greaves and Barry Jenkins on Once Upon a Time in Harlem",
+    "url": "https://filmcomment.com/the-film-comment-podcast-liani-greaves-and-barry-jenkins-on-once-upon-a-time-in-harlem/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "a59b9a8f1f84876d",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-10-22T21:56:14+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "Inney Prakash and Michael Blair join to debate You Can See Everything , Digger , and Your Mother Your Mother Your Mother",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Fall 2026 New Releases",
+    "url": "https://filmcomment.com/the-film-comment-podcast-fall-new-releases/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0fd70d3184a39341",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-10-13T20:22:16+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "Critics Bilge Ebiri and Molly Haskell join for a spirited wrap-up of this year\u2019s edition",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: NYFF64 Festival Report",
+    "url": "https://filmcomment.com/the-film-comment-podcast-nyff64-festival-report/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9f78a5bed953782d",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-10-09T15:49:53+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "Ayanna Dozier and Melissa Anderson join to discuss several films from this year\u2019s lineup that push the boundaries of sensuality and desire on screen",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Sex in the Cinema at NYFF64",
+    "url": "https://filmcomment.com/the-film-comment-podcast-sex-in-the-cinema-at-nyff64/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9fb8583a22af2029",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-09-29T15:47:39+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "Shorts by Kamal Aljafari, Camilo Restrepo, and Heather Landsman are debated by participants in this year\u2019s Film at Lincoln Center Critics Academy",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Critics Academy x NYFF Shorts #2",
+    "url": "https://filmcomment.com/the-film-comment-podcast-critics-academy-x-nyff-shorts-2/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "da2d12f6df137bb5",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-09-25T17:43:59+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "Participants in this year\u2019s Film at Lincoln Center Critics Academy discuss shorts by Peggy Ahwesh, Adam Piron, and Kevin Jerome Everson",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Critics Academy x NYFF Shorts #1",
+    "url": "https://filmcomment.com/the-film-comment-podcast-critics-academy-x-nyff-shorts-1/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b9af2c35db817e6f",
+    "metadata": {
+      "domain": "filmcomment.com",
+      "publisher": "Film Comment",
+      "publisher_url": null,
+      "source_url": "https://www.filmcomment.com/feed/"
+    },
+    "published_at": "2026-09-14T18:45:57+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Film Comment",
+    "summary": "Mariona Borrull, Leonardo Goi, Luke Hicks, and \u00d6yk\u00fc Sofuo\u011flu discuss NAZA , Company , and more",
+    "tags": [
+      "movies",
+      "criticism",
+      "essays"
+    ],
+    "title": "The Film Comment Podcast: Venice 2026 #6: Long Night",
+    "url": "https://filmcomment.com/the-film-comment-podcast-venice-2026-6-long-night-naza-company-a-little-bit-of-light/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "79c309b8e9d84704",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-08T20:25:36+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "Some luxury condos are forgoing sales galleries for rooms at the city\u2019s priciest private clubs.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "Condo Sales Are Going Members-Only",
+    "url": "http://curbed.com/article/luxury-condos-selling-units-out-private-clubs.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "d598b4102d74bb13",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-08T18:34:41+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "He transformed the former home of EyeSwoon\u2019s Athena Calderone before he moved in.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "Bjarke Ingels Is Selling His Dumbo Penthouse",
+    "url": "http://curbed.com/article/bjarke-ingels-dumbo-penthouse-selling-calderone.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "0578bd28203d6d50",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-07T21:54:50+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "His latest idea for the Kennedy Center has no purpose beyond covering up its modernist fa\u00e7ade.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "Trump\u2019s Dollar General Acropolis",
+    "url": "http://curbed.com/article/trump-kennedy-center-lincoln-memorial-corinthian-column-fever-dream.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "31ecdbb7fed01634",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-07T21:15:35+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "Five apartments were listed in just over a week \u2014 even though it\u2019s the December dead zone. Brokers say it\u2019s a coincidence.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "A Rush to Sell at 432 Park?",
+    "url": "http://curbed.com/article/432-park-avenue-listings-billionaires-row.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "887f0d9608a3700f",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-07T13:00:45+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "And a Park Slope one-bedroom with tin ceilings less than a block from Prospect Park.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "A Two-Bedroom With a Painted-Glass Transom in Washington Heights for $499K",
+    "url": "http://curbed.com/article/nyc-apartments-under-a-million-washington-heights-park-slope-gramercy-upper-west-side.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b42b2e01d9e81bb6",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-04T12:00:02+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "This week\u2019s worth-it New York City apartment listings.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "Good Chintz, a Better Balcony, and Great Casements",
+    "url": "http://curbed.com/article/best-nyc-apartments-for-rent-december-4-2026.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "c0e74a578a9b0147",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-03T19:01:27+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "And that\u2019s a good thing.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "Mamdani\u2019s New Streets Plan is Less Heroic Than it Seems",
+    "url": "http://curbed.com/article/mamdani-new-streets-plan-heroic-dot-resources.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "3e0f4cfd5d3ce4b7",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-03T12:00:44+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "The crowd moshed to Ramones hits at the sold-out show at Irving Plaza.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "The Look Book Goes to a Marky Ramone Concert",
+    "url": "http://curbed.com/article/marky-ramone-concert-photos.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "00493c87babc8b6b",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-02T17:51:24+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "A staffed intercom, they say, can\u2019t sort 50 packages a day or run the wheelchair lift, and they\u2019re suing the state and their landlord.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "The Upper West Siders Fighting to Keep Their Doorman",
+    "url": "http://curbed.com/article/upper-west-side-renters-virtual-doormen-jobs-lawsuit.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "9693da2060fbb944",
+    "metadata": {
+      "domain": "curbed.com",
+      "publisher": "Curbed",
+      "publisher_url": null,
+      "source_url": "https://www.curbed.com/rss/index.xml"
+    },
+    "published_at": "2026-12-02T16:08:51+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Curbed",
+    "summary": "The rent is discounted, but the use is restricted. Finding a tenant can take years.",
+    "tags": [
+      "nyc",
+      "urbanism",
+      "housing"
+    ],
+    "title": "The Mysterious Retail Vacancies Plaguing New Luxury Buildings",
+    "url": "http://curbed.com/article/empty-retail-ground-floor-community-facility.html"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "bb237a72cdc78864",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-08T01:51:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Nine years after he asked the LetsRun forums how to break 4:40 for the mile, Yaseen Abdalla almost ran that pace for a full marathon and clocked 2:03:30 in Valencia. We look at what might explain his rise, revisit Marcelo Mantecon \u2019s dive to win NXN, and break down a CIM where 146 runners hit U.S. Olympic Trials times, including a Dartmouth grad who never ran in college but ran 2:09:02. The post WTW: An American has run 2:03:30 in the marathon, an NXN for the ages, and madness at CIM appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "WTW: An American has run 2:03:30 in the marathon, an NXN for the ages, and madness at CIM",
+    "url": "https://letsrun.com/news/2026/12/wtw-an-american-has-run-20330-in-the-marathon-an-nxn-for-the-ages-and-madness-at-cim/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "401b64adcc0fc319",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-07T07:55:59+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Acer Iverson (2:08:37) and Kassie Parker (2:22:28) won US marathon titles in their debuts at CIM, with Parker smashing the course record. A record 82 men and 64 women hit the Olympic Trials qualifying standards. The post Marathon Debutants Acer Iverson and Kassie Parker Win 2026 Cal International Marathon appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "Marathon Debutants Acer Iverson and Kassie Parker Win 2026 Cal International Marathon",
+    "url": "https://letsrun.com/news/2026/12/marathon-debutants-acer-iverson-and-kassie-parker-win-2026-cal-international-marathon/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "87187c63c64ff989",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-07T07:55:25+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Acer Iverson and Kassie Parker got the wins as 146 runners hit the Olympic Trials qualifying standard in the marathon. The post 2026 CIM Results \u2013 Acer Iverson and Kassie Parker Win Cal International Marathon appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "2026 CIM Results \u2013 Acer Iverson and Kassie Parker Win Cal International Marathon",
+    "url": "https://letsrun.com/news/2026/12/2026-cim-results-record-82-olympic-trials-qualifiers-at-cal-international-marathon/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "f3281037f884eca5",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-06T18:19:20+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Ngetich and Fotyen Tesfay were both on WR pace at halfway but both slowed significantly in the wet conditions. Former 8:13 steepler Deriba earned the biggest win of his career in the men's race. The post 2026 Valencia Marathon: Agnes Ngetich (2:15:31) & Tesfaye Deriba (2:03:11) win in the rain appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "2026 Valencia Marathon: Agnes Ngetich (2:15:31) & Tesfaye Deriba (2:03:11) win in the rain",
+    "url": "https://letsrun.com/news/2026/12/2026-valencia-marathon-agnes-ngetich-21531-tesfaye-deriba-20311-win-in-the-rain/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "23aec3a135943d9d",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-06T17:25:58+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Abdalla, who was born and raised in the US and does his big workouts on the treadmill at Life Time gym in Austin, just ran more than a minute faster than Conner Mantz 's 2:04:43 American record. It won't count as the US record as Abdalla chose to represent Sudan internationally but it's one of, if not the wildest stories of the year. MB: OFFICIAL VALENCIA 2026 THREAD MB: Yassen Abdalla is the best American marathoner MB: Is Yaseen proof that talent isn\u2019t fully required? MB: New American Marathon Record - Yaseen Abdalla has broken the American record by more than a minute MB: Adidas screwed the pooch on the Adios Pro 5 The post American* Yaseen Abdalla runs 2:03:30 in Valencia: Are we witnessing a treadmill revolution in the marathon? appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "American* Yaseen Abdalla runs 2:03:30 in Valencia: Are we witnessing a treadmill revolution in the marathon?",
+    "url": "https://letsrun.com/news/2026/12/american-yaseen-abdalla-runs-20330-in-valencia-are-we-witnessing-a-treadmill-revolution-in-the-marathon/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ac6efbbd7b960641",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-06T04:25:47+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Get a link to a free live stream here and track the runners here as well. The post 2026 Valencia Marathon Results, Streaming and Live Tracking Information appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "2026 Valencia Marathon Results, Streaming and Live Tracking Information",
+    "url": "https://letsrun.com/news/2026/12/2026-valencia-marathon-results-streaming-and-live-tracking-information/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "6df19ea71674badd",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-05T21:14:49+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Plus Oregon's Simeon Birnbaum says he's considering running the 3k/5k double at NCAA indoors after running a pb of 13:11 for 3rd. * MB: Official 2026 BU Sharon Colyear-Danville Opener Live Discussion Thread. The post Whittni Morgan (14:56) & Elsingi Kipruto (13:08) Win 2026 BU Opener 5Ks; Simeon Birnbaum Runs 13:11 PB appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "Whittni Morgan (14:56) & Elsingi Kipruto (13:08) Win 2026 BU Opener 5Ks; Simeon Birnbaum Runs 13:11 PB",
+    "url": "https://letsrun.com/news/2026/12/whittni-morgan-1456-simeon-birnbaum-runs-1311-pb/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "82f5e3a476ce3fb2",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-05T20:36:49+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "The 2026 Nike Cross Nationals delivered an all-time finish as Marcelo Mantecon and Abdi Hassan both broke the Glendoveer course record in 14:32.3 that Mantecon won with an epic DIVE at the line. Plus, Leah Starkey capped an undefeated season, Niwot's boys three-peated, and Union Catholic's girls dominated. The post 2026 NXN Results: Marcelo Mantecon dives at the line to win Nike Cross Nationals in course-record 14:32.3 appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "2026 NXN Results: Marcelo Mantecon dives at the line to win Nike Cross Nationals in course-record 14:32.3",
+    "url": "https://letsrun.com/news/2026/12/2026-nxn-results-marcelo-mantecon-dives-at-the-line-to-win-nike-cross-nationals-in-course-record-1432-3/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "33a1a65db391919b",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-05T05:08:29+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "Get the results and live streaming info here. The post 2026 Nike Cross Nationals (NXN) Results and Live Stream appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "2026 Nike Cross Nationals (NXN) Results and Live Stream",
+    "url": "https://letsrun.com/news/2026/12/2026-nike-cross-nationals-nxn-results-and-live-stream/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ec5756d0aa730131",
+    "metadata": {
+      "domain": "letsrun.com",
+      "publisher": "LetsRun",
+      "publisher_url": null,
+      "source_url": "https://www.letsrun.com/feed/"
+    },
+    "published_at": "2026-12-05T01:33:59+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "LetsRun",
+    "summary": "After an insane 23-mile treadmill workout at 4:28/mile pace, Yaseen Abdalla says he's targeting 2:02 in Valencia. Ethan Shuley says he's in his best shape ever after running 2:08 in Sydney. And does Kenenisa Bekele have anything left at 44? The post 2026 Valencia Marathon: How will Kenenisa Bekele, Yaseen Abdalla, & Ethan Shuley fare? appeared first on LetsRun.com .",
+    "tags": [
+      "running",
+      "elite-running",
+      "race-commentary"
+    ],
+    "title": "2026 Valencia Marathon: How will Kenenisa Bekele, Yaseen Abdalla, & Ethan Shuley fare?",
+    "url": "https://letsrun.com/news/2026/12/2026-valencia-marathon-how-will-kenenisa-bekele-yaseen-abdalla-ethan-shuley-fare/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ffd4a0c1c2a0e84b",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-11-19T23:00:45+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "\u201cTwenty years of Thanksgivings on Smitten Kitchen!\u201d I told Ed Levine yesterday, as we chatted for an upcoming podcast episode [I\u2019ll link it here as soon as it\u2019s live], a statistic that remains baffling to me. What should one even have to show for two decades of Thanksgiving recipes, ideas, and advice? A degree in dry brining? A medal in single-oven-side-dish-rewarming Jenga? A metamorphosis into my final form: a human-shaped holiday cooking questions hotline (it\u2019s me, or at least the texts on my phone)? Aspirationally, all of the above? Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "chocolate pecan pie bars",
+    "url": "https://smittenkitchen.com/2026/11/chocolate-pecan-pie-bars/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "f7c3b2f7bd875b1e",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-10-21T15:25:02+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "Even though we\u2019re having a relatively warm (and delightful) fall, my cravings for carbs-wrapped-in-carbs, caramelized onions, and earthy skillets of vegetables don\u2019t care. Plus, as we\u2019re in the thick of busy times \u2014 this year it\u2019s college applications, middle school adjustments, me, working on a new cookbook for you \u2014 any time a full meal can be made in one pan and not feel joyless or compromised, it\u2019s going immediately in our dinner rotation. This sure did. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "skillet pierogi with mushrooms",
+    "url": "https://smittenkitchen.com/2026/10/skillet-pierogi-with-mushrooms/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "6b54ba767da181f6",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-09-30T21:00:08+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "Twenty years ago, I started this website because I wanted a place to share recipes I was excited about, as it\u2019s practically coded into my DNA to be an unfettered yap about the things I love. [ This is me. ] The larger context was that upon reaching so-called adulthood, I\u2019d found that while I knew how to cook, there were still so many things I hadn\u2019t figured out, such as: how to turn a can of tomatoes into not just an okay pasta sauce, but a spectacular one ; how to make really good meatballs ; perfect hummus ; and a crumb cake I\u2019d want to make forever. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "simple chicken tacos",
+    "url": "https://smittenkitchen.com/2026/09/simple-chicken-tacos/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "61bae54b7a5b217f",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-09-16T15:28:36+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "If you\u2019re one of those people who gets irritated by the specter of pumpkin spice \u2014 or, gasp, Halloween decor \u2014 on an 85-degree week in September; if you understand that there are what will feel like infinite months left to spend shivering and longing for stew, and there\u2019s no reason to beckon them any sooner; if you find yourself gritting out \u201cbut there\u2019s another week of summer!\u201d at your screen when confronted with ads for wool coats and other things you simply refuse to acknowledge before you must, come sit down . You\u2019re among friends. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "tomato risotto with frizzled red onions",
+    "url": "https://smittenkitchen.com/2026/09/tomato-risotto-with-frizzled-red-onions/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "2e84b9ffaae23eed",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-08-28T12:07:56+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "A friend asked me last week how long it takes to get a recipe right. I told him the only answer I know: As long as it takes. I\u2019d like to be someone who could \u201cadjust my expectations,\u201d make peace with \u201cclose enough,\u201d or have the slightest amount of chill when it\u2019s clear that whatever I\u2019m trying to do isn\u2019t something I can pull off, but we\u2019re wired how we\u2019re wired. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "peach cobbler loaf",
+    "url": "https://smittenkitchen.com/2026/08/peach-cobbler-loaf/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "25386e0932c87be5",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-08-12T19:51:18+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "It is an error that needs correcting that in the near-20 years of plugging recipes into this url, only a few truly star cucumbers \u2014 and highly unrepresentative too, given that we are probably eating some format of cucumbers at half the nights of the week with dinner, and snacking on them throughout all of the other days. Crunchy, cold, hydrating, inexpensive, and taking well to any region of ingredients you wish to apply, I don\u2019t need to sell you on their appeal, especially as we slog through our n th heat wave of the summer. I suspect that the lack of cucumber representation in the archives has more to do with the fact that little about cucumber salads brings out my inner obsessive recipe finetuner; usually I\u2019m just throwing it together. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "cucumber salad with sesame and rice vinegar",
+    "url": "https://smittenkitchen.com/2026/08/cucumber-salad-with-sesame-and-rice-vinegar/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "ec9e7fe22231b766",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-07-28T20:15:40+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "Do you ever look around at the ingredients available to you, the energy you have to give to the cooking process \u2014 or, as I recently explained to a medium-sized child shortly before I got uninvited from future family events, the amount of fudge you have left to give from your, uh, bucket of fudge \u2014 and decided to boil spaghetti, toss it with garlicky olive oil, and call it dinner? Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "spaghetti aglio e olio",
+    "url": "https://smittenkitchen.com/2026/07/spaghetti-aglio-e-olio/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "b0bd070265f35154",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-07-17T14:23:19+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "I realize as far as recipes go, suggesting one needs one for lemonade is questionable. What\u2019s next, a set of detailed instructions for salted water, simple syrup, or buttered noodles? ( Whoops! ) But it turns out I have opinions on everything and there\u2019s no time like the n th heat wave of the summer to share what I consider the correct, best formula for lemonade and it is \u2014 who could have ever seen this coming? \u2014 mine. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "house lemonade",
+    "url": "https://smittenkitchen.com/2026/07/house-lemonade/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "f1cfa8197bc21741",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-07-01T17:58:36+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "In something I never expected to have to clarify, this is a hot dog recipe but it is not a recipe for hot dogs. I know that I have a history of making foods from scratch that most sane people do not feel the need to \u2014 cream cheese , fig newtons , bagels , vanilla extract , and [coming soon] almond extract too \u2014 but I do still leave \u201c grinding meat with spices, salt, and curing agents into a smooth, fine emulsion\u201d before being \u201cstuffed into casings and smoked\u201d to the experts, usually at Hebrew National. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "hot dogs with vinegared iceberg and potato chips",
+    "url": "https://smittenkitchen.com/2026/07/hot-dogs-with-vinegared-iceberg-and-potato-chips/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:33:52+00:00",
+    "id": "1d331a74ed22cb12",
+    "metadata": {
+      "domain": "smittenkitchen.com",
+      "publisher": "Smitten Kitchen",
+      "publisher_url": null,
+      "source_url": "https://smittenkitchen.com/feed/"
+    },
+    "published_at": "2026-06-17T16:02:59+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Smitten Kitchen",
+    "summary": "In 2007, when this website was still in its infancy, I shared a recipe for a layered strawberry chiffon shortcake . I\u2019d never made a chiffon cake before, but I brought it to a friend\u2019s rooftop birthday BBQ, correctly assuming that no one would be unhappy with a towering, featherweight cake sandwiched with whipped cream and fresh strawberries, however inexpertly made. Read more \u00bb",
+    "tags": [
+      "cooking",
+      "home-cooking"
+    ],
+    "title": "strawberry chiffon shortcake, perfected",
+    "url": "https://smittenkitchen.com/2026/06/strawberry-chiffon-shortcake-perfected/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "f75ab0a8500c7eb7",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T21:11:24+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "The proposals, seeking to expand intelligence sharing and further integrate the two countries\u2019 defense sectors, have encountered skepticism in Congress.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "U.S.-Israeli security plan likely to be cut from Pentagon policy bill",
+    "url": "https://washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "db748509a0c0628d",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T18:42:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "Ulrich Siegmund of the far-right, anti-immigrant Alternative for Germany party breached coordinated resistance from other parties to become premier of Saxony-Anhalt state.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "In far-right breakthrough, Germany\u2019s AfD wins control of a regional government",
+    "url": "https://washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "a1ef61b87b3f6933",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T14:59:34+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "Belgian police said Jessica Lancini was serving a 30-year sentence after being convicted of murder. She walked out of prison after switching places with her teenage daughter, according to Belgian media.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Convicted murderer escapes Belgian prison after swapping clothes with daughter",
+    "url": "https://washingtonpost.com/world/2026/12/08/convicted-murderer-escapes-belgian-prison-after-swapping-clothes-with-daughter/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "9f4d95196fd4cf4c",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T14:32:06+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "The warning ahead of a Friday deadline for a deal on government funding represented a major escalation from the pressure tactics the White House has employed in previous showdowns with Congress.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+    "url": "https://washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "aceaab1beb2b7b9a",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T13:45:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "Romano Floriani Mussolini, who says he\u2019s uninterested in politics, wears a jersey with his first name to avoid controversy. This isn\u2019t the first time it\u2019s found him.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "As Mussolini\u2019s soccer-playing descendant scores, fans make apparent fascist salutes",
+    "url": "https://washingtonpost.com/world/2026/12/08/mussolinis-soccer-playing-descendant-scores-fans-make-apparent-fascist-salutes/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "95a02f2151df3d3f",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T10:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "A new Gallup poll offers rare insight into Iranian public opinion. Nearly a third are \u201csuffering.\u201d",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Iranians take increasingly dismal view of their leaders and economy, poll shows",
+    "url": "https://washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "1d3c79f0b4a3f88e",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T10:00:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "The Trump administration banished Phone Chomsavanh to a prison in southern Africa. Now he faces his future in a homeland he never knew.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "One man\u2019s journey around the world in Trump\u2019s deportation machine",
+    "url": "https://washingtonpost.com/politics/2026/12/08/one-mans-journey-around-world-trumps-deportation-machine/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "c61a9b3bd2b51f05",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-08T01:12:59+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "On Friday, Mylrea was a villain of the Cuban government. On Sunday, he was hiding in the vast wilds of South Florida, where a fishing captain stumbled upon him.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Steve Mylrea wanted to \u2018liberate\u2019 Cuba. Now he\u2019s vanished into the Everglades.",
+    "url": "https://washingtonpost.com/world/2026/12/07/steve-mylrea-wanted-liberate-cuba-now-hes-vanished-into-everglades/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "ddea25c9b52a6a7d",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-07T23:53:34+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "Many of the missing Americans had traveled to Nepal to make a spiritual pilgrimage to Mount Kailash in Chinese-occupied Tibet.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Nearly 4,000 missing in Nepal floods declared dead, including about 70 Americans",
+    "url": "https://washingtonpost.com/world/2026/12/07/nearly-4000-missing-nepal-floods-declared-dead-including-about-70-americans/"
+  },
+  {
+    "fetched_at": "2026-12-09T00:34:00+00:00",
+    "id": "e335b0fd139f6ed0",
+    "metadata": {
+      "domain": "washingtonpost.com",
+      "publisher": "Washington Post World",
+      "publisher_url": null,
+      "source_url": "https://feeds.washingtonpost.com/rss/world"
+    },
+    "published_at": "2026-12-07T19:40:00+00:00",
+    "query": null,
+    "query_set": null,
+    "ranking_weight": 1.0,
+    "source_kind": "curated_feed",
+    "source_name": "Washington Post World",
+    "summary": "The Ukrainian prime minister also warned that ongoing British help was likely to make the U.K. a Russian target.",
+    "tags": [
+      "general",
+      "world",
+      "context"
+    ],
+    "title": "Zelensky, in London, wins pledge of missiles to be rushed from Britain",
+    "url": "https://washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
+  }
+]
