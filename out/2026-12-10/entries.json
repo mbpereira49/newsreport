@@ -1,0 +1,88 @@
+[
+  {
+    "body": "distribution at press time",
+    "cluster_id": "696b4a3db8befb1b",
+    "dek": "The Top 10 films that premiered in 2026 but did not have U.S.",
+    "headline": "Best Undistributed Films of 2026",
+    "source_ids": [
+      "696b4a3db8befb1b-s1",
+      "696b4a3db8befb1b-s2",
+      "696b4a3db8befb1b-s3"
+    ],
+    "why_it_matters": "Flagged from 2 sources in criticism, essays, movies."
+  },
+  {
+    "body": "",
+    "cluster_id": "bcdf4bbb00ccfeab",
+    "dek": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and...",
+    "headline": "datasette-llama-server-mac 1.1.1a0",
+    "source_ids": [
+      "bcdf4bbb00ccfeab-s1",
+      "bcdf4bbb00ccfeab-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "9933c5957c7b1d01",
+    "dek": "In a year when history was top of mind, these releases found new wonder in the past and imagined twisty and textured paths forward.",
+    "headline": "Best Jazz Albums of 2026",
+    "source_ids": [
+      "9933c5957c7b1d01-s1",
+      "9933c5957c7b1d01-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in arts, context, culture."
+  },
+  {
+    "body": "Compiled, designed, and distributed by The Independent Publishers Caucus. * 1. The Calamity",
+    "cluster_id": "0cdea78cb5bf64ed",
+    "dek": "Here are this week\u2019s Independent Press Top 40 Bestsellers for fiction, based on sales in hundreds of independent bookstores nationwide, generously provided by the American Booksellers Association.",
+    "headline": "The Independent Press Top 40 Bestsellers: Fiction",
+    "source_ids": [
+      "0cdea78cb5bf64ed-s1",
+      "0cdea78cb5bf64ed-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "",
+    "cluster_id": "988ce64cd0c3d322",
+    "dek": "Eugene Remm, a self-made Russian immigrant, and his partners have built a small empire and an A-list following by focusing on service and dazzle.",
+    "headline": "The Quiet Man Who Runs Corner Store, One of NYC\u2019s Buzziest Restaurants",
+    "source_ids": [
+      "988ce64cd0c3d322-s1",
+      "988ce64cd0c3d322-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in cooking, dining, food."
+  },
+  {
+    "body": "Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other co",
+    "cluster_id": "d8f8d573c27a24df",
+    "dek": "I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 .",
+    "headline": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "source_ids": [
+      "d8f8d573c27a24df-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.",
+    "cluster_id": "31a5fca20390e13e",
+    "dek": "Senator Rand Paul appeared to escalate a yearslong feud with Dr.",
+    "headline": "\u2018Nice Feet\u2019: Republicans Release Texts Meant to Tarnish Fauci",
+    "source_ids": [
+      "31a5fca20390e13e-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "babdf582969f2680",
+    "dek": "",
+    "headline": "New York City unveils major public spaces plan inspired by global cities",
+    "source_ids": [
+      "babdf582969f2680-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
