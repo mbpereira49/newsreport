@@ -1,0 +1,84 @@
+[
+  {
+    "body": "These are the 42 books we loved most in 2026. | Lit Hub Who needs ASMR to fall asleep when you can listen to dead poets instead? | Lit Hub Craft These 100",
+    "cluster_id": "2b750ddee724d86f",
+    "dek": "This was a great year for reading!",
+    "headline": "Lit Hub Weekly: December 7 \u2013 11, 2026",
+    "source_ids": [
+      "2b750ddee724d86f-s1",
+      "2b750ddee724d86f-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "distribution at press time",
+    "cluster_id": "aeda3317175fbf2b",
+    "dek": "The Top 10 films that premiered in 2026 but did not have U.S.",
+    "headline": "Best Undistributed Films of 2026",
+    "source_ids": [
+      "aeda3317175fbf2b-s1",
+      "aeda3317175fbf2b-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in criticism, essays, movies."
+  },
+  {
+    "body": "",
+    "cluster_id": "cab90b400f7af8e7",
+    "dek": "December 10, 2026 \u2014 The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+    "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
+    "source_ids": [
+      "cab90b400f7af8e7-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, industry-analysis."
+  },
+  {
+    "body": "What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+    "cluster_id": "2d280c3a241c9d6e",
+    "dek": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile.",
+    "headline": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+    "source_ids": [
+      "2d280c3a241c9d6e-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, industry-analysis."
+  },
+  {
+    "body": "Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party servic",
+    "cluster_id": "7a96fa70a20116ed",
+    "dek": "This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.",
+    "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "source_ids": [
+      "7a96fa70a20116ed-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identif",
+    "cluster_id": "cf61fc4c157292d3",
+    "dek": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video .",
+    "headline": "datasette-auth-atproto 0.1",
+    "source_ids": [
+      "cf61fc4c157292d3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "e6abd4c74eda6ea5",
+    "dek": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+    "headline": "Advice for new people in ML",
+    "source_ids": [
+      "e6abd4c74eda6ea5-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in ai, model-analysis, practitioner-analysis."
+  },
+  {
+    "body": "Heated Rivalry, the seismic franchise about star-crossed players whose competitive chemistry rises off the ice, is getting a Christmas movie. Don\u2019t hit the penalty box just yet. Heated Rivalry Presents\u2026A",
+    "cluster_id": "38a0900b114e6942",
+    "dek": "All ye horny hockey jocks, looks like Santa\u2019s heard your prayers.",
+    "headline": "Ho, ho, ho\u2026ckey! We\u2019re getting a Heated Rivalry Christmas movie.",
+    "source_ids": [
+      "38a0900b114e6942-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  }
+]
