@@ -1,0 +1,83 @@
+[
+  {
+    "body": "These are the 42 books we loved most in 2026. | Lit Hub Who needs ASMR to fall asleep when you can listen to dead poets instead? | Lit Hub Craft These 100",
+    "cluster_id": "2b750ddee724d86f",
+    "dek": "This was a great year for reading!",
+    "headline": "Lit Hub Weekly: December 7 \u2013 11, 2026",
+    "source_ids": [
+      "2b750ddee724d86f-s1",
+      "2b750ddee724d86f-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy f",
+    "cluster_id": "ef31b5dee36f26e2",
+    "dek": "Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.",
+    "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "source_ids": [
+      "ef31b5dee36f26e2-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-s",
+    "cluster_id": "007d52bd4a5c6cd6",
+    "dek": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.",
+    "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "source_ids": [
+      "007d52bd4a5c6cd6-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "She posted online about the killing of Liang Jiecai.",
+    "cluster_id": "a829fb5b3a527489",
+    "dek": "The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday.",
+    "headline": "Azealia Banks\u2019s Show Is Canceled After Her Racist Posts About Liang",
+    "source_ids": [
+      "a829fb5b3a527489-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "Hicks as a cardinal on Sunday, a promotion shared by eight of New York\u2019s last 10 leaders.",
+    "cluster_id": "7ca0b38694be85a0",
+    "dek": "Pope Leo XIV appointed Archbishop Ronald A.",
+    "headline": "N.Y. Archbishop Will Become a Top Adviser to Pope Leo as a Cardinal",
+    "source_ids": [
+      "7ca0b38694be85a0-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "c6a7ac5be85b9d9c",
+    "dek": "Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.",
+    "headline": "\u2018Hate Don\u2019t Win\u2019: Milwaukee Muslims Call for Shift in Political Rhetoric",
+    "source_ids": [
+      "c6a7ac5be85b9d9c-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "The gunman fled the scene and was being sought, the police said.",
+    "cluster_id": "d72d249d1e916ca0",
+    "dek": "The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening.",
+    "headline": "One Dead in Shooting at Indiana Mall, Police Say",
+    "source_ids": [
+      "d72d249d1e916ca0-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "1804033efd8ad24d",
+    "dek": "",
+    "headline": "George Michael: The Faith Tour review: Staggering concert doc is no careless whisper",
+    "source_ids": [
+      "1804033efd8ad24d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
