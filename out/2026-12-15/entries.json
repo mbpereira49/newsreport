@@ -1,0 +1,82 @@
+[
+  {
+    "body": "",
+    "cluster_id": "ffec40f740abaaac",
+    "dek": "Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several column...",
+    "headline": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "source_ids": [
+      "ffec40f740abaaac-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "[...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client sh",
+    "cluster_id": "35b93cb9b97642bb",
+    "dek": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes.",
+    "headline": "Quoting Sarah Drasner",
+    "source_ids": [
+      "35b93cb9b97642bb-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "Liang\u2019s murder.",
+    "cluster_id": "a2a30529c1a7913d",
+    "dek": "Some on social media have stoked animus between Black and Asian Americans, promoting stereotypes and questioning whether race played a role in Mr.",
+    "headline": "Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang",
+    "source_ids": [
+      "a2a30529c1a7913d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "office.",
+    "cluster_id": "a1f06591a838d22b",
+    "dek": "The changes stem from an Orthodox Jewish woman\u2019s lawsuit in which she said she was told to remove a hat covering her wig while taking a photo at a Brooklyn D.M.V.",
+    "headline": "New Head-Covering Rules in New York for Driver\u2019s License Photos",
+    "source_ids": [
+      "a1f06591a838d22b-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "215ce5f5cb9107f2",
+    "dek": "Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.",
+    "headline": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations",
+    "source_ids": [
+      "215ce5f5cb9107f2-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "The Pentagon has paused a cybersecurity certification mandate because it was too costly for suppliers.",
+    "cluster_id": "b3468481b7f3de39",
+    "dek": "Manufacturers are prime targets for hackers.",
+    "headline": "Small Factories Struggle to Meet Defense Department Cyber Standards",
+    "source_ids": [
+      "b3468481b7f3de39-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in business, context, economy."
+  },
+  {
+    "body": "But when she first chased success, she saw it as a race against the clock.",
+    "cluster_id": "97f2898775d4debd",
+    "dek": "Sarah Aarons has served as a \u201cpop doctor\u201d for artists including Gracie Abrams and Tame Impala.",
+    "headline": "The Songwriter Who Hurried Her Way to the Grammys",
+    "source_ids": [
+      "97f2898775d4debd-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in arts, context, culture."
+  },
+  {
+    "body": "",
+    "cluster_id": "0ed25d5fe1566b42",
+    "dek": "A new exhibition at the Pitti Palace shows how Lorenzo de\u2019 Medici used art masterpieces and curiosities from around the world to project power.",
+    "headline": "In Florence, a Magnificent Reunion of Medici Treasures",
+    "source_ids": [
+      "0ed25d5fe1566b42-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in arts, context, culture."
+  }
+]
