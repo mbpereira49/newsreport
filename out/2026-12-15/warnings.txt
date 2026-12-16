@@ -1,7 +1,7 @@
 Could not fetch https://lwlies.com/feed/: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.
 The last 30x error message was:
 Moved Permanently
-Could not fetch https://news.google.com/rss/search?q=when%3A7d+design+architecture+urban+public+space+New+York&hl=en-US&gl=US&ceid=US:en: HTTP Error 429: Too Many Requests
+Could not fetch https://news.google.com/rss/search?q=when%3A3d+LangGraph+LlamaIndex+agent+observability+evaluation+tracing&hl=en-US&gl=US&ceid=US:en: HTTP Error 429: Too Many Requests
 Model selection skipped: OpenAI request failed: HTTP 401: {
   "error": {
     "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************y2kA. You can find your API key at https://platform.openai.com/account/api-keys.",
