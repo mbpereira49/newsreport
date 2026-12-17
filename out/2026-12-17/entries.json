@@ -1,0 +1,84 @@
+[
+  {
+    "body": "The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
+    "cluster_id": "b0b83aa8ca43f2c7",
+    "dek": "Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.",
+    "headline": "Datasette Enrichments (Datasette Advent Day 16)",
+    "source_ids": [
+      "b0b83aa8ca43f2c7-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "See today's video demo for details.",
+    "cluster_id": "9ed1b5d8770b1a00",
+    "dek": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 .",
+    "headline": "datasette-agent-sandbox-sprites 0.1a0",
+    "source_ids": [
+      "9ed1b5d8770b1a00-s1",
+      "9ed1b5d8770b1a00-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "Compiled, designed, and distributed by The Independent Publishers Caucus. * 1. The Calamity",
+    "cluster_id": "05683deafe48b548",
+    "dek": "Here are this week\u2019s Independent Press Top 40 Bestsellers for fiction, based on sales in hundreds of independent bookstores nationwide, generously provided by the American Booksellers Association.",
+    "headline": "The Independent Press Top 40 Bestsellers: Fiction",
+    "source_ids": [
+      "05683deafe48b548-s1",
+      "05683deafe48b548-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "Bruce, a former Fox News contributor, was dismissed after less than a year on the job following reports of infighting among top officials at the U.S. mission to the United Nations.",
+    "cluster_id": "b251d97534cef1b9",
+    "dek": "Ms.",
+    "headline": "Trump Fires Tammy Bruce as Deputy U.N. Ambassador",
+    "source_ids": [
+      "b251d97534cef1b9-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "939b286c064c35d7",
+    "dek": "Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.",
+    "headline": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+    "source_ids": [
+      "939b286c064c35d7-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "29ae7cf113c5aa89",
+    "dek": "A federal judge will hear arguments Thursday about the contention by Nicol\u00e1s Maduro, the former leader of Venezuela, that his case should be dismissed.",
+    "headline": "Maduro Returns to Court Over US Charges, Planning to Argue He Has Immunity",
+    "source_ids": [
+      "29ae7cf113c5aa89-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "But then she accused two troopers of lying.",
+    "cluster_id": "eadf1a65d6dcb14a",
+    "dek": "An obstetrician in Hudson, N.Y., walked a careful line for years, guarding the trust of patients while working with law enforcement.",
+    "headline": "A Prominent Doctor, State Troopers and an Arrest Caught on Camera",
+    "source_ids": [
+      "eadf1a65d6dcb14a-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "781de774e68fec53",
+    "dek": "",
+    "headline": "The Best Books of 2026: International Fiction",
+    "source_ids": [
+      "781de774e68fec53-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
