@@ -1,0 +1,85 @@
+[
+  {
+    "body": "",
+    "cluster_id": "63504b8de665071d",
+    "dek": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video .",
+    "headline": "datasette-import-from-url 0.1a1",
+    "source_ids": [
+      "63504b8de665071d-s1",
+      "63504b8de665071d-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they\u2019re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+    "cluster_id": "123f4805a86a4826",
+    "dek": "Sick burn!",
+    "headline": "Lit Hub Weekly: December 14 \u2013 18, 2026",
+    "source_ids": [
+      "123f4805a86a4826-s1",
+      "123f4805a86a4826-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "",
+    "cluster_id": "44e759f7b0fdf1f3",
+    "dek": "More of our favorite performances of 2026, including Austin Abrams, Channing Tatum, Jessie Buckley, and more!",
+    "headline": "The Great Performances of 2026, Part Two",
+    "source_ids": [
+      "44e759f7b0fdf1f3-s1",
+      "44e759f7b0fdf1f3-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in criticism, movies, reviews."
+  },
+  {
+    "body": "\u201cI am so heartbroken that his devotion to New York City was repaid with such cruelty,\u201d said Mayor Zohran Mamdani.",
+    "cluster_id": "678a4d1fc0921f9d",
+    "dek": "Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month.",
+    "headline": "Family and Officials Proclaim \u2018We Are Jacky\u2019 at Liang\u2019s Funeral",
+    "source_ids": [
+      "678a4d1fc0921f9d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "6bb591f34f543a0c",
+    "dek": "The city said in its suit that the president\u2019s executive order renaming the body of water Lake America was illegal.",
+    "headline": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+    "source_ids": [
+      "6bb591f34f543a0c-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "affirmatively hates us,\u2019\u2019 said Attorney General Todd Blanche, explaining why the Millers\u2019 military base home has become a Trump green zone and social hub.",
+    "cluster_id": "39bd68f26ddff61f",
+    "dek": "\u201cProbably 60 percent of D.C.",
+    "headline": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+    "source_ids": [
+      "39bd68f26ddff61f-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "He has some theories about what worked.",
+    "cluster_id": "9b5657179c782386",
+    "dek": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points.",
+    "headline": "How Randy Villegas Won in California by Defying the Democrats\u2019 Playbook",
+    "source_ids": [
+      "9b5657179c782386-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "31be410b27b136d8",
+    "dek": "",
+    "headline": "AI Workforce Strategy for Building Technical Teams",
+    "source_ids": [
+      "31be410b27b136d8-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
