@@ -1,0 +1,4468 @@
+[
+  {
+    "id": "63504b8de665071d",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "34e57fa810082d23",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T19:58:31+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "datasette-import-from-url 0.1a1",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+      },
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "f36357b804f8e45a",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T19:54:46+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "datasette-open-data-search 0.1a0",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+      }
+    ],
+    "score": 5.0,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "63504b8de665071d-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T19:58:31+00:00",
+        "publisher": "Simon Willison",
+        "title": "datasette-import-from-url 0.1a1",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+      },
+      {
+        "domain": "simonwillison.net",
+        "id": "63504b8de665071d-s2",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T19:54:46+00:00",
+        "publisher": "Simon Willison",
+        "title": "datasette-open-data-search 0.1a0",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+      }
+    ],
+    "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "datasette-import-from-url 0.1a1"
+  },
+  {
+    "id": "123f4805a86a4826",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "bb994bbdbd9f6750",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-19T11:30:50+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they\u2019re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "Lit Hub Weekly: December 14 \u2013 18, 2026",
+        "url": "https://lithub.com/lit-hub-weekly-december-14-18-2026/"
+      },
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "ae443e8f81031a73",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T11:30:33+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "Demetris Papadimitropoulos recommends great queer books from 2026 by Yoon Ha Lee, Jane Schoenbrun, and Morgan Thomas, and more! | Lit Hub Reading Lists \u201cAs I watched, I jotted down notes on each minute: lines that stood out, moments that",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "Lit Hub Daily: December 18, 2026",
+        "url": "https://lithub.com/lit-hub-daily-december-18-2026/"
+      }
+    ],
+    "score": 5.0,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "123f4805a86a4826-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-19T11:30:50+00:00",
+        "publisher": "Literary Hub",
+        "title": "Lit Hub Weekly: December 14 \u2013 18, 2026",
+        "url": "https://lithub.com/lit-hub-weekly-december-14-18-2026/"
+      },
+      {
+        "domain": "lithub.com",
+        "id": "123f4805a86a4826-s2",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T11:30:33+00:00",
+        "publisher": "Literary Hub",
+        "title": "Lit Hub Daily: December 18, 2026",
+        "url": "https://lithub.com/lit-hub-daily-december-18-2026/"
+      }
+    ],
+    "summary": "Sick burn! These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they\u2019re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "Lit Hub Weekly: December 14 \u2013 18, 2026"
+  },
+  {
+    "id": "3ae67a5c2ec10f01",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "1f09da2aebf24227",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-19T23:56:01+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "3ae67a5c2ec10f01-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-19T23:56:01+00:00",
+        "publisher": "Simon Willison",
+        "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+      }
+    ],
+    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+  },
+  {
+    "id": "b482ecf834993f68",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "479d8a8591b8e341",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-19T21:53:24+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. \u2014 Maciej Ceg\u0142owski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "Quoting Maciej Ceg\u0142owski",
+        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "b482ecf834993f68-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-19T21:53:24+00:00",
+        "publisher": "Simon Willison",
+        "title": "Quoting Maciej Ceg\u0142owski",
+        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      }
+    ],
+    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. \u2014 Maciej Ceg\u0142owski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "Quoting Maciej Ceg\u0142owski"
+  },
+  {
+    "id": "f40f8853800b6b96",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "7ba07291f38b9334",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T21:31:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "f40f8853800b6b96-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T21:31:00+00:00",
+        "publisher": "Simon Willison",
+        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+      }
+    ],
+    "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)"
+  },
+  {
+    "id": "74221f1d75eb1e2f",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "72af62cc45bfa6de",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T17:30:39+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "ijson-pyodide 3.6.0.post1",
+        "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "74221f1d75eb1e2f-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T17:30:39+00:00",
+        "publisher": "Simon Willison",
+        "title": "ijson-pyodide 3.6.0.post1",
+        "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+      }
+    ],
+    "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "ijson-pyodide 3.6.0.post1"
+  },
+  {
+    "id": "c284f36164dd684f",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "3f5eaabf7dd8a8b3",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T15:33:37+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "datasette-unsafe-root-for-all 0.1a0",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "c284f36164dd684f-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T15:33:37+00:00",
+        "publisher": "Simon Willison",
+        "title": "datasette-unsafe-root-for-all 0.1a0",
+        "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+      }
+    ],
+    "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "datasette-unsafe-root-for-all 0.1a0"
+  },
+  {
+    "id": "f37a026db79212ce",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "8b99938dd5252fe2",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T08:03:51+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. \u2014 Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "Quoting Hang Xu",
+        "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "f37a026db79212ce-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T08:03:51+00:00",
+        "publisher": "Simon Willison",
+        "title": "Quoting Hang Xu",
+        "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+      }
+    ],
+    "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. \u2014 Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "Quoting Hang Xu"
+  },
+  {
+    "id": "a56e4f210fae7c44",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "594dfcff53c4e1a1",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T07:10:13+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "llm-openai-via-codex 0.1a1",
+        "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "a56e4f210fae7c44-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T07:10:13+00:00",
+        "publisher": "Simon Willison",
+        "title": "llm-openai-via-codex 0.1a1",
+        "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+      }
+    ],
+    "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "llm-openai-via-codex 0.1a1"
+  },
+  {
+    "id": "fef274e54ac86a7d",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "a5120c2624408647",
+        "metadata": {
+          "domain": "simonwillison.net",
+          "publisher": "Simon Willison",
+          "publisher_url": null,
+          "source_url": "https://simonwillison.net/atom/everything/"
+        },
+        "published_at": "2026-12-18T00:27:27+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Simon Willison",
+        "summary": "The victims here are the writers who don\u2019t cheat, the ones who choose their own words the old-fashioned way\u2014which is to say, at excruciating emotional cost\u2014and set them down, one after the other, until finally, maybe, they\u2019ve got something good enough to send out into the world \u2026 only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers\u2019 trust, once undermined, will not be so easily regained. \u2014 Gilad Edelman , The Literary Industry Is Destroying Its Own Credibility Tags: ai-ethics , ai , llms , writing , ai-misuse , generative-ai",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "practitioner-analysis"
+        ],
+        "title": "Quoting Gilad Edelman",
+        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "simonwillison.net",
+        "id": "fef274e54ac86a7d-s1",
+        "name": "Simon Willison",
+        "published_at": "2026-12-18T00:27:27+00:00",
+        "publisher": "Simon Willison",
+        "title": "Quoting Gilad Edelman",
+        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+      }
+    ],
+    "summary": "The victims here are the writers who don\u2019t cheat, the ones who choose their own words the old-fashioned way\u2014which is to say, at excruciating emotional cost\u2014and set them down, one after the other, until finally, maybe, they\u2019ve got something good enough to send out into the world \u2026 only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers\u2019 trust, once undermined, will not be so easily regained. \u2014 Gilad Edelman , The Literary Industry Is Destroying Its Own Credibility Tags: ai-ethics , ai , llms , writing , ai-misuse , generative-ai",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "practitioner-analysis"
+    ],
+    "title": "Quoting Gilad Edelman"
+  },
+  {
+    "id": "8c1bb14a48be2063",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "968f1754284f2542",
+        "metadata": {
+          "domain": "interconnects.ai",
+          "publisher": "Interconnects",
+          "publisher_url": null,
+          "source_url": "https://www.interconnects.ai/feed"
+        },
+        "published_at": "2026-12-19T14:24:43+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Interconnects",
+        "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+        "tags": [
+          "ai",
+          "model-analysis",
+          "practitioner-analysis"
+        ],
+        "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+        "url": "https://interconnects.ai/p/anthropics-guardrails-against-open"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "interconnects.ai",
+        "id": "8c1bb14a48be2063-s1",
+        "name": "Interconnects",
+        "published_at": "2026-12-19T14:24:43+00:00",
+        "publisher": "Interconnects",
+        "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+        "url": "https://interconnects.ai/p/anthropics-guardrails-against-open"
+      }
+    ],
+    "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+    "tags": [
+      "ai",
+      "model-analysis",
+      "practitioner-analysis"
+    ],
+    "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk"
+  },
+  {
+    "id": "bd76b41f6b3d8341",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "0cf8bf9c6f3f8d73",
+        "metadata": {
+          "domain": "latent.space",
+          "publisher": "Latent Space",
+          "publisher_url": null,
+          "source_url": "https://www.latent.space/feed"
+        },
+        "published_at": "2026-12-19T06:17:33+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Latent Space",
+        "summary": "December 18, 2026 \u2014 OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "industry-analysis"
+        ],
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "latent.space",
+        "id": "bd76b41f6b3d8341-s1",
+        "name": "Latent Space",
+        "published_at": "2026-12-19T06:17:33+00:00",
+        "publisher": "Latent Space",
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+      }
+    ],
+    "summary": "December 18, 2026 \u2014 OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "industry-analysis"
+    ],
+    "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod"
+  },
+  {
+    "id": "133cb60786df22a3",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "a1f709625404b576",
+        "metadata": {
+          "domain": "latent.space",
+          "publisher": "Latent Space",
+          "publisher_url": null,
+          "source_url": "https://www.latent.space/feed"
+        },
+        "published_at": "2026-12-18T17:59:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Latent Space",
+        "summary": "Databricks continues to evolve its \u2018Data + AI\u2019 platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "industry-analysis"
+        ],
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "url": "https://latent.space/p/databricks-unity-ontology/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "latent.space",
+        "id": "133cb60786df22a3-s1",
+        "name": "Latent Space",
+        "published_at": "2026-12-18T17:59:00+00:00",
+        "publisher": "Latent Space",
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "url": "https://latent.space/p/databricks-unity-ontology/"
+      }
+    ],
+    "summary": "Databricks continues to evolve its \u2018Data + AI\u2019 platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "industry-analysis"
+    ],
+    "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology"
+  },
+  {
+    "id": "2969456f040b06aa",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "3e81f33bf581d1d3",
+        "metadata": {
+          "domain": "latent.space",
+          "publisher": "Latent Space",
+          "publisher_url": null,
+          "source_url": "https://www.latent.space/feed"
+        },
+        "published_at": "2026-12-18T15:00:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Latent Space",
+        "summary": "Watch the annotated episode on YouTube: \ud83d\udcfa When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "industry-analysis"
+        ],
+        "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+        "url": "https://latent.space/p/atlassian/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "latent.space",
+        "id": "2969456f040b06aa-s1",
+        "name": "Latent Space",
+        "published_at": "2026-12-18T15:00:00+00:00",
+        "publisher": "Latent Space",
+        "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+        "url": "https://latent.space/p/atlassian/"
+      }
+    ],
+    "summary": "Watch the annotated episode on YouTube: \ud83d\udcfa When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "industry-analysis"
+    ],
+    "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes"
+  },
+  {
+    "id": "a0fb3889d9322057",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "fe7a2158273cd1b0",
+        "metadata": {
+          "domain": "latent.space",
+          "publisher": "Latent Space",
+          "publisher_url": null,
+          "source_url": "https://www.latent.space/feed"
+        },
+        "published_at": "2026-12-18T03:39:31+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Latent Space",
+        "summary": "December 17, 2026 \u2014 Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic\u2019s unreleased Model 7.",
+        "tags": [
+          "ai",
+          "agent-infrastructure",
+          "industry-analysis"
+        ],
+        "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+        "url": "https://latent.space/p/ainews-claude-conjectures/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "latent.space",
+        "id": "a0fb3889d9322057-s1",
+        "name": "Latent Space",
+        "published_at": "2026-12-18T03:39:31+00:00",
+        "publisher": "Latent Space",
+        "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+        "url": "https://latent.space/p/ainews-claude-conjectures/"
+      }
+    ],
+    "summary": "December 17, 2026 \u2014 Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic\u2019s unreleased Model 7.",
+    "tags": [
+      "agent-infrastructure",
+      "ai",
+      "industry-analysis"
+    ],
+    "title": "[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads"
+  },
+  {
+    "id": "cf89149d042f5d40",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "715b7b695a908dee",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-20T03:03:58+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "Hochul Vetos Bill to Ban Surveillance Pricing in New York",
+        "url": "https://nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "cf89149d042f5d40-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-20T03:03:58+00:00",
+        "publisher": "NYT New York Region",
+        "title": "Hochul Vetos Bill to Ban Surveillance Pricing in New York",
+        "url": "https://nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html"
+      }
+    ],
+    "summary": "Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "Hochul Vetos Bill to Ban Surveillance Pricing in New York"
+  },
+  {
+    "id": "da512c64fb7e881f",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "254e3a684bd52269",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-20T15:23:03+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "Early versions of the \u201cautomatic salesmen\u201d appeared in New York subways more than a century ago. The age of convenience \u2014 and tech anxiety \u2014 wasn\u2019t far behind.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "NYC Subway Vending Machines Are Back",
+        "url": "https://nytimes.com/2026/12/20/nyregion/subway-vending-machines.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "da512c64fb7e881f-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-20T15:23:03+00:00",
+        "publisher": "NYT New York Region",
+        "title": "NYC Subway Vending Machines Are Back",
+        "url": "https://nytimes.com/2026/12/20/nyregion/subway-vending-machines.html"
+      }
+    ],
+    "summary": "Early versions of the \u201cautomatic salesmen\u201d appeared in New York subways more than a century ago. The age of convenience \u2014 and tech anxiety \u2014 wasn\u2019t far behind.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "NYC Subway Vending Machines Are Back"
+  },
+  {
+    "id": "1ab11a52e92656d2",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "14b047ee5ee89468",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-20T08:00:12+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week\u2019s Metropolitan Diary.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "\u2018I Really Wasn\u2019t in a Position to Buy an Italian Leather Handbag\u2019",
+        "url": "https://nytimes.com/2026/12/20/nyregion/metropolitan-diary.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "1ab11a52e92656d2-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-20T08:00:12+00:00",
+        "publisher": "NYT New York Region",
+        "title": "\u2018I Really Wasn\u2019t in a Position to Buy an Italian Leather Handbag\u2019",
+        "url": "https://nytimes.com/2026/12/20/nyregion/metropolitan-diary.html"
+      }
+    ],
+    "summary": "Not splurging in SoHo, a silent kindness that lingered and more reader tales of New York City in this week\u2019s Metropolitan Diary.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "\u2018I Really Wasn\u2019t in a Position to Buy an Italian Leather Handbag\u2019"
+  },
+  {
+    "id": "83e7dd6ab8613d0e",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "fd962fa3eff55962",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-19T18:43:07+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened",
+        "url": "https://nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "83e7dd6ab8613d0e-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-19T18:43:07+00:00",
+        "publisher": "NYT New York Region",
+        "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened",
+        "url": "https://nytimes.com/2026/12/19/nyregion/the-new-school-program-cuts.html"
+      }
+    ],
+    "summary": "The iconoclastic Manhattan university, which has already closed, overhauled or merged dozens of programs and majors, braces for another round of belt-tightening.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened"
+  },
+  {
+    "id": "1e1fd59977daef3d",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "895f644c689ee07b",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-19T14:48:07+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "Liang Jiecai left a village known for its radishes and found restaurant work in Venezuela and Brooklyn. His fatal beating spurred a protest movement.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "An Immigrant Chef, Liang \u201cJacky\u201d Jiecai Became a Symbol After a Brutal Death",
+        "url": "https://nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "1e1fd59977daef3d-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-19T14:48:07+00:00",
+        "publisher": "NYT New York Region",
+        "title": "An Immigrant Chef, Liang \u201cJacky\u201d Jiecai Became a Symbol After a Brutal Death",
+        "url": "https://nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html"
+      }
+    ],
+    "summary": "Liang Jiecai left a village known for its radishes and found restaurant work in Venezuela and Brooklyn. His fatal beating spurred a protest movement.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "An Immigrant Chef, Liang \u201cJacky\u201d Jiecai Became a Symbol After a Brutal Death"
+  },
+  {
+    "id": "9999c40928858bf6",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "6254660a404803c7",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-20T01:05:48+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "What\u2019s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
+        "url": "https://nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "9999c40928858bf6-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-20T01:05:48+00:00",
+        "publisher": "NYT New York Region",
+        "title": "What\u2019s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
+        "url": "https://nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html"
+      }
+    ],
+    "summary": "He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "What\u2019s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial"
+  },
+  {
+    "id": "a43289ab08806716",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "0f802d94d7286aa5",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-18T10:02:36+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "Luigi Mangione, who pleaded guilty to federal charges in the killing of Brian Thompson, will be in court today to hear his sentence.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "Mangione to Be Sentenced in Storied Courtroom 110",
+        "url": "https://nytimes.com/2026/12/18/nyregion/mangione-to-be-sentenced-in-storied-courtroom-110.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "a43289ab08806716-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-18T10:02:36+00:00",
+        "publisher": "NYT New York Region",
+        "title": "Mangione to Be Sentenced in Storied Courtroom 110",
+        "url": "https://nytimes.com/2026/12/18/nyregion/mangione-to-be-sentenced-in-storied-courtroom-110.html"
+      }
+    ],
+    "summary": "Luigi Mangione, who pleaded guilty to federal charges in the killing of Brian Thompson, will be in court today to hear his sentence.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "Mangione to Be Sentenced in Storied Courtroom 110"
+  },
+  {
+    "id": "0fd343688b156075",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "2ed47aaf8a58d23e",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-19T16:46:29+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "At Luigi Mangione\u2019s Federal Sentencing, Two Families \u2018Destroyed\u2019 by a Killing",
+        "url": "https://nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "0fd343688b156075-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-19T16:46:29+00:00",
+        "publisher": "NYT New York Region",
+        "title": "At Luigi Mangione\u2019s Federal Sentencing, Two Families \u2018Destroyed\u2019 by a Killing",
+        "url": "https://nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
+      }
+    ],
+    "summary": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "At Luigi Mangione\u2019s Federal Sentencing, Two Families \u2018Destroyed\u2019 by a Killing"
+  },
+  {
+    "id": "96f849a1b9a04fd5",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "166b0edfc1ff3b2f",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-19T15:06:54+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "Commissioner Jessica Tisch\u2019s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
+        "url": "https://nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "96f849a1b9a04fd5-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-19T15:06:54+00:00",
+        "publisher": "NYT New York Region",
+        "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
+        "url": "https://nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html"
+      }
+    ],
+    "summary": "Commissioner Jessica Tisch\u2019s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing"
+  },
+  {
+    "id": "2b59e1e2acb495ba",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "e421156dac28c877",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT New York Region",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/NYRegion.xml"
+        },
+        "published_at": "2026-12-19T16:50:46+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT New York Region",
+        "summary": "\u201cTramps Like Us,\u201d his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.",
+        "tags": [
+          "nyc",
+          "new-york",
+          "context"
+        ],
+        "title": "Joe Westmoreland Has Died. His Novel Has Been Called the Gay \u2018On the Road.\u2019",
+        "url": "https://nytimes.com/2026/12/19/books/joe-westmoreland-dead.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "2b59e1e2acb495ba-s1",
+        "name": "NYT New York Region",
+        "published_at": "2026-12-19T16:50:46+00:00",
+        "publisher": "NYT New York Region",
+        "title": "Joe Westmoreland Has Died. His Novel Has Been Called the Gay \u2018On the Road.\u2019",
+        "url": "https://nytimes.com/2026/12/19/books/joe-westmoreland-dead.html"
+      }
+    ],
+    "summary": "\u201cTramps Like Us,\u201d his only book, is a blend of fact and fiction that follows a young man as he explores post-Stonewall, pre-AIDS America. Mr. Westmoreland was 70.",
+    "tags": [
+      "context",
+      "new-york",
+      "nyc"
+    ],
+    "title": "Joe Westmoreland Has Died. His Novel Has Been Called the Gay \u2018On the Road.\u2019"
+  },
+  {
+    "id": "38953204ee2dd411",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "384374c3a5c8866d",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-20T10:01:43+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "Plus: Surprise days off and a co-worker who throws herself a party.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "Do My Colleagues Want to Ruin My Health?",
+        "url": "https://nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "38953204ee2dd411-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-20T10:01:43+00:00",
+        "publisher": "NYT Business",
+        "title": "Do My Colleagues Want to Ruin My Health?",
+        "url": "https://nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html"
+      }
+    ],
+    "summary": "Plus: Surprise days off and a co-worker who throws herself a party.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "Do My Colleagues Want to Ruin My Health?"
+  },
+  {
+    "id": "024128634cf4eb9e",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "5c0bf3916d08b742",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-20T14:15:01+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he\u2019s falling behind too.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+        "url": "https://nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "024128634cf4eb9e-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-20T14:15:01+00:00",
+        "publisher": "NYT Business",
+        "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+        "url": "https://nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
+      }
+    ],
+    "summary": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he\u2019s falling behind too.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help"
+  },
+  {
+    "id": "2d4a7eeb55bbd55d",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "5d0190101c34f392",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-20T12:13:03+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+        "url": "https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "2d4a7eeb55bbd55d-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-20T12:13:03+00:00",
+        "publisher": "NYT Business",
+        "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+        "url": "https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"
+      }
+    ],
+    "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings"
+  },
+  {
+    "id": "c809c761db66cc35",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "e7986a645404b28f",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-20T10:00:39+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "President Trump\u2019s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+        "url": "https://nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "c809c761db66cc35-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-20T10:00:39+00:00",
+        "publisher": "NYT Business",
+        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+        "url": "https://nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
+      }
+    ],
+    "summary": "President Trump\u2019s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted"
+  },
+  {
+    "id": "e4a37338adc711ee",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "d09c22deaa925894",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-20T12:26:37+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration\u2019s push to overhaul science funding.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+        "url": "https://nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "e4a37338adc711ee-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-20T12:26:37+00:00",
+        "publisher": "NYT Business",
+        "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+        "url": "https://nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
+      }
+    ],
+    "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration\u2019s push to overhaul science funding.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump"
+  },
+  {
+    "id": "c6fd51cc26a1ece2",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "fa74614fcb050b4e",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-20T17:48:15+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for \u201cDune: Part Three,\u201d which nonetheless had a sizable $78 million debut.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "\u2018Avengers: Doomsday\u2019 Rakes In $975 Million Globally Despite Poor Reviews",
+        "url": "https://nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "c6fd51cc26a1ece2-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-20T17:48:15+00:00",
+        "publisher": "NYT Business",
+        "title": "\u2018Avengers: Doomsday\u2019 Rakes In $975 Million Globally Despite Poor Reviews",
+        "url": "https://nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+      }
+    ],
+    "summary": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for \u201cDune: Part Three,\u201d which nonetheless had a sizable $78 million debut.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "\u2018Avengers: Doomsday\u2019 Rakes In $975 Million Globally Despite Poor Reviews"
+  },
+  {
+    "id": "f2cc0f93cced8ce3",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "9d6187d97342dbbe",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-19T13:00:05+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "A Record El Ni\u00f1o Is Here, and It\u2019s Disrupting Global Markets",
+        "url": "https://nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "f2cc0f93cced8ce3-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-19T13:00:05+00:00",
+        "publisher": "NYT Business",
+        "title": "A Record El Ni\u00f1o Is Here, and It\u2019s Disrupting Global Markets",
+        "url": "https://nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
+      }
+    ],
+    "summary": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "A Record El Ni\u00f1o Is Here, and It\u2019s Disrupting Global Markets"
+  },
+  {
+    "id": "300db05ed00cae90",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "70edf32e0710a70b",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-19T10:02:02+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "Screenings were selling out for the simultaneous release of two blockbusters, \u201cAvengers: Doomsday\u201d and \u201cDune: Part Three.\u201d",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "\u2018Dunesday\u2019 Brings Marvel and Dune Fans to Sold-Out Screenings",
+        "url": "https://nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "300db05ed00cae90-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-19T10:02:02+00:00",
+        "publisher": "NYT Business",
+        "title": "\u2018Dunesday\u2019 Brings Marvel and Dune Fans to Sold-Out Screenings",
+        "url": "https://nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html"
+      }
+    ],
+    "summary": "Screenings were selling out for the simultaneous release of two blockbusters, \u201cAvengers: Doomsday\u201d and \u201cDune: Part Three.\u201d",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "\u2018Dunesday\u2019 Brings Marvel and Dune Fans to Sold-Out Screenings"
+  },
+  {
+    "id": "5f9eb29410621530",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "7cb800601c40bdf1",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-19T19:20:42+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "Holiday Catalogs Don\u2019t Have Prices. Why?",
+        "url": "https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "5f9eb29410621530-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-19T19:20:42+00:00",
+        "publisher": "NYT Business",
+        "title": "Holiday Catalogs Don\u2019t Have Prices. Why?",
+        "url": "https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+      }
+    ],
+    "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "Holiday Catalogs Don\u2019t Have Prices. Why?"
+  },
+  {
+    "id": "d66dabf48ac00d26",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "518c02819b81e9a2",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Business",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+        },
+        "published_at": "2026-12-19T10:01:35+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Business",
+        "summary": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.",
+        "tags": [
+          "business",
+          "economy",
+          "context"
+        ],
+        "title": "How Chinese 3-D Printers Helped Propel a Utah Couple\u2019s Toy Company",
+        "url": "https://nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "d66dabf48ac00d26-s1",
+        "name": "NYT Business",
+        "published_at": "2026-12-19T10:01:35+00:00",
+        "publisher": "NYT Business",
+        "title": "How Chinese 3-D Printers Helped Propel a Utah Couple\u2019s Toy Company",
+        "url": "https://nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html"
+      }
+    ],
+    "summary": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.",
+    "tags": [
+      "business",
+      "context",
+      "economy"
+    ],
+    "title": "How Chinese 3-D Printers Helped Propel a Utah Couple\u2019s Toy Company"
+  },
+  {
+    "id": "e94e70416fe3c4a8",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "604d23d3e79efe61",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-20T10:01:47+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "The 14th-century works are together expected to fetch $1 million at auction, with some of the proceeds going to the estate of the Jewish businessman from whom they were stolen.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "Paintings Almost Sold for $214 Are Said to Be Nazi-Looted Masterpieces",
+        "url": "https://nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are-said-to-be-nazi-looted-masterpieces.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "e94e70416fe3c4a8-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-20T10:01:47+00:00",
+        "publisher": "NYT Arts",
+        "title": "Paintings Almost Sold for $214 Are Said to Be Nazi-Looted Masterpieces",
+        "url": "https://nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are-said-to-be-nazi-looted-masterpieces.html"
+      }
+    ],
+    "summary": "The 14th-century works are together expected to fetch $1 million at auction, with some of the proceeds going to the estate of the Jewish businessman from whom they were stolen.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "Paintings Almost Sold for $214 Are Said to Be Nazi-Looted Masterpieces"
+  },
+  {
+    "id": "72b551174c024379",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "d590e7ca2e96053e",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-20T10:01:31+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "Chlo\u00e9 and Maud Arnold, who star in a new romantic holiday comedy, are increasingly becoming associated with the Christmas season.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.",
+        "url": "https://nytimes.com/2026/12/20/arts/dance/two-sisters-built-a-tap-dance-empire-debbie-allen-showed-them-the-way.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "72b551174c024379-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-20T10:01:31+00:00",
+        "publisher": "NYT Arts",
+        "title": "Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.",
+        "url": "https://nytimes.com/2026/12/20/arts/dance/two-sisters-built-a-tap-dance-empire-debbie-allen-showed-them-the-way.html"
+      }
+    ],
+    "summary": "Chlo\u00e9 and Maud Arnold, who star in a new romantic holiday comedy, are increasingly becoming associated with the Christmas season.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way."
+  },
+  {
+    "id": "9a3cae4e717e69e6",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "db8483f7b58d3da7",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-20T17:48:17+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "Davidson was the latest \u201cSaturday Night Live\u201d alum to appear in a sketch about the Nvidia scandal. And the host, Timoth\u00e9e Chalamet, had some candid remarks about A.I.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "SNL Recap: Timoth\u00e9e Chalamet Shares Candid Remarks About A.I. and Pete Davidson Cameos as Lutnick",
+        "url": "https://nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "9a3cae4e717e69e6-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-20T17:48:17+00:00",
+        "publisher": "NYT Arts",
+        "title": "SNL Recap: Timoth\u00e9e Chalamet Shares Candid Remarks About A.I. and Pete Davidson Cameos as Lutnick",
+        "url": "https://nytimes.com/2026/12/20/arts/television/snl-pete-davidson-timothee-chalamet-nvidia-ai.html"
+      }
+    ],
+    "summary": "Davidson was the latest \u201cSaturday Night Live\u201d alum to appear in a sketch about the Nvidia scandal. And the host, Timoth\u00e9e Chalamet, had some candid remarks about A.I.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "SNL Recap: Timoth\u00e9e Chalamet Shares Candid Remarks About A.I. and Pete Davidson Cameos as Lutnick"
+  },
+  {
+    "id": "a610135509e7f79c",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "5abbc371ded4f045",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-20T10:00:58+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "Films involving Nathan Fielder, Dane Cook and Maria Bamford make fees for participation an explicit subject, adding layers of complication.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "In These Comedian Documentaries, There\u2019s a Price to Pay and It\u2019s in Cash",
+        "url": "https://nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny-money-maria-bamford.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "a610135509e7f79c-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-20T10:00:58+00:00",
+        "publisher": "NYT Arts",
+        "title": "In These Comedian Documentaries, There\u2019s a Price to Pay and It\u2019s in Cash",
+        "url": "https://nytimes.com/2026/12/20/movies/you-can-see-everything-dane-cook-funny-money-maria-bamford.html"
+      }
+    ],
+    "summary": "Films involving Nathan Fielder, Dane Cook and Maria Bamford make fees for participation an explicit subject, adding layers of complication.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "In These Comedian Documentaries, There\u2019s a Price to Pay and It\u2019s in Cash"
+  },
+  {
+    "id": "232d13fca92fdae5",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "6f95065d51ebe33d",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-20T10:00:34+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "From haircuts to rolled sleeves, the Broadway production has enlisted a barber and military personnel as consultants to help create a sense of verisimilitude.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "To Look Military Sharp, \u2018A Few Good Men\u2019 Called in Reinforcements",
+        "url": "https://nytimes.com/2026/12/20/theater/a-few-good-men-broadway-barber-military-consultant.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "232d13fca92fdae5-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-20T10:00:34+00:00",
+        "publisher": "NYT Arts",
+        "title": "To Look Military Sharp, \u2018A Few Good Men\u2019 Called in Reinforcements",
+        "url": "https://nytimes.com/2026/12/20/theater/a-few-good-men-broadway-barber-military-consultant.html"
+      }
+    ],
+    "summary": "From haircuts to rolled sleeves, the Broadway production has enlisted a barber and military personnel as consultants to help create a sense of verisimilitude.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "To Look Military Sharp, \u2018A Few Good Men\u2019 Called in Reinforcements"
+  },
+  {
+    "id": "12db87daaf2ed583",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "a42bb2252946eadd",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-19T10:01:27+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "The problem with Jack Lowden\u2019s take on Jane Austen\u2019s classic leading man is that there is no take at all.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "Jack Lowden\u2019s Darcy Holds Back the New \u201cPride and Prejudice\u201d",
+        "url": "https://nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-prejudice.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "12db87daaf2ed583-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-19T10:01:27+00:00",
+        "publisher": "NYT Arts",
+        "title": "Jack Lowden\u2019s Darcy Holds Back the New \u201cPride and Prejudice\u201d",
+        "url": "https://nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-prejudice.html"
+      }
+    ],
+    "summary": "The problem with Jack Lowden\u2019s take on Jane Austen\u2019s classic leading man is that there is no take at all.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "Jack Lowden\u2019s Darcy Holds Back the New \u201cPride and Prejudice\u201d"
+  },
+  {
+    "id": "1234968770d9474c",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "a1dfd90554a1e2da",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-19T21:26:29+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "\u201cDune: Part Three\u201d was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "China Pulls \u2018Dune\u2019 After Costume Designer Credits Dalai Lama",
+        "url": "https://nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "1234968770d9474c-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-19T21:26:29+00:00",
+        "publisher": "NYT Arts",
+        "title": "China Pulls \u2018Dune\u2019 After Costume Designer Credits Dalai Lama",
+        "url": "https://nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html"
+      }
+    ],
+    "summary": "\u201cDune: Part Three\u201d was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "China Pulls \u2018Dune\u2019 After Costume Designer Credits Dalai Lama"
+  },
+  {
+    "id": "3ffdd0ee737d9a04",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "3e02c5ab1da79220",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-19T13:30:38+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "Our critics picked their favorite episodes of the year, including installments from \u201cThe Bear,\u201d \u201cEast of Eden,\u201d \u201cWidow\u2019s Bay\u201d and Stephen Colbert (but not the show you think).",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "Best TV Episodes of 2026",
+        "url": "https://nytimes.com/2026/12/18/arts/television/best-tv-episodes-of-2026.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "3ffdd0ee737d9a04-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-19T13:30:38+00:00",
+        "publisher": "NYT Arts",
+        "title": "Best TV Episodes of 2026",
+        "url": "https://nytimes.com/2026/12/18/arts/television/best-tv-episodes-of-2026.html"
+      }
+    ],
+    "summary": "Our critics picked their favorite episodes of the year, including installments from \u201cThe Bear,\u201d \u201cEast of Eden,\u201d \u201cWidow\u2019s Bay\u201d and Stephen Colbert (but not the show you think).",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "Best TV Episodes of 2026"
+  },
+  {
+    "id": "328fc182716ece1a",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "939ca62ae9027d93",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-20T10:01:25+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "A satchel that held confidential memos and private exchanges passed from John F. Kennedy\u2019s personal secretary, Evelyn Lincoln, to a collector who sold it in 1998. Its estimated value now: more than $2 million.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "President Kennedy\u2019s Crocodile Briefcase, a \u2018Constant Companion,\u2019 Is Back on the Auction Block",
+        "url": "https://nytimes.com/2026/12/20/arts/design/president-kennedys-crocodile-briefcase-a-constant-companion-is-back-on-the-auction-block.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "328fc182716ece1a-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-20T10:01:25+00:00",
+        "publisher": "NYT Arts",
+        "title": "President Kennedy\u2019s Crocodile Briefcase, a \u2018Constant Companion,\u2019 Is Back on the Auction Block",
+        "url": "https://nytimes.com/2026/12/20/arts/design/president-kennedys-crocodile-briefcase-a-constant-companion-is-back-on-the-auction-block.html"
+      }
+    ],
+    "summary": "A satchel that held confidential memos and private exchanges passed from John F. Kennedy\u2019s personal secretary, Evelyn Lincoln, to a collector who sold it in 1998. Its estimated value now: more than $2 million.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "President Kennedy\u2019s Crocodile Briefcase, a \u2018Constant Companion,\u2019 Is Back on the Auction Block"
+  },
+  {
+    "id": "6aa4667acb3c2992",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "ac6bda80a5c69535",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Arts",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"
+        },
+        "published_at": "2026-12-18T13:13:40+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Arts",
+        "summary": "Fifty years ago, a monumental collaboration between Philip Glass and Robert Wilson ruptured opera using devices that have been around for centuries.",
+        "tags": [
+          "arts",
+          "culture",
+          "context"
+        ],
+        "title": "How \u2018Einstein on the Beach\u2019 Made Tradition Feel Radically New",
+        "url": "https://nytimes.com/2026/12/18/arts/music/einstein-on-the-beach-philip-glass-robert-wilson-lucinda-childs.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "6aa4667acb3c2992-s1",
+        "name": "NYT Arts",
+        "published_at": "2026-12-18T13:13:40+00:00",
+        "publisher": "NYT Arts",
+        "title": "How \u2018Einstein on the Beach\u2019 Made Tradition Feel Radically New",
+        "url": "https://nytimes.com/2026/12/18/arts/music/einstein-on-the-beach-philip-glass-robert-wilson-lucinda-childs.html"
+      }
+    ],
+    "summary": "Fifty years ago, a monumental collaboration between Philip Glass and Robert Wilson ruptured opera using devices that have been around for centuries.",
+    "tags": [
+      "arts",
+      "context",
+      "culture"
+    ],
+    "title": "How \u2018Einstein on the Beach\u2019 Made Tradition Feel Radically New"
+  },
+  {
+    "id": "81e478256efb06c1",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "7698f222a3d3982f",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Movies",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+        },
+        "published_at": "2026-12-18T12:57:49+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Movies",
+        "summary": "Timoth\u00e9e Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve\u2019s final contribution to this science-fiction cycle.",
+        "tags": [
+          "movies",
+          "criticism",
+          "reviews"
+        ],
+        "title": "\u2018Dune: Part Three\u2019 Review: From Hero to Despot, Across Stars and Sand",
+        "url": "https://nytimes.com/2026/12/16/movies/dune-part-three-review.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "81e478256efb06c1-s1",
+        "name": "NYT Movies",
+        "published_at": "2026-12-18T12:57:49+00:00",
+        "publisher": "NYT Movies",
+        "title": "\u2018Dune: Part Three\u2019 Review: From Hero to Despot, Across Stars and Sand",
+        "url": "https://nytimes.com/2026/12/16/movies/dune-part-three-review.html"
+      }
+    ],
+    "summary": "Timoth\u00e9e Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve\u2019s final contribution to this science-fiction cycle.",
+    "tags": [
+      "criticism",
+      "movies",
+      "reviews"
+    ],
+    "title": "\u2018Dune: Part Three\u2019 Review: From Hero to Despot, Across Stars and Sand"
+  },
+  {
+    "id": "10e84d58325293a3",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "2b8e935043ea2813",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Movies",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+        },
+        "published_at": "2026-12-18T16:00:54+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Movies",
+        "summary": "The film\u2019s director, Brad Bird, discusses the visual influences for his retro-futuristic animated film.",
+        "tags": [
+          "movies",
+          "criticism",
+          "reviews"
+        ],
+        "title": "Brad Bird on the Influences Behind \u2018Ray Gunn\u2019",
+        "url": "https://nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "10e84d58325293a3-s1",
+        "name": "NYT Movies",
+        "published_at": "2026-12-18T16:00:54+00:00",
+        "publisher": "NYT Movies",
+        "title": "Brad Bird on the Influences Behind \u2018Ray Gunn\u2019",
+        "url": "https://nytimes.com/2026/12/18/movies/brad-bird-interview-ray-gunn.html"
+      }
+    ],
+    "summary": "The film\u2019s director, Brad Bird, discusses the visual influences for his retro-futuristic animated film.",
+    "tags": [
+      "criticism",
+      "movies",
+      "reviews"
+    ],
+    "title": "Brad Bird on the Influences Behind \u2018Ray Gunn\u2019"
+  },
+  {
+    "id": "3ef85ced603af65c",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "e30fab72c9a4f203",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Movies",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+        },
+        "published_at": "2026-12-18T10:02:15+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Movies",
+        "summary": "The director narrates a sequence featuring Robert Pattinson and Zendaya.",
+        "tags": [
+          "movies",
+          "criticism",
+          "reviews"
+        ],
+        "title": "Denis Villeneuve Narrates a Scene From \u2018Dune: Part Three\u2019",
+        "url": "https://nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "3ef85ced603af65c-s1",
+        "name": "NYT Movies",
+        "published_at": "2026-12-18T10:02:15+00:00",
+        "publisher": "NYT Movies",
+        "title": "Denis Villeneuve Narrates a Scene From \u2018Dune: Part Three\u2019",
+        "url": "https://nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html"
+      }
+    ],
+    "summary": "The director narrates a sequence featuring Robert Pattinson and Zendaya.",
+    "tags": [
+      "criticism",
+      "movies",
+      "reviews"
+    ],
+    "title": "Denis Villeneuve Narrates a Scene From \u2018Dune: Part Three\u2019"
+  },
+  {
+    "id": "85d32353e8378b40",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "8a2f1faed8641c80",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Movies",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+        },
+        "published_at": "2026-12-17T19:02:50+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Movies",
+        "summary": "In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.",
+        "tags": [
+          "movies",
+          "criticism",
+          "reviews"
+        ],
+        "title": "\u2018La Gradiva\u2019 Review: Voyage to Italy, Past and Present",
+        "url": "https://nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "85d32353e8378b40-s1",
+        "name": "NYT Movies",
+        "published_at": "2026-12-17T19:02:50+00:00",
+        "publisher": "NYT Movies",
+        "title": "\u2018La Gradiva\u2019 Review: Voyage to Italy, Past and Present",
+        "url": "https://nytimes.com/2026/12/17/movies/la-gradiva-review-marine-atlan.html"
+      }
+    ],
+    "summary": "In this luminous, touching debut feature from Marine Atlan, a group of French high-school students visit Pompeii, a trip to Italy with deeply moving consequences.",
+    "tags": [
+      "criticism",
+      "movies",
+      "reviews"
+    ],
+    "title": "\u2018La Gradiva\u2019 Review: Voyage to Italy, Past and Present"
+  },
+  {
+    "id": "710b108959843c1e",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "0e3a018670aae780",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Movies",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"
+        },
+        "published_at": "2026-12-18T10:02:04+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Movies",
+        "summary": "A family bond makes for riveting viewing in this film about a farmer and her niece in Montenegro, where military plans may upend their world.",
+        "tags": [
+          "movies",
+          "criticism",
+          "reviews"
+        ],
+        "title": "In \u2018To Hold a Mountain,\u2019 an Unforgettable Way of Life Under Threat",
+        "url": "https://nytimes.com/2026/12/18/movies/in-to-hold-a-mountain-review.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "710b108959843c1e-s1",
+        "name": "NYT Movies",
+        "published_at": "2026-12-18T10:02:04+00:00",
+        "publisher": "NYT Movies",
+        "title": "In \u2018To Hold a Mountain,\u2019 an Unforgettable Way of Life Under Threat",
+        "url": "https://nytimes.com/2026/12/18/movies/in-to-hold-a-mountain-review.html"
+      }
+    ],
+    "summary": "A family bond makes for riveting viewing in this film about a farmer and her niece in Montenegro, where military plans may upend their world.",
+    "tags": [
+      "criticism",
+      "movies",
+      "reviews"
+    ],
+    "title": "In \u2018To Hold a Mountain,\u2019 an Unforgettable Way of Life Under Threat"
+  },
+  {
+    "id": "3f02a0d0b6f21345",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "8fb02c0fbac8a14f",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T19:54:20+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "We\u2019re on the last spool of 2026, dear readers. Tis the season for frantic gift guide perusal, nervous reflection, and too much eggnog at the function. We\u2019re ending the year over here as we began it: gratefully! Molly Odintz has",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "Here\u2019s what\u2019s making us happy this week.",
+        "url": "https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "3f02a0d0b6f21345-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T19:54:20+00:00",
+        "publisher": "Literary Hub",
+        "title": "Here\u2019s what\u2019s making us happy this week.",
+        "url": "https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/"
+      }
+    ],
+    "summary": "We\u2019re on the last spool of 2026, dear readers. Tis the season for frantic gift guide perusal, nervous reflection, and too much eggnog at the function. We\u2019re ending the year over here as we began it: gratefully! Molly Odintz has",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "Here\u2019s what\u2019s making us happy this week."
+  },
+  {
+    "id": "eb41837dadc0052f",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "b84022f919ac1513",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T09:00:57+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "Daniel Kraus\u2019s tale of a fallen angel on a WWI battlefield bagged the Pulitzer, Hannah Lillith Assadi\u2019s portrait of a Palestinian exile won the National Book Award, and M. John Harrison\u2019s post-apocalyptic alien novel took home the Booker Prize, but",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "The Award-Winning Novels of 2026",
+        "url": "https://lithub.com/the-award-winning-novels-of-2026/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "eb41837dadc0052f-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T09:00:57+00:00",
+        "publisher": "Literary Hub",
+        "title": "The Award-Winning Novels of 2026",
+        "url": "https://lithub.com/the-award-winning-novels-of-2026/"
+      }
+    ],
+    "summary": "Daniel Kraus\u2019s tale of a fallen angel on a WWI battlefield bagged the Pulitzer, Hannah Lillith Assadi\u2019s portrait of a Palestinian exile won the National Book Award, and M. John Harrison\u2019s post-apocalyptic alien novel took home the Booker Prize, but",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "The Award-Winning Novels of 2026"
+  },
+  {
+    "id": "2b0d75b7849a07dd",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "62d50a23b859a1ca",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T08:50:05+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "The video store in Jane Schoenbrun\u2019s \u201cPublic Access Afterworld\u201d has gone to the trouble of organizing its stock into genres without putting a single title on any of the cases. The categories are ready; all you need are the movies.",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "14 Great Queer Books from 2026",
+        "url": "https://lithub.com/14-great-queer-books-from-2026/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "2b0d75b7849a07dd-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T08:50:05+00:00",
+        "publisher": "Literary Hub",
+        "title": "14 Great Queer Books from 2026",
+        "url": "https://lithub.com/14-great-queer-books-from-2026/"
+      }
+    ],
+    "summary": "The video store in Jane Schoenbrun\u2019s \u201cPublic Access Afterworld\u201d has gone to the trouble of organizing its stock into genres without putting a single title on any of the cases. The categories are ready; all you need are the movies.",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "14 Great Queer Books from 2026"
+  },
+  {
+    "id": "541b9f7ccf273962",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "37b8021e6db918a4",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T08:45:09+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "For the past 20 years, I have been learning from communities around the world about how they support children\u2019s agency. My book, Smart and Capable, explores how children use their initiative to help others, follow their interests, problem-solve, and figure",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "Five Great Parenting Books That Go Beyond \u201cHow To\u201d",
+        "url": "https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "541b9f7ccf273962-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T08:45:09+00:00",
+        "publisher": "Literary Hub",
+        "title": "Five Great Parenting Books That Go Beyond \u201cHow To\u201d",
+        "url": "https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/"
+      }
+    ],
+    "summary": "For the past 20 years, I have been learning from communities around the world about how they support children\u2019s agency. My book, Smart and Capable, explores how children use their initiative to help others, follow their interests, problem-solve, and figure",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "Five Great Parenting Books That Go Beyond \u201cHow To\u201d"
+  },
+  {
+    "id": "a8d068489698198a",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "97c91f0d3cb3ecc3",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T08:40:10+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "John Kennedy Toole wrote A Confederacy of Dunces in early-1960s New Orleans and never saw it published. After his death in 1969, his mother spent a decade pushing the manuscript until Walker Percy finally read it and recognized what it",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "Why A Confederacy of Dunces Remains More Relevant Than Ever",
+        "url": "https://lithub.com/why-a-confederacy-of-dunces-remains-more-relevant-than-ever/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "a8d068489698198a-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T08:40:10+00:00",
+        "publisher": "Literary Hub",
+        "title": "Why A Confederacy of Dunces Remains More Relevant Than Ever",
+        "url": "https://lithub.com/why-a-confederacy-of-dunces-remains-more-relevant-than-ever/"
+      }
+    ],
+    "summary": "John Kennedy Toole wrote A Confederacy of Dunces in early-1960s New Orleans and never saw it published. After his death in 1969, his mother spent a decade pushing the manuscript until Walker Percy finally read it and recognized what it",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "Why A Confederacy of Dunces Remains More Relevant Than Ever"
+  },
+  {
+    "id": "dcae8331ab4667a2",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "7378aacf6cfaca69",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T08:30:14+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "This first appeared in Lit Hub\u2019s Craft of Writing newsletter\u2014sign up here. In life we are inevitably navigating transitions. In getting from A to B, our focus is often on where we want to be in B. But ultimately, life is lived",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "How (and Why) to Stay Grounded When Making Art",
+        "url": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "dcae8331ab4667a2-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T08:30:14+00:00",
+        "publisher": "Literary Hub",
+        "title": "How (and Why) to Stay Grounded When Making Art",
+        "url": "https://lithub.com/how-and-why-to-stay-grounded-when-making-art/"
+      }
+    ],
+    "summary": "This first appeared in Lit Hub\u2019s Craft of Writing newsletter\u2014sign up here. In life we are inevitably navigating transitions. In getting from A to B, our focus is often on where we want to be in B. But ultimately, life is lived",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "How (and Why) to Stay Grounded When Making Art"
+  },
+  {
+    "id": "520512b0adde9284",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "386ea6d17d94b46f",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-18T08:20:48+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and using them as a",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "How Do You Write a Book About a Movie?",
+        "url": "https://lithub.com/how-do-you-write-a-book-about-a-movie/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "520512b0adde9284-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-18T08:20:48+00:00",
+        "publisher": "Literary Hub",
+        "title": "How Do You Write a Book About a Movie?",
+        "url": "https://lithub.com/how-do-you-write-a-book-about-a-movie/"
+      }
+    ],
+    "summary": "How do you translate one art form into the language of another? The Timecodes: Movies Minute-by-Minute series of books provides one answer to this question: by breaking down a given film to its individual minutes and using them as a",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "How Do You Write a Book About a Movie?"
+  },
+  {
+    "id": "e29050dcc1fea10d",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "19e8bd139ba08b11",
+        "metadata": {
+          "domain": "lithub.com",
+          "publisher": "Literary Hub",
+          "publisher_url": null,
+          "source_url": "https://lithub.com/feed/"
+        },
+        "published_at": "2026-12-17T20:05:54+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Literary Hub",
+        "summary": "Those handsome hockey hunks took over NYC\u2019s reading life in 2026, according to the end of year data released by the city\u2019s public library systems\u2014Queens, Brooklyn, and Manhattan\u2014which have just published their top ten most popular books. The fact that",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "books"
+        ],
+        "title": "These were the most popular books at the New York Public Library this year.",
+        "url": "https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "lithub.com",
+        "id": "e29050dcc1fea10d-s1",
+        "name": "Literary Hub",
+        "published_at": "2026-12-17T20:05:54+00:00",
+        "publisher": "Literary Hub",
+        "title": "These were the most popular books at the New York Public Library this year.",
+        "url": "https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/"
+      }
+    ],
+    "summary": "Those handsome hockey hunks took over NYC\u2019s reading life in 2026, according to the end of year data released by the city\u2019s public library systems\u2014Queens, Brooklyn, and Manhattan\u2014which have just published their top ten most popular books. The fact that",
+    "tags": [
+      "books",
+      "criticism",
+      "literary-fiction"
+    ],
+    "title": "These were the most popular books at the New York Public Library this year."
+  },
+  {
+    "id": "32e07b2388193b0b",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "316c9332d10d91c0",
+        "metadata": {
+          "domain": "publicbooks.org",
+          "publisher": "Public Books",
+          "publisher_url": null,
+          "source_url": "https://www.publicbooks.org/feed/"
+        },
+        "published_at": "2026-12-18T16:00:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Public Books",
+        "summary": "\u201cAs goes romance, so goes publishing.\u201d The post The Ecosystem Exists as Community: Sarah MacLean and Katie Deane appeared first on Public Books .",
+        "tags": [
+          "literary-fiction",
+          "criticism",
+          "essays"
+        ],
+        "title": "The Ecosystem Exists as Community: Sarah MacLean and Katie Deane",
+        "url": "https://publicbooks.org/the-ecosystem-exists-as-community-sarah-maclean-and-katie-deane/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "publicbooks.org",
+        "id": "32e07b2388193b0b-s1",
+        "name": "Public Books",
+        "published_at": "2026-12-18T16:00:00+00:00",
+        "publisher": "Public Books",
+        "title": "The Ecosystem Exists as Community: Sarah MacLean and Katie Deane",
+        "url": "https://publicbooks.org/the-ecosystem-exists-as-community-sarah-maclean-and-katie-deane/"
+      }
+    ],
+    "summary": "\u201cAs goes romance, so goes publishing.\u201d The post The Ecosystem Exists as Community: Sarah MacLean and Katie Deane appeared first on Public Books .",
+    "tags": [
+      "criticism",
+      "essays",
+      "literary-fiction"
+    ],
+    "title": "The Ecosystem Exists as Community: Sarah MacLean and Katie Deane"
+  },
+  {
+    "id": "897eb61b988a31b8",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "27f7b6e87ef1e4d3",
+        "metadata": {
+          "domain": "ny.eater.com",
+          "publisher": "Eater NY",
+          "publisher_url": null,
+          "source_url": "https://ny.eater.com/rss/index.xml"
+        },
+        "published_at": "2026-12-18T21:08:46+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Eater NY",
+        "summary": "This is Eater\u2019s guide to all the New York City restaurants, bars, and cafes that closed in December 2026. This list will be updated weekly (see: November, October, September, August, July, June, May, April, March, February, January), serving as a round-up of the dining and drinking places that have shuttered around the city. If a [\u2026]",
+        "tags": [
+          "nyc-food",
+          "restaurants",
+          "openings"
+        ],
+        "title": "After Nearly 20 Years, a Midtown Tavern Shutters",
+        "url": "https://ny.eater.com/restaurant-closings/415531/new-york-city-restaurant-closed-december-2026"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "ny.eater.com",
+        "id": "897eb61b988a31b8-s1",
+        "name": "Eater NY",
+        "published_at": "2026-12-18T21:08:46+00:00",
+        "publisher": "Eater NY",
+        "title": "After Nearly 20 Years, a Midtown Tavern Shutters",
+        "url": "https://ny.eater.com/restaurant-closings/415531/new-york-city-restaurant-closed-december-2026"
+      }
+    ],
+    "summary": "This is Eater\u2019s guide to all the New York City restaurants, bars, and cafes that closed in December 2026. This list will be updated weekly (see: November, October, September, August, July, June, May, April, March, February, January), serving as a round-up of the dining and drinking places that have shuttered around the city. If a [\u2026]",
+    "tags": [
+      "nyc-food",
+      "openings",
+      "restaurants"
+    ],
+    "title": "After Nearly 20 Years, a Midtown Tavern Shutters"
+  },
+  {
+    "id": "ac0d1c37db8f0f18",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "386ad0d9452f3c08",
+        "metadata": {
+          "domain": "ny.eater.com",
+          "publisher": "Eater NY",
+          "publisher_url": null,
+          "source_url": "https://ny.eater.com/rss/index.xml"
+        },
+        "published_at": "2026-12-18T19:40:08+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Eater NY",
+        "summary": "This is Eater NY\u2019s new guide to all of the new restaurants, bars, and cafes that have opened around New York City in December 2026, in a brand-new format as a map. Throughout the month, we\u2019ll update the list weekly (see: October, September, August, July, June, May, April, March, February, January). When we\u2019ve been to [\u2026]",
+        "tags": [
+          "nyc-food",
+          "restaurants",
+          "openings"
+        ],
+        "title": "All the New Restaurant Openings to Know in New York City for December 2026",
+        "url": "https://ny.eater.com/maps/nyc-new-restaurant-openings-december-2026"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "ny.eater.com",
+        "id": "ac0d1c37db8f0f18-s1",
+        "name": "Eater NY",
+        "published_at": "2026-12-18T19:40:08+00:00",
+        "publisher": "Eater NY",
+        "title": "All the New Restaurant Openings to Know in New York City for December 2026",
+        "url": "https://ny.eater.com/maps/nyc-new-restaurant-openings-december-2026"
+      }
+    ],
+    "summary": "This is Eater NY\u2019s new guide to all of the new restaurants, bars, and cafes that have opened around New York City in December 2026, in a brand-new format as a map. Throughout the month, we\u2019ll update the list weekly (see: October, September, August, July, June, May, April, March, February, January). When we\u2019ve been to [\u2026]",
+    "tags": [
+      "nyc-food",
+      "openings",
+      "restaurants"
+    ],
+    "title": "All the New Restaurant Openings to Know in New York City for December 2026"
+  },
+  {
+    "id": "d51889978585cedd",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "e25f8853ae99436d",
+        "metadata": {
+          "domain": "ny.eater.com",
+          "publisher": "Eater NY",
+          "publisher_url": null,
+          "source_url": "https://ny.eater.com/rss/index.xml"
+        },
+        "published_at": "2026-12-18T15:11:07+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Eater NY",
+        "summary": "We\u2019ve been covering various NYC restaurants, food, drinks, bars, etc. news intel over on our daily newsletter (please sign up if you haven\u2019t already!), but we\u2019re also making it easier for everyone to catch up by rounding \u2018em up here every week (check out November, October, September, August, July, and June). December 18 No need [\u2026]",
+        "tags": [
+          "nyc-food",
+          "restaurants",
+          "openings"
+        ],
+        "title": "ICYMI: Don\u2019t Freak Out, Win Son Is Just Temporarily Closing for Renovations",
+        "url": "https://ny.eater.com/news/415314/nyc-restaurant-news-december-2026"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "ny.eater.com",
+        "id": "d51889978585cedd-s1",
+        "name": "Eater NY",
+        "published_at": "2026-12-18T15:11:07+00:00",
+        "publisher": "Eater NY",
+        "title": "ICYMI: Don\u2019t Freak Out, Win Son Is Just Temporarily Closing for Renovations",
+        "url": "https://ny.eater.com/news/415314/nyc-restaurant-news-december-2026"
+      }
+    ],
+    "summary": "We\u2019ve been covering various NYC restaurants, food, drinks, bars, etc. news intel over on our daily newsletter (please sign up if you haven\u2019t already!), but we\u2019re also making it easier for everyone to catch up by rounding \u2018em up here every week (check out November, October, September, August, July, and June). December 18 No need [\u2026]",
+    "tags": [
+      "nyc-food",
+      "openings",
+      "restaurants"
+    ],
+    "title": "ICYMI: Don\u2019t Freak Out, Win Son Is Just Temporarily Closing for Renovations"
+  },
+  {
+    "id": "2db8b4cc059b9b06",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "9b31ed627f2dc0fd",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T17:28:45+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren\u2019t Sold.",
+        "url": "https://nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "2db8b4cc059b9b06-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T17:28:45+00:00",
+        "publisher": "NYT U.S.",
+        "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren\u2019t Sold.",
+        "url": "https://nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
+      }
+    ],
+    "summary": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren\u2019t Sold."
+  },
+  {
+    "id": "6a1da8f985f2574b",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "bddeac8c3f22c389",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T17:27:52+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "Senators Ban Sexual Relationships With Their Employees",
+        "url": "https://nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "6a1da8f985f2574b-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T17:27:52+00:00",
+        "publisher": "NYT U.S.",
+        "title": "Senators Ban Sexual Relationships With Their Employees",
+        "url": "https://nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html"
+      }
+    ],
+    "summary": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "Senators Ban Sexual Relationships With Their Employees"
+  },
+  {
+    "id": "631a9e4b5d3fb7b8",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "ba9e14fc7c64bcbc",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T16:23:06+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+        "url": "https://nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "631a9e4b5d3fb7b8-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T16:23:06+00:00",
+        "publisher": "NYT U.S.",
+        "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+        "url": "https://nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+      }
+    ],
+    "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak"
+  },
+  {
+    "id": "2972447fa7ff12c9",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "fb646815bdb31d96",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T18:09:17+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "The authorities say the man\u2019s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "Man Faked Stabbing to Avoid Revealing He Wasn\u2019t Graduating College, Police Say",
+        "url": "https://nytimes.com/2026/12/20/us/alabama-swatting-attack.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "2972447fa7ff12c9-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T18:09:17+00:00",
+        "publisher": "NYT U.S.",
+        "title": "Man Faked Stabbing to Avoid Revealing He Wasn\u2019t Graduating College, Police Say",
+        "url": "https://nytimes.com/2026/12/20/us/alabama-swatting-attack.html"
+      }
+    ],
+    "summary": "The authorities say the man\u2019s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "Man Faked Stabbing to Avoid Revealing He Wasn\u2019t Graduating College, Police Say"
+  },
+  {
+    "id": "a343020f85b78378",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "98bc65b920891d4b",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T13:12:15+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described \u201cthe worst types of fighting and violence\u201d there. It is part of a pattern.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+        "url": "https://nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "a343020f85b78378-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T13:12:15+00:00",
+        "publisher": "NYT U.S.",
+        "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+        "url": "https://nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html"
+      }
+    ],
+    "summary": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described \u201cthe worst types of fighting and violence\u201d there. It is part of a pattern.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants"
+  },
+  {
+    "id": "425a7ed13a8f2deb",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "8ccff2e635d51e17",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T17:23:02+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+        "url": "https://nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "425a7ed13a8f2deb-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T17:23:02+00:00",
+        "publisher": "NYT U.S.",
+        "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+        "url": "https://nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html"
+      }
+    ],
+    "summary": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On"
+  },
+  {
+    "id": "9c12c87c555670d3",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "9dab1c234e490719",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T16:16:30+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "Sex Toys? Beer? Tinned Fish? There\u2019s an Advent Calendar for That.",
+        "url": "https://nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "9c12c87c555670d3-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T16:16:30+00:00",
+        "publisher": "NYT U.S.",
+        "title": "Sex Toys? Beer? Tinned Fish? There\u2019s an Advent Calendar for That.",
+        "url": "https://nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html"
+      }
+    ],
+    "summary": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "Sex Toys? Beer? Tinned Fish? There\u2019s an Advent Calendar for That."
+  },
+  {
+    "id": "a5a35f756656e5fe",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "a0a60a60451b2214",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT U.S.",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+        },
+        "published_at": "2026-12-20T10:00:50+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT U.S.",
+        "summary": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
+        "tags": [
+          "general",
+          "us",
+          "context"
+        ],
+        "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+        "url": "https://nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "a5a35f756656e5fe-s1",
+        "name": "NYT U.S.",
+        "published_at": "2026-12-20T10:00:50+00:00",
+        "publisher": "NYT U.S.",
+        "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+        "url": "https://nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html"
+      }
+    ],
+    "summary": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
+    "tags": [
+      "context",
+      "general",
+      "us"
+    ],
+    "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South"
+  },
+  {
+    "id": "6ac3f512fb5ceb9b",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "bfd993bd5f0e28a0",
+        "metadata": {
+          "domain": "curbed.com",
+          "publisher": "Curbed",
+          "publisher_url": null,
+          "source_url": "https://www.curbed.com/rss/index.xml"
+        },
+        "published_at": "2026-12-18T19:05:24+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Curbed",
+        "summary": "The Palestinian restaurant chain says its landlord is asking for double the rent to put up some tables and chairs.",
+        "tags": [
+          "nyc",
+          "urbanism",
+          "housing"
+        ],
+        "title": "Ayat is Fighting to Stay at Its East Village Location",
+        "url": "http://curbed.com/article/ayat-suing-east-village-landlord.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "curbed.com",
+        "id": "6ac3f512fb5ceb9b-s1",
+        "name": "Curbed",
+        "published_at": "2026-12-18T19:05:24+00:00",
+        "publisher": "Curbed",
+        "title": "Ayat is Fighting to Stay at Its East Village Location",
+        "url": "http://curbed.com/article/ayat-suing-east-village-landlord.html"
+      }
+    ],
+    "summary": "The Palestinian restaurant chain says its landlord is asking for double the rent to put up some tables and chairs.",
+    "tags": [
+      "housing",
+      "nyc",
+      "urbanism"
+    ],
+    "title": "Ayat is Fighting to Stay at Its East Village Location"
+  },
+  {
+    "id": "8212aa3c095e784d",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "fa14a61fec81e959",
+        "metadata": {
+          "domain": "curbed.com",
+          "publisher": "Curbed",
+          "publisher_url": null,
+          "source_url": "https://www.curbed.com/rss/index.xml"
+        },
+        "published_at": "2026-12-18T12:00:46+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Curbed",
+        "summary": "An 1891 mansion built for a Vanderbilt heir is, most likely, in its last days.",
+        "tags": [
+          "nyc",
+          "urbanism",
+          "housing"
+        ],
+        "title": "The Millionaire\u2019s Holdout on Billionaires\u2019 Row",
+        "url": "http://curbed.com/article/vanderbilt-house-billionaires-row-preservation-demolition-holdout.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "curbed.com",
+        "id": "8212aa3c095e784d-s1",
+        "name": "Curbed",
+        "published_at": "2026-12-18T12:00:46+00:00",
+        "publisher": "Curbed",
+        "title": "The Millionaire\u2019s Holdout on Billionaires\u2019 Row",
+        "url": "http://curbed.com/article/vanderbilt-house-billionaires-row-preservation-demolition-holdout.html"
+      }
+    ],
+    "summary": "An 1891 mansion built for a Vanderbilt heir is, most likely, in its last days.",
+    "tags": [
+      "housing",
+      "nyc",
+      "urbanism"
+    ],
+    "title": "The Millionaire\u2019s Holdout on Billionaires\u2019 Row"
+  },
+  {
+    "id": "90b4fd61cf3cd642",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "9afb5da8f15efebd",
+        "metadata": {
+          "domain": "curbed.com",
+          "publisher": "Curbed",
+          "publisher_url": null,
+          "source_url": "https://www.curbed.com/rss/index.xml"
+        },
+        "published_at": "2026-12-18T12:00:46+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Curbed",
+        "summary": "This week\u2019s worth-it New York City apartment listings.",
+        "tags": [
+          "nyc",
+          "urbanism",
+          "housing"
+        ],
+        "title": "A Week of Way Too Many Good Windows",
+        "url": "http://curbed.com/article/best-nyc-apartments-for-rent-december-17-2026.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "curbed.com",
+        "id": "90b4fd61cf3cd642-s1",
+        "name": "Curbed",
+        "published_at": "2026-12-18T12:00:46+00:00",
+        "publisher": "Curbed",
+        "title": "A Week of Way Too Many Good Windows",
+        "url": "http://curbed.com/article/best-nyc-apartments-for-rent-december-17-2026.html"
+      }
+    ],
+    "summary": "This week\u2019s worth-it New York City apartment listings.",
+    "tags": [
+      "housing",
+      "nyc",
+      "urbanism"
+    ],
+    "title": "A Week of Way Too Many Good Windows"
+  },
+  {
+    "id": "220f361677bb1ab0",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "3b060d878afa9242",
+        "metadata": {
+          "domain": "curbed.com",
+          "publisher": "Curbed",
+          "publisher_url": null,
+          "source_url": "https://www.curbed.com/rss/index.xml"
+        },
+        "published_at": "2026-12-17T19:10:13+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Curbed",
+        "summary": "After two years and zero units sold, the notorious 262 Fifth makes a little progress.",
+        "tags": [
+          "nyc",
+          "urbanism",
+          "housing"
+        ],
+        "title": "The Super-Skinny Tower Blocking the Empire State Building Finds its First Buyer",
+        "url": "http://curbed.com/article/nomad-tower-blocking-empire-state-building-find-buyer.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "curbed.com",
+        "id": "220f361677bb1ab0-s1",
+        "name": "Curbed",
+        "published_at": "2026-12-17T19:10:13+00:00",
+        "publisher": "Curbed",
+        "title": "The Super-Skinny Tower Blocking the Empire State Building Finds its First Buyer",
+        "url": "http://curbed.com/article/nomad-tower-blocking-empire-state-building-find-buyer.html"
+      }
+    ],
+    "summary": "After two years and zero units sold, the notorious 262 Fifth makes a little progress.",
+    "tags": [
+      "housing",
+      "nyc",
+      "urbanism"
+    ],
+    "title": "The Super-Skinny Tower Blocking the Empire State Building Finds its First Buyer"
+  },
+  {
+    "id": "32356f5c2431bc29",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "8210741853b266f5",
+        "metadata": {
+          "domain": "rogerebert.com",
+          "publisher": "RogerEbert.com",
+          "publisher_url": null,
+          "source_url": "https://www.rogerebert.com/feed"
+        },
+        "published_at": "2026-12-20T16:31:39+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "RogerEbert.com",
+        "summary": "Chaz considers the trend of long movies this year and offers her top ten list.",
+        "tags": [
+          "movies",
+          "criticism",
+          "reviews"
+        ],
+        "title": "When Did Movies Get So Long: Epic-Length Movies for Holiday Viewing",
+        "url": "https://rogerebert.com/chazs-blog/when-did-movies-get-so-long-epic-length-movies-for-holiday-viewing"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "rogerebert.com",
+        "id": "32356f5c2431bc29-s1",
+        "name": "RogerEbert.com",
+        "published_at": "2026-12-20T16:31:39+00:00",
+        "publisher": "RogerEbert.com",
+        "title": "When Did Movies Get So Long: Epic-Length Movies for Holiday Viewing",
+        "url": "https://rogerebert.com/chazs-blog/when-did-movies-get-so-long-epic-length-movies-for-holiday-viewing"
+      }
+    ],
+    "summary": "Chaz considers the trend of long movies this year and offers her top ten list.",
+    "tags": [
+      "criticism",
+      "movies",
+      "reviews"
+    ],
+    "title": "When Did Movies Get So Long: Epic-Length Movies for Holiday Viewing"
+  },
+  {
+    "id": "9d86fc5af5ec91fe",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "7309d42637983fb0",
+        "metadata": {
+          "domain": "rogerebert.com",
+          "publisher": "RogerEbert.com",
+          "publisher_url": null,
+          "source_url": "https://www.rogerebert.com/feed"
+        },
+        "published_at": "2026-12-18T14:00:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "RogerEbert.com",
+        "summary": "More of our favorite performances of 2026, including Austin Abrams, Channing Tatum, Jessie Buckley, and more!",
+        "tags": [
+          "movies",
+          "criticism",
+          "reviews"
+        ],
+        "title": "The Great Performances of 2026, Part Two",
+        "url": "https://rogerebert.com/features/the-great-performances-of-2026-part-two"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "rogerebert.com",
+        "id": "9d86fc5af5ec91fe-s1",
+        "name": "RogerEbert.com",
+        "published_at": "2026-12-18T14:00:00+00:00",
+        "publisher": "RogerEbert.com",
+        "title": "The Great Performances of 2026, Part Two",
+        "url": "https://rogerebert.com/features/the-great-performances-of-2026-part-two"
+      }
+    ],
+    "summary": "More of our favorite performances of 2026, including Austin Abrams, Channing Tatum, Jessie Buckley, and more!",
+    "tags": [
+      "criticism",
+      "movies",
+      "reviews"
+    ],
+    "title": "The Great Performances of 2026, Part Two"
+  },
+  {
+    "id": "0bcfa37e2a2b539f",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "28fb78041caaa0fc",
+        "metadata": {
+          "domain": "nytimes.com",
+          "publisher": "NYT Dining & Wine",
+          "publisher_url": null,
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml"
+        },
+        "published_at": "2026-12-18T21:35:54+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "NYT Dining & Wine",
+        "summary": "Chefs and owners have long wondered about the guide\u2019s secret practices. Former employees shed some light.",
+        "tags": [
+          "cooking",
+          "food",
+          "dining"
+        ],
+        "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
+        "url": "https://nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "nytimes.com",
+        "id": "0bcfa37e2a2b539f-s1",
+        "name": "NYT Dining & Wine",
+        "published_at": "2026-12-18T21:35:54+00:00",
+        "publisher": "NYT Dining & Wine",
+        "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
+        "url": "https://nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html"
+      }
+    ],
+    "summary": "Chefs and owners have long wondered about the guide\u2019s secret practices. Former employees shed some light.",
+    "tags": [
+      "cooking",
+      "dining",
+      "food"
+    ],
+    "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?"
+  },
+  {
+    "id": "e93eb95c656e362b",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "867319f7cb1ceb64",
+        "metadata": {
+          "domain": "letsrun.com",
+          "publisher": "LetsRun",
+          "publisher_url": null,
+          "source_url": "https://www.letsrun.com/feed/"
+        },
+        "published_at": "2026-12-18T19:34:31+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "LetsRun",
+        "summary": "Nine months after Seth Clevenger led Rowan to an NCAA Division III title amid doping allegations, the university has finally done the right thing and has offered to vacate its NCAA title, but it's way too late as the athletes who were denied their moment of glory can never get it back. Rowan faced a very simple ethical test in March of, 'Do we run someone suspected of PED usage?' And they failed the test. The non-scholarship DIII school Rowan didn't do what DI powers have done in the past - whether it was Mississippi State in 2005, Ok. State in 2022, or Iowa State in 2026. The post Rowan University finally does the right thing*, but far too late appeared first on LetsRun.com .",
+        "tags": [
+          "running",
+          "elite-running",
+          "race-commentary"
+        ],
+        "title": "Rowan University finally does the right thing*, but far too late",
+        "url": "https://letsrun.com/news/2026/12/rowan-university-finally-does-the-right-thing-but-far-too-late/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "letsrun.com",
+        "id": "e93eb95c656e362b-s1",
+        "name": "LetsRun",
+        "published_at": "2026-12-18T19:34:31+00:00",
+        "publisher": "LetsRun",
+        "title": "Rowan University finally does the right thing*, but far too late",
+        "url": "https://letsrun.com/news/2026/12/rowan-university-finally-does-the-right-thing-but-far-too-late/"
+      }
+    ],
+    "summary": "Nine months after Seth Clevenger led Rowan to an NCAA Division III title amid doping allegations, the university has finally done the right thing and has offered to vacate its NCAA title, but it's way too late as the athletes who were denied their moment of glory can never get it back. Rowan faced a very simple ethical test in March of, 'Do we run someone suspected of PED usage?' And they failed the test. The non-scholarship DIII school Rowan didn't do what DI powers have done in the past - whether it was Mississippi State in 2005, Ok. State in 2022, or Iowa State in 2026. The post Rowan University finally does the right thing*, but far too late appeared first on LetsRun.com .",
+    "tags": [
+      "elite-running",
+      "race-commentary",
+      "running"
+    ],
+    "title": "Rowan University finally does the right thing*, but far too late"
+  },
+  {
+    "id": "299864faf205f474",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:20+00:00",
+        "id": "af9bced1ce9ad3bc",
+        "metadata": {
+          "domain": "letsrun.com",
+          "publisher": "LetsRun",
+          "publisher_url": null,
+          "source_url": "https://www.letsrun.com/feed/"
+        },
+        "published_at": "2026-12-18T04:58:13+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "LetsRun",
+        "summary": "Nine months after LetsRun exposed doping allegations against Seth Clevenger, the two-time NCAA champion has received a four-year ban in a landmark ruling. Will the NCAA strip Rowan University of its national championship? MB: SETH CLEVENGER 4 YEAR EPO BAN The post Seth Clevenger banned for 4 years for EPO. Will Rowan lose its NCAA title? Update: Rowan relinquishes the title appeared first on LetsRun.com .",
+        "tags": [
+          "running",
+          "elite-running",
+          "race-commentary"
+        ],
+        "title": "Seth Clevenger banned for 4 years for EPO. Will Rowan lose its NCAA title? Update: Rowan relinquishes the title",
+        "url": "https://letsrun.com/news/2026/12/seth-clevenger-banned-for-4-years-for-epo-will-rowan-lose-its-ncaa-title/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "letsrun.com",
+        "id": "299864faf205f474-s1",
+        "name": "LetsRun",
+        "published_at": "2026-12-18T04:58:13+00:00",
+        "publisher": "LetsRun",
+        "title": "Seth Clevenger banned for 4 years for EPO. Will Rowan lose its NCAA title? Update: Rowan relinquishes the title",
+        "url": "https://letsrun.com/news/2026/12/seth-clevenger-banned-for-4-years-for-epo-will-rowan-lose-its-ncaa-title/"
+      }
+    ],
+    "summary": "Nine months after LetsRun exposed doping allegations against Seth Clevenger, the two-time NCAA champion has received a four-year ban in a landmark ruling. Will the NCAA strip Rowan University of its national championship? MB: SETH CLEVENGER 4 YEAR EPO BAN The post Seth Clevenger banned for 4 years for EPO. Will Rowan lose its NCAA title? Update: Rowan relinquishes the title appeared first on LetsRun.com .",
+    "tags": [
+      "elite-running",
+      "race-commentary",
+      "running"
+    ],
+    "title": "Seth Clevenger banned for 4 years for EPO. Will Rowan lose its NCAA title? Update: Rowan relinquishes the title"
+  },
+  {
+    "id": "918835c397c861c0",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "ad32e4efdd12f774",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-20T18:05:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "French police arrest hundreds as mass protests disrupt Christmas season",
+        "url": "https://washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "918835c397c861c0-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-20T18:05:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "French police arrest hundreds as mass protests disrupt Christmas season",
+        "url": "https://washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/"
+      }
+    ],
+    "summary": "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "French police arrest hundreds as mass protests disrupt Christmas season"
+  },
+  {
+    "id": "f3ac4f051e7de377",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "ca7e065658fc57e5",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-20T17:35:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "The protest was the largest demonstration so far against the decision to refer a Hezbollah explosives-smuggling case to a judicial body with expansive powers.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "Hezbollah supporters hold mass rally in Beirut as trash piles up",
+        "url": "https://washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "f3ac4f051e7de377-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-20T17:35:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "Hezbollah supporters hold mass rally in Beirut as trash piles up",
+        "url": "https://washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
+      }
+    ],
+    "summary": "The protest was the largest demonstration so far against the decision to refer a Hezbollah explosives-smuggling case to a judicial body with expansive powers.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "Hezbollah supporters hold mass rally in Beirut as trash piles up"
+  },
+  {
+    "id": "0eb99f0e7daf2f1f",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "55512288275fda7f",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-20T16:00:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "The prime minister told his cabinet he \"will not surrender to violence\" after dozens of police officers were injured in anti-government protests Saturday.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "Israel\u2019s Eisenkot condemns violence at anti-government protests",
+        "url": "https://washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "0eb99f0e7daf2f1f-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-20T16:00:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "Israel\u2019s Eisenkot condemns violence at anti-government protests",
+        "url": "https://washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/"
+      }
+    ],
+    "summary": "The prime minister told his cabinet he \"will not surrender to violence\" after dozens of police officers were injured in anti-government protests Saturday.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "Israel\u2019s Eisenkot condemns violence at anti-government protests"
+  },
+  {
+    "id": "53048f3a01980b38",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "dc49dfde74d25f9f",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-20T15:30:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "The secretary of state said the process will take time after the president said Friday that \u201csomething very dramatic and positive\u201d could happen in Cuba in the next two years.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change",
+        "url": "https://washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "53048f3a01980b38-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-20T15:30:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change",
+        "url": "https://washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/"
+      }
+    ],
+    "summary": "The secretary of state said the process will take time after the president said Friday that \u201csomething very dramatic and positive\u201d could happen in Cuba in the next two years.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change"
+  },
+  {
+    "id": "c97b4e80a5005126",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "a4b14f8b7d14aa9c",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-20T10:00:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "Widespread illegal mining by militants could challenge the administration\u2019s vision for Venezuela\u2019s gold, maps and satellite imagery show.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "Trump wants a Venezuela gold rush, but armed groups control the mining regions",
+        "url": "https://washingtonpost.com/world/2026/12/20/trump-wants-venezuela-gold-rush-armed-groups-control-mining-regions/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "c97b4e80a5005126-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-20T10:00:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "Trump wants a Venezuela gold rush, but armed groups control the mining regions",
+        "url": "https://washingtonpost.com/world/2026/12/20/trump-wants-venezuela-gold-rush-armed-groups-control-mining-regions/"
+      }
+    ],
+    "summary": "Widespread illegal mining by militants could challenge the administration\u2019s vision for Venezuela\u2019s gold, maps and satellite imagery show.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "Trump wants a Venezuela gold rush, but armed groups control the mining regions"
+  },
+  {
+    "id": "be7b0adf13f670ee",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "5618edc25fceda89",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-19T21:45:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "An estimated 73,000 protestors participated nationwide and about 650 people were arrested, but no major incidents of violence were reported.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "France deploys 70,000 police to stanch protests over high costs",
+        "url": "https://washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "be7b0adf13f670ee-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-19T21:45:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "France deploys 70,000 police to stanch protests over high costs",
+        "url": "https://washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/"
+      }
+    ],
+    "summary": "An estimated 73,000 protestors participated nationwide and about 650 people were arrested, but no major incidents of violence were reported.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "France deploys 70,000 police to stanch protests over high costs"
+  },
+  {
+    "id": "c85bcf06034d8b00",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "0270d28782dc62fc",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-19T20:30:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "In a video statement to the crowd in Tel Aviv, former prime minister Benjamin Netanyahu railed against Gadi Eisenkot\u2019s coalition and urged continued protests.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "Netanyahu rallies protesters against Israel\u2019s new government",
+        "url": "https://washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "c85bcf06034d8b00-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-19T20:30:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "Netanyahu rallies protesters against Israel\u2019s new government",
+        "url": "https://washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
+      }
+    ],
+    "summary": "In a video statement to the crowd in Tel Aviv, former prime minister Benjamin Netanyahu railed against Gadi Eisenkot\u2019s coalition and urged continued protests.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "Netanyahu rallies protesters against Israel\u2019s new government"
+  },
+  {
+    "id": "42dd513cfaf1e149",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "116b5b4b13ae67bd",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-19T13:57:12+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "The State Department did not elaborate on an exact timeframe for the move or how it would be carried out.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
+        "url": "https://washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "42dd513cfaf1e149-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-19T13:57:12+00:00",
+        "publisher": "Washington Post World",
+        "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
+        "url": "https://washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/"
+      }
+    ],
+    "summary": "The State Department did not elaborate on an exact timeframe for the move or how it would be carried out.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "Trump administration paves way to deport more than 4,000 Somali refugees"
+  },
+  {
+    "id": "f141788855fdc726",
+    "is_serendipity": false,
+    "items": [
+      {
+        "fetched_at": "2026-12-20T18:11:29+00:00",
+        "id": "65483e1ba97ab1b7",
+        "metadata": {
+          "domain": "washingtonpost.com",
+          "publisher": "Washington Post World",
+          "publisher_url": null,
+          "source_url": "https://feeds.washingtonpost.com/rss/world"
+        },
+        "published_at": "2026-12-19T10:00:00+00:00",
+        "query": null,
+        "query_set": null,
+        "ranking_weight": 1.0,
+        "source_kind": "curated_feed",
+        "source_name": "Washington Post World",
+        "summary": "Iran has broadened the scope and intensity of strikes on vessels in the Strait of Hormuz and around the Persian Gulf, as talks to end the war have stalled.",
+        "tags": [
+          "general",
+          "world",
+          "context"
+        ],
+        "title": "With little progress breaking U.S. blockade, Iran escalates attacks",
+        "url": "https://washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
+      }
+    ],
+    "score": 3.25,
+    "source_count": 1,
+    "source_refs": [
+      {
+        "domain": "washingtonpost.com",
+        "id": "f141788855fdc726-s1",
+        "name": "Washington Post World",
+        "published_at": "2026-12-19T10:00:00+00:00",
+        "publisher": "Washington Post World",
+        "title": "With little progress breaking U.S. blockade, Iran escalates attacks",
+        "url": "https://washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
+      }
+    ],
+    "summary": "Iran has broadened the scope and intensity of strikes on vessels in the Strait of Hormuz and around the Persian Gulf, as talks to end the war have stalled.",
+    "tags": [
+      "context",
+      "general",
+      "world"
+    ],
+    "title": "With little progress breaking U.S. blockade, Iran escalates attacks"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "body": "",
+    "cluster_id": "63504b8de665071d",
+    "dek": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video .",
+    "headline": "datasette-import-from-url 0.1a1",
+    "source_ids": [
+      "63504b8de665071d-s1",
+      "63504b8de665071d-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "These are the most scathing book reviews of 2026. | Book Marks These titles might not be new, but they\u2019re (mostly) new to us. Here are the 34 best old books we read in 2026. | Lit Hub",
+    "cluster_id": "123f4805a86a4826",
+    "dek": "Sick burn!",
+    "headline": "Lit Hub Weekly: December 14 \u2013 18, 2026",
+    "source_ids": [
+      "123f4805a86a4826-s1",
+      "123f4805a86a4826-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.",
+    "cluster_id": "3ae67a5c2ec10f01",
+    "dek": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code.",
+    "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "source_ids": [
+      "3ae67a5c2ec10f01-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "Safety is a problem you cannot solve on your own.",
+    "cluster_id": "8c1bb14a48be2063",
+    "dek": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours.",
+    "headline": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+    "source_ids": [
+      "8c1bb14a48be2063-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in ai, model-analysis, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "133cb60786df22a3",
+    "dek": "Databricks continues to evolve its \u2018Data + AI\u2019 platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+    "headline": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+    "source_ids": [
+      "133cb60786df22a3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, industry-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "2969456f040b06aa",
+    "dek": "Watch the annotated episode on YouTube: \ud83d\udcfa When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+    "headline": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+    "source_ids": [
+      "2969456f040b06aa-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, industry-analysis."
+  },
+  {
+    "body": "Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst of a back and forth with her office, she decided to veto the effort entirely.",
+    "cluster_id": "cf89149d042f5d40",
+    "dek": "Gov.",
+    "headline": "Hochul Vetos Bill to Ban Surveillance Pricing in New York",
+    "source_ids": [
+      "cf89149d042f5d40-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "The age of convenience \u2014 and tech anxiety \u2014 wasn\u2019t far behind.",
+    "cluster_id": "da512c64fb7e881f",
+    "dek": "Early versions of the \u201cautomatic salesmen\u201d appeared in New York subways more than a century ago.",
+    "headline": "NYC Subway Vending Machines Are Back",
+    "source_ids": [
+      "da512c64fb7e881f-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  }
+]
