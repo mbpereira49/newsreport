@@ -1,0 +1,86 @@
+[
+  {
+    "body": "",
+    "cluster_id": "4bfc4ab6d7c1b995",
+    "dek": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+    "headline": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "source_ids": [
+      "4bfc4ab6d7c1b995-s1",
+      "4bfc4ab6d7c1b995-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, industry-analysis."
+  },
+  {
+    "body": "| Lit Hub Biography What\u2019s up with all the",
+    "cluster_id": "3e7b734161806e63",
+    "dek": "\u201cMost of the notebooks come from a period in Hawthorne\u2019s life when he thought of himself as a misfit and a failure.\u201d What Nathaniel Hawthorne\u2019s notebooks reveal about his creative process.",
+    "headline": "Lit Hub Daily: December 23, 2026",
+    "source_ids": [
+      "3e7b734161806e63-s1",
+      "3e7b734161806e63-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "So many bars and restaurants are throwing epic parties for the last day of 2026, from Southern feasts to many Italian discos to even [\u2026]",
+    "cluster_id": "9fa484ff0cfac72e",
+    "dek": "New Year\u2019s Eve is a time to celebrate and party and (maybe) say good riddance to the previous year, and nowhere is it better to celebrate than in New York City.",
+    "headline": "Where to Party on New Year\u2019s Eve in NYC",
+    "source_ids": [
+      "9fa484ff0cfac72e-s1",
+      "9fa484ff0cfac72e-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "",
+    "cluster_id": "ec3a7aa1d33a7a16",
+    "dek": "Some of our favorite art of 2026.",
+    "headline": "The Great Craft of 2026, Part Two",
+    "source_ids": [
+      "ec3a7aa1d33a7a16-s1",
+      "ec3a7aa1d33a7a16-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in criticism, movies, reviews."
+  },
+  {
+    "body": "Fifteen months later, it wrote more than 80%. Today it\u2019s nearly 100% , and I haven\u2019t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to pl",
+    "cluster_id": "b2bdb915a2b99626",
+    "dek": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic.",
+    "headline": "Quoting Boris Cherny",
+    "source_ids": [
+      "b2bdb915a2b99626-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces loc",
+    "cluster_id": "fa3e63a611c882fe",
+    "dek": "Alex Garcia added OpenTelemetry support to Datasette earlier this year.",
+    "headline": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "source_ids": [
+      "fa3e63a611c882fe-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "a2d5958aef440948",
+    "dek": "The man was identified as Keith Nakanishi, who had gone missing over the weekend after going to the club Pacha with friends.",
+    "headline": "Body Found in Brooklyn Creek Was of Clubgoer",
+    "source_ids": [
+      "a2d5958aef440948-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "a3f2aba7b931ff5c",
+    "dek": "",
+    "headline": "Indiana Film Critics Name \"You Can See Everything\" Best Film of 2026",
+    "source_ids": [
+      "a3f2aba7b931ff5c-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
