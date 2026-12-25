@@ -1,0 +1,83 @@
+[
+  {
+    "body": "And while we are proud of all of the pieces we share,",
+    "cluster_id": "8185ecdb50068c6a",
+    "dek": "From essays to interviews, excerpts to blog posts, reading lists to poems, we publish a lot of good stuff at Lit Hub (if we do say so ourselves).",
+    "headline": "Our Favorite Lit Hub Stories from 2026",
+    "source_ids": [
+      "8185ecdb50068c6a-s1",
+      "8185ecdb50068c6a-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in books, criticism, literary-fiction."
+  },
+  {
+    "body": "Don't miss the diva pelican hidden in the gift box at the back of the scene!",
+    "cluster_id": "efa0d4063bf9926d",
+    "dek": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.",
+    "headline": "Pelican brass band Christmas carols",
+    "source_ids": [
+      "efa0d4063bf9926d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can t",
+    "cluster_id": "a60bc92646f2312c",
+    "dek": "My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code.",
+    "headline": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "source_ids": [
+      "a60bc92646f2312c-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "3920b3d55b0295c8",
+    "dek": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+    "headline": "Inside Trump\u2019s Mar-a-Lago, a World Outside Washington\u2019s Reality",
+    "source_ids": [
+      "3920b3d55b0295c8-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "lead by nearly two months, according to experts and a New York Times analysis.",
+    "cluster_id": "e02384e7dbd07bb2",
+    "dek": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S.",
+    "headline": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+    "source_ids": [
+      "e02384e7dbd07bb2-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "\u201cThis is keeping me alive,\u201d he says.",
+    "cluster_id": "3c35439147d35471",
+    "dek": "Three times a week, Basketball Bob joins other retirees for a recurring game that dates back decades.",
+    "headline": "For This 89-Year-Old, Pick-Up Hoops Never Gets Old",
+    "source_ids": [
+      "3c35439147d35471-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "24, New York City set a record for the wettest Christmas period ever. Everyone was just trying to make the best of it.",
+    "cluster_id": "c1ff35785aab3f0a",
+    "dek": "With three inches of rain on Dec.",
+    "headline": "NYC Travelers and Tourists Slog Through Rainy Christmas Weather",
+    "source_ids": [
+      "c1ff35785aab3f0a-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "90f0361b70549e41",
+    "dek": "",
+    "headline": "NYCEDC Celebrates 2026 Milestones Advancing Economic Growth and Opportunity for All New Yorkers",
+    "source_ids": [
+      "90f0361b70549e41-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
