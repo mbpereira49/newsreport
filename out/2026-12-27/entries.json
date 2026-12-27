@@ -1,0 +1,83 @@
+[
+  {
+    "body": "",
+    "cluster_id": "026ee4a1387b77d6",
+    "dek": "The director discusses a scene from his film in which a hunting party (with an unsuspected werewolf in tow) is organized to kill wolves.",
+    "headline": "How Robert Eggers Mixes Horror With History in \u2018Werwulf\u2019",
+    "source_ids": [
+      "026ee4a1387b77d6-s1",
+      "026ee4a1387b77d6-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in criticism, movies, reviews."
+  },
+  {
+    "body": "",
+    "cluster_id": "685e6ff7e883e0bf",
+    "dek": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository usi...",
+    "headline": "Publishing Git repos with a static site generator",
+    "source_ids": [
+      "685e6ff7e883e0bf-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right",
+    "cluster_id": "69f4f50404003aeb",
+    "dek": "Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next.",
+    "headline": "Endings and Beginnings",
+    "source_ids": [
+      "69f4f50404003aeb-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "39614fde9efb33d6",
+    "dek": "Some players in New York City aged 55 and above are taking to the court in a program expanding access to a sport that once seemed out of reach.",
+    "headline": "These Late Bloomers Are Going From Love to Loving Tennis",
+    "source_ids": [
+      "39614fde9efb33d6-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "The Mamdani administration is promising to accelerate the project.",
+    "cluster_id": "f067e686e8c4a5d3",
+    "dek": "Bushwick Inlet Park has been more than two decades in the making.",
+    "headline": "A Park Grows in Brooklyn, Just Not as Fast as the Neighbors Would Like",
+    "source_ids": [
+      "f067e686e8c4a5d3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "vulnerable in any war with China.",
+    "cluster_id": "77b7e86219cc8129",
+    "dek": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S.",
+    "headline": "Secret Report Found Air Force Was Unprepared for Iran War",
+    "source_ids": [
+      "77b7e86219cc8129-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "29a403d7bb550f82",
+    "dek": "More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.",
+    "headline": "New England Braces for Heavy Rainstorm After Damaging Floods",
+    "source_ids": [
+      "29a403d7bb550f82-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "c6de4f3cd93122bc",
+    "dek": "",
+    "headline": "Every AI Tool You Need in 2027",
+    "source_ids": [
+      "c6de4f3cd93122bc-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
