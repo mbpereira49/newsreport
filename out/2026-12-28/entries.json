@@ -1,0 +1,83 @@
+[
+  {
+    "body": "authorities since 2024.",
+    "cluster_id": "cdaa73afe436f518",
+    "dek": "The charges mark the first formal accusation of wrongdoing against Megaspeed, which has also been under investigation by U.S.",
+    "headline": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling",
+    "source_ids": [
+      "cdaa73afe436f518-s1",
+      "cdaa73afe436f518-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in business, context, economy."
+  },
+  {
+    "body": "",
+    "cluster_id": "685e6ff7e883e0bf",
+    "dek": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository usi...",
+    "headline": "Publishing Git repos with a static site generator",
+    "source_ids": [
+      "685e6ff7e883e0bf-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right",
+    "cluster_id": "69f4f50404003aeb",
+    "dek": "Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next.",
+    "headline": "Endings and Beginnings",
+    "source_ids": [
+      "69f4f50404003aeb-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "51cd9334af0b4356",
+    "dek": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+    "headline": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "source_ids": [
+      "51cd9334af0b4356-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, industry-analysis."
+  },
+  {
+    "body": "\u201cModels actually know when they\u2019re cheating.\u201d \u2014 Daniel Balsam A coding agent recognizes a b...",
+    "cluster_id": "27d854d6952db8fa",
+    "dek": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.",
+    "headline": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
+    "source_ids": [
+      "27d854d6952db8fa-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, industry-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "4829ec401dd52f02",
+    "dek": "The New York Times is looking for New Yorkers who want to talk about how much they make, and what they spend it on.",
+    "headline": "New Yorkers: Tell Us How You Pay for Your Life in the City",
+    "source_ids": [
+      "4829ec401dd52f02-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "But does it help?",
+    "cluster_id": "5cc2d7c6efe4887d",
+    "dek": "Mayor Zohran Mamdani has personally attended to problems raised by New Yorkers, sometimes including them in videos.",
+    "headline": "Mamdani Gave Them 15 Seconds of Fame. Did He Solve Their Problems?",
+    "source_ids": [
+      "5cc2d7c6efe4887d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "Was it a first draft, or messages he obscured intentionally?",
+    "cluster_id": "1bc589bfc04c4fe0",
+    "dek": "Special lighting has illuminated figures and phrases within an artwork by Jean-Michel Basquiat.",
+    "headline": "New Basquiat Exhibition in Miami Illuminates Hidden Imagery in His Paintings",
+    "source_ids": [
+      "1bc589bfc04c4fe0-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in arts, context, culture."
+  }
+]
