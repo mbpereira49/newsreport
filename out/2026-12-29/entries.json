@@ -1,0 +1,82 @@
+[
+  {
+    "body": "I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature",
+    "cluster_id": "7d44e43cf46b4916",
+    "dek": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026.",
+    "headline": "Datasette video advent calendar retrospective",
+    "source_ids": [
+      "7d44e43cf46b4916-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "685e6ff7e883e0bf",
+    "dek": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository usi...",
+    "headline": "Publishing Git repos with a static site generator",
+    "source_ids": [
+      "685e6ff7e883e0bf-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "759808e2c89b01e0",
+    "dek": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
+    "headline": "\u2018Trump\u2019s Not Dumb\u2019 vs. \u2018Small-Minded Leader\u2019: Americans on the Cuba Strike",
+    "source_ids": [
+      "759808e2c89b01e0-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "11 after an encounter at a four-way intersection led her to tail him through the city\u2019s streets.",
+    "cluster_id": "2513da9a38fe81c9",
+    "dek": "Olivia Kim Quinn was killed by an off-duty federal officer on Dec.",
+    "headline": "Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest",
+    "source_ids": [
+      "2513da9a38fe81c9-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "His progressive allies are frustrated that a scheduled increase was paused.",
+    "cluster_id": "9d913a81754d1967",
+    "dek": "Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City\u2019s minimum wage.",
+    "headline": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
+    "source_ids": [
+      "9d913a81754d1967-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "",
+    "cluster_id": "857a6cca3d4eef41",
+    "dek": "The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.",
+    "headline": "A Brutal Killing, a Vitriolic Response and a Fractured City",
+    "source_ids": [
+      "857a6cca3d4eef41-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, new-york, nyc."
+  },
+  {
+    "body": "Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
+    "cluster_id": "49a2ac56308f96d6",
+    "dek": "Pictures produced by artificial intelligence may be stupid, trite, dubious.",
+    "headline": "Photography: An Obituary",
+    "source_ids": [
+      "49a2ac56308f96d6-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in arts, context, culture."
+  },
+  {
+    "body": "",
+    "cluster_id": "d2c53f5d8267f19b",
+    "dek": "Communications of the ACM",
+    "headline": "AI Needs All of Computing",
+    "source_ids": [
+      "d2c53f5d8267f19b-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
