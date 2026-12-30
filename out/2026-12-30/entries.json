@@ -1,0 +1,84 @@
+[
+  {
+    "body": "The third question: 3. Who is the hero of New York\u2019s restaurant scene in 2026? Abena Anim-Somuah, creative strategist, writer, [\u2026]",
+    "cluster_id": "c9e35818d0eabe4a",
+    "dek": "Eater NY\u2019s Year in Eater tradition continues, where we ask a trusted group of friends for their takes on the past culinary year in New York City for 2026 and share their answers with y\u2019all.",
+    "headline": "NYC Food Writers Highlight the Restaurant Heroes of 2026",
+    "source_ids": [
+      "c9e35818d0eabe4a-s1",
+      "c9e35818d0eabe4a-s2"
+    ],
+    "why_it_matters": "Flagged from 1 source in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "The second question: 2. What was the most exciting (or most infuriating) restaurant trend of the year? Melissa McCart, Eater [\u2026]",
+    "cluster_id": "2fc8c97c2dc478d7",
+    "dek": "We\u2019re continuing our Year in Eater tradition, where we ask a trusted group of friends for their takes on the past culinary year in New York City for 2026 and share their answers with y\u2019all.",
+    "headline": "The Good and Annoying NYC Restaurant Trends of 2026",
+    "source_ids": [
+      "2fc8c97c2dc478d7-s1",
+      "2fc8c97c2dc478d7-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. \u2014 Helen Toner , responding to Google's frustratingly vague ann",
+    "cluster_id": "961d468e4cb64e89",
+    "dek": "If Google's model weights were not stolen, they should make that crystal clear immediately.",
+    "headline": "Quoting Helen Toner",
+    "source_ids": [
+      "961d468e4cb64e89-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "b02b9978ae0c752b",
+    "dek": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had.",
+    "headline": "Jarvis",
+    "source_ids": [
+      "b02b9978ae0c752b-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "02e6f7276d196c2d",
+    "dek": "In \u201cThe Debut\u201d and \u201cClub Kid,\u201d Eldar Isgandarov surprised directors and audiences alike with his off-the-cuff comic sensibility.",
+    "headline": "Meet Eldar Isgandarov, the Breakout Star of \u2018The Debut' and \u2018Club Kid\u2019",
+    "source_ids": [
+      "02e6f7276d196c2d-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in criticism, movies, reviews."
+  },
+  {
+    "body": "",
+    "cluster_id": "ad7ff80defa847f3",
+    "dek": "Ron Howard\u2019s \u201cHow the Grinch Stole Christmas\u201d is a grotesque spectacle that showcases the untamed talents of its star.",
+    "headline": "When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory",
+    "source_ids": [
+      "ad7ff80defa847f3-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in criticism, movies, reviews."
+  },
+  {
+    "body": "Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
+    "cluster_id": "49a2ac56308f96d6",
+    "dek": "Pictures produced by artificial intelligence may be stupid, trite, dubious.",
+    "headline": "Photography: An Obituary",
+    "source_ids": [
+      "49a2ac56308f96d6-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in arts, context, culture."
+  },
+  {
+    "body": "",
+    "cluster_id": "d536dbe638d6d431",
+    "dek": "",
+    "headline": "AN\u2019s top transportation stories of 2026",
+    "source_ids": [
+      "d536dbe638d6d431-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
