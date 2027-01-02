@@ -1,0 +1,85 @@
+[
+  {
+    "body": "It\u2019s the final question of Eater NY\u2019s revived Year in Eater survey, where we ask a trusted group of friends for their takes on the past culinary year in New York City for 2026 and share their answers. 5. What restaurant closing affected you most this year and why? Mahira Rivers, New York [\u2026]",
+    "cluster_id": "2862ab9052669eef",
+    "dek": "Alright, y\u2019all.",
+    "headline": "The Saddest NYC Restaurant Closures of 2026",
+    "source_ids": [
+      "2862ab9052669eef-s1",
+      "2862ab9052669eef-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "The penultimate question: 4. What would make the restaurant scene better in 2027, for diners, for restaurants, or both? Nadia Chaudhury, Eater [\u2026]",
+    "cluster_id": "1083e0dea4e9b621",
+    "dek": "Year in Eater is when Eater NY asks a trusted group of friends for their takes on the past culinary year in New York City for 2026 and shares their answers with y\u2019all.",
+    "headline": "Our Hopes and Dreams for the NYC Restaurant Scene in 2027",
+    "source_ids": [
+      "1083e0dea4e9b621-s1",
+      "1083e0dea4e9b621-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in nyc-food, openings, restaurants."
+  },
+  {
+    "body": "",
+    "cluster_id": "35247981997e67ab",
+    "dek": "A look back at all the wonderful work our writers and editors did in 2026.",
+    "headline": "Happy New Year from Chaz Ebert and Everyone at RogerEbert.com: A Recap of 2026",
+    "source_ids": [
+      "35247981997e67ab-s1",
+      "35247981997e67ab-s2"
+    ],
+    "why_it_matters": "Flagged from 2 sources in criticism, movies, reviews."
+  },
+  {
+    "body": "Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition.",
+    "cluster_id": "8b9adeae17b4b8a2",
+    "dek": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it.",
+    "headline": "No more trivial problems",
+    "source_ids": [
+      "8b9adeae17b4b8a2-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surpri",
+    "cluster_id": "ac6cf16a95f04b98",
+    "dek": "2026 was an extraordinary year for LLMs.",
+    "headline": "2026 in LLMs: The year of tools in a loop",
+    "source_ids": [
+      "ac6cf16a95f04b98-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in agent-infrastructure, ai, practitioner-analysis."
+  },
+  {
+    "body": "",
+    "cluster_id": "7c669829b58ba9cc",
+    "dek": "Contrasting public reactions from JD Vance, Marco Rubio, Ted Cruz and others highlighted a growing point of tension as the party looks for its next standard-bearer.",
+    "headline": "Trump\u2019s Escalation of Iran War Stokes Republican Divisions Ahead of 2028",
+    "source_ids": [
+      "7c669829b58ba9cc-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "4e5760d2326bd376",
+    "dek": "Storms that brought torrential rain and flooding to Southern California forced the postponement of the parade, which traditionally takes place on New Year\u2019s Day.",
+    "headline": "Tournament of Roses Parade Kicks Off a Day Late, but Under Sunny Skies",
+    "source_ids": [
+      "4e5760d2326bd376-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in context, general, us."
+  },
+  {
+    "body": "",
+    "cluster_id": "b9e640aab4fbdab6",
+    "dek": "",
+    "headline": "2026 in Review: Best Documentary Films of the Year",
+    "source_ids": [
+      "b9e640aab4fbdab6-s1"
+    ],
+    "why_it_matters": "Flagged from 1 source in serendipity."
+  }
+]
